@@ -1,0 +1,141 @@
+<div class="card shadow mb-4">
+    <div class="card-header bg-dark text-white">
+        <h5 class="mb-0">Network Summary Table</h5>
+    </div>
+    <div class="card-body p-0">
+        <div class="table-responsive">
+            <table class="table table-bordered mb-0">
+                <thead class="table-dark text-center">
+                    <tr>
+                        <th>LAN Interface</th>
+                        <th>MAC Address</th>
+                        <th>IP Address</th>
+                        <th>MTU</th>
+                        <th>Tx/Rx</th>
+                        <th>State</th>
+                        <th>Result</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    {% for dev in nets_summary.network_devices %}
+                    <tr class="text-center">
+                        <td><strong>{{ dev.device }}</strong></td>
+                        <td>{{ dev.mac }}</td>
+                        <td>{{ dev.ip }}</td>
+                        <td>{{ dev.mtu }}</td>
+                        <td>{{ dev.tx }}/{{ dev.rx }}</td>
+                        <td>{{ dev.state }}</td>
+                        <td>
+                            {% if dev.result == 'PASS' %}
+                                <span class="badge bg-success">PASS</span>
+                            {% else %}
+                                <span class="badge bg-danger">FAIL</span>
+                            {% endif %}
+                        </td>
+                    </tr>
+                    {% endfor %}
+                </tbody>
+            </table>
+        </div>
+    </div>
+</div>
+
+<div class="card shadow mb-4">
+    <div class="card-header bg-dark text-white">
+        <h5 class="mb-0">Network Topology Map</h5>
+    </div>
+    <div class="card-body">
+        <div id="networkMap" style="height: 500px;"></div>
+    </div>
+</div>
+
+<script src="https://d3js.org/d3.v7.min.js"></script>
+<script>
+    const netsData = {{ nets_summary | tojson | safe }};
+    const width = document.getElementById('networkMap').clientWidth;
+    const height = 500;
+
+    const nodes = netsData.network_devices.map(d => ({
+        id: d.device,
+        group: d.state === 'UP' ? 1 : 2,
+        mac: d.mac,
+        mtu: d.mtu
+    }));
+
+    const centralNode = nodes.find(n => n.id === 'br-lan') || { id: 'br-lan', group: 1 };
+    if (!nodes.some(n => n.id === 'br-lan')) {
+        nodes.push(centralNode);
+    }
+
+    const links = nodes.filter(n => n.id !== 'br-lan').map(n => ({ source: 'br-lan', target: n.id }));
+
+    const svg = d3.select('#networkMap').append('svg')
+        .attr('width', width)
+        .attr('height', height);
+
+    const simulation = d3.forceSimulation(nodes)
+        .force('link', d3.forceLink(links).id(d => d.id).distance(150))
+        .force('charge', d3.forceManyBody().strength(-300))
+        .force('center', d3.forceCenter(width / 2, height / 2))
+        .force('collide', d3.forceCollide(50));
+
+    const link = svg.append('g')
+        .selectAll('line')
+        .data(links)
+        .enter().append('line')
+        .attr('stroke', '#999')
+        .attr('stroke-opacity', 0.6)
+        .attr('stroke-width', 2);
+
+    const node = svg.append('g')
+        .selectAll('circle')
+        .data(nodes)
+        .enter().append('circle')
+        .attr('r', 25)
+        .attr('fill', d => d.group === 1 ? '#28a745' : '#dc3545')
+        .call(drag(simulation));
+
+    const label = svg.append('g')
+        .selectAll('text')
+        .data(nodes)
+        .enter().append('text')
+        .text(d => d.id)
+        .attr('text-anchor', 'middle')
+        .attr('dy', 4)
+        .attr('fill', '#000')
+        .attr('font-size', '12px');
+
+    simulation.on('tick', () => {
+        link
+            .attr('x1', d => Math.max(30, Math.min(width - 30, d.source.x)))
+            .attr('y1', d => Math.max(30, Math.min(height - 30, d.source.y)))
+            .attr('x2', d => Math.max(30, Math.min(width - 30, d.target.x)))
+            .attr('y2', d => Math.max(30, Math.min(height - 30, d.target.y)));
+
+        node
+            .attr('cx', d => Math.max(30, Math.min(width - 30, d.x)))
+            .attr('cy', d => Math.max(30, Math.min(height - 30, d.y)));
+
+        label
+            .attr('x', d => Math.max(30, Math.min(width - 30, d.x)))
+            .attr('y', d => Math.max(30, Math.min(height - 30, d.y)));
+    });
+
+    function drag(simulation) {
+        return d3.drag()
+            .on('start', (event, d) => {
+                if (!event.active) simulation.alphaTarget(0.3).restart();
+                d.fx = d.x;
+                d.fy = d.y;
+            })
+            .on('drag', (event, d) => {
+                d.fx = event.x;
+                d.fy = event.y;
+            })
+            .on('end', (event, d) => {
+                if (!event.active) simulation.alphaTarget(0);
+                d.fx = null;
+                d.fy = null;
+            });
+    }
+</script>

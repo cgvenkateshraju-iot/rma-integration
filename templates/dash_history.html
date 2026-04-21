@@ -1,0 +1,212 @@
+{# templates/dash_history.html #}
+<div class="container mt-3">
+  <div class="d-flex align-items-center gap-3 flex-wrap">
+    <!-- Show History master switch -->
+    <div class="form-check form-switch">
+      <input class="form-check-input" type="checkbox" id="toggleHistory">
+      <label class="form-check-label" for="toggleHistory">Show History (all reports)</label>
+    </div>
+
+    <!-- Extra controls: only visible when history is enabled -->
+    <div id="historyControls" class="d-flex align-items-center gap-3 flex-wrap d-none">
+      <div class="form-check form-switch">
+        <input class="form-check-input" type="checkbox" id="toggleArchivedOnly">
+        <label class="form-check-label" for="toggleArchivedOnly">Show Archived Only</label>
+      </div>
+
+      <div>
+        <select id="sortHistory" class="form-select form-select-sm">
+          <option value="desc" selected>Sort: Newest First</option>
+          <option value="asc">Sort: Oldest First</option>
+        </select>
+      </div>
+    </div>
+
+    <small class="text-muted">
+      History hides archived by default. Toggle to view archived and unarchive.
+    </small>
+  </div>
+</div>
+
+<!-- History table: only visible when history is enabled -->
+<div id="historyTableWrapper" class="container table-responsive mt-3 d-none">
+  <table id="historyTable" class="table table-bordered table-hover align-middle">
+    <thead class="table-light text-center">
+      <tr>
+        <th>LOG ID</th>
+        <th>Product Info</th>
+        <th>Serial Number</th>
+        <th>Timestamp</th>
+        <th>Status</th>
+        <th>Reason</th>
+        <th>Factory RESET</th>
+        <th>Archived?</th>
+        <th>Deleted?</th>
+        <th>Actions</th>
+      </tr>
+    </thead>
+    <tbody></tbody>
+  </table>
+</div>
+
+<script>
+(function(){
+  let dtHistory;
+  const HISTORY_LIMIT = 1000;
+
+  document.addEventListener('DOMContentLoaded', () => {
+    const toggleHistory = document.getElementById('toggleHistory');
+    const sortSel = document.getElementById('sortHistory');
+    const archivedOnlyToggle = document.getElementById('toggleArchivedOnly');
+
+    // Ensure correct initial visibility
+    setHistoryUI(toggleHistory && toggleHistory.checked);
+
+    // Master toggle
+    if (toggleHistory) {
+      toggleHistory.addEventListener('change', async function(){
+        const enabled = !!this.checked;
+        setHistoryUI(enabled);
+        if (enabled) {
+          await loadHistoryAll();
+        }
+      });
+    }
+
+    // Child controls (only act if history is enabled)
+    if (sortSel) {
+      sortSel.addEventListener('change', async () => {
+        if (!isHistoryOn()) return;
+        await loadHistoryAll();
+      });
+    }
+    if (archivedOnlyToggle) {
+      archivedOnlyToggle.addEventListener('change', async () => {
+        if (!isHistoryOn()) return;
+        await loadHistoryAll();
+      });
+    }
+  });
+
+  function isHistoryOn() {
+    const t = document.getElementById('toggleHistory');
+    return !!(t && t.checked);
+  }
+
+  function setHistoryUI(enabled) {
+    const controls = document.getElementById('historyControls');
+    const wrapper  = document.getElementById('historyTableWrapper');
+    if (controls) controls.classList.toggle('d-none', !enabled);
+    if (wrapper)  wrapper.classList.toggle('d-none', !enabled);
+  }
+
+  async function loadHistoryAll() {
+    // Guard: do nothing if history is off
+    if (!isHistoryOn()) return;
+
+    if (!dtHistory) {
+      dtHistory = $('#historyTable').DataTable({
+        order: [[3, 'desc']],   // Timestamp column
+        pageLength: 10,
+        destroy: false
+      });
+    }
+
+    const sort = (document.getElementById('sortHistory')?.value) || 'desc';
+    const archivedOnly = !!document.getElementById('toggleArchivedOnly')?.checked;
+
+    const items = await fetchHistoryAll(sort, archivedOnly ? 1 : 0);
+
+    const rows = items.map(it => {
+      const orderKey = (it.created_at_utc && it.created_at_utc.trim())
+        ? it.created_at_utc
+        : (it.sys_timestamp || '');
+      const tsCell = `<span data-order="${orderKey || ''}">${it.sys_timestamp || '—'}</span>`;
+      return [
+        `<a href="/report/${it.zip_id}" target="_blank">${it.zip_id}</a>`,
+        it.product || '—',
+        it.serial_number || '—',
+        tsCell,
+        (it.status_icon === '✅'
+          ? '<span class="status-pass">✅ PASS</span>'
+          : '<span class="status-fail">❌ FAIL</span>'),
+        it.reason || '—',
+        it.reset_note || '—',
+        it.archived ? '<span class="badge bg-info">Yes</span>' : 'No',
+        it.deleted ? '<span class="badge bg-danger">Yes</span>' : 'No',
+        actionButtons(it, archivedOnly)
+      ];
+    });
+
+    dtHistory.clear().rows.add(rows).draw();
+    dtHistory.order([3, (sort === 'asc' ? 'asc' : 'desc')]).draw();
+
+    attachActionHandlers();
+  }
+
+  function actionButtons(it, archivedOnlyView) {
+    const archivePart = archivedOnlyView
+      ? `<button class="btn btn-sm btn-outline-warning unarchive-btn" data-id="${it.pdf_id}">📦 Unarchive</button>`
+      : `<button class="btn btn-sm btn-outline-success archive-btn" data-id="${it.pdf_id}">📦 Archive</button>`;
+
+    const deletePart = `<button class="btn btn-sm btn-outline-danger delete-btn" data-id="${it.pdf_id}">🗑️ Delete</button>`;
+    const openPdf = it.pdf_id
+      ? `<a href="/report-pdf/${it.pdf_id}" class="btn btn-sm btn-outline-secondary" target="_blank">Open PDF</a>`
+      : '';
+
+    return `
+      <div class="btn-group-custom d-flex gap-2 justify-content-center flex-wrap">
+        ${archivePart}
+        ${deletePart}
+        ${openPdf}
+        <span class="badge text-bg-light">Saved: ${it.created_at_utc || '—'}</span>
+      </div>
+    `;
+  }
+
+  async function fetchHistoryAll(sort, archivedFlag) {
+    try {
+      // Only show non-deleted (backend defaults to deleted=0)
+      const url = `/api/report-history/list-all?limit=${HISTORY_LIMIT}&sort=${sort}&archived=${archivedFlag}`;
+      const r = await fetch(url);
+      if (r.ok) {
+        const d = await r.json();
+        if (d && d.ok && Array.isArray(d.items)) {
+          return d.items;
+        }
+      }
+    } catch (e) {
+      console.warn('list-all failed', e);
+    }
+    return [];
+  }
+
+  function attachActionHandlers() {
+    // Use event delegation and rebind safely
+    $(document).off('click', '.archive-btn').on('click', '.archive-btn', async function(){
+      if (!isHistoryOn()) return;
+      const id = this.getAttribute('data-id');
+      if (!id) return;
+      await fetch(`/api/report-history/archive/${id}`, { method: 'POST' });
+      await loadHistoryAll(); // item leaves active view
+    });
+
+    $(document).off('click', '.unarchive-btn').on('click', '.unarchive-btn', async function(){
+      if (!isHistoryOn()) return;
+      const id = this.getAttribute('data-id');
+      if (!id) return;
+      await fetch(`/api/report-history/unarchive/${id}`, { method: 'POST' });
+      await loadHistoryAll(); // item leaves archived-only view
+    });
+
+    $(document).off('click', '.delete-btn').on('click', '.delete-btn', async function(){
+      if (!isHistoryOn()) return;
+      const id = this.getAttribute('data-id');
+      if (!id) return;
+      if (!confirm('Delete this report?')) return;
+      await fetch(`/api/report-history/delete/${id}`, { method: 'DELETE' });
+      await loadHistoryAll();
+    });
+  }
+})();
+</script>

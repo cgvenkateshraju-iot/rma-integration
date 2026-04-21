@@ -1,0 +1,9 @@
+2025-08-13 06:47:55 | INFO    | Args: image=../cred_dump/s1.jpg | out=../cred_dump/router_info.json | roi=auto | gpu=False | debug=../cred_dump/_debug
+2025-08-13 06:47:55 | INFO    | EasyOCR init (gpu=False) | OpenCV=True
+2025-08-13 06:47:57 | DEBUG   | Generated 16 variants for ROI=br
+2025-08-13 06:51:25 | INFO    | ROI=br score=6.50 lines=12
+2025-08-13 06:51:25 | DEBUG   | Generated 16 variants for ROI=tr
+2025-08-13 06:54:53 | INFO    | ROI=tr score=5.50 lines=3
+2025-08-13 06:54:53 | DEBUG   | Generated 16 variants for ROI=bl
+2025-08-13 06:58:20 | INFO    | ROI=bl score=2.00 lines=3
+2025-08-13 06:58:20 | DEBUG   | Generated 16 variants for ROI=tl

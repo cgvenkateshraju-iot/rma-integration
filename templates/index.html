@@ -1,0 +1,113 @@
+{% extends "base.html" %}
+{% block content %}
+<div class="card shadow-sm"><div class="card-body">
+  <h5 class="card-title">Session Control</h5>
+  <div class="d-flex gap-2">
+    <button id="btn-start" class="btn btn-success">▶️ START</button>
+    <button id="btn-refresh" class="btn btn-outline-primary">🔄 STATUS</button>
+    <button id="stop-btn" class="btn btn-danger">🟥 STOP & TRANSFER</button>
+    <a id="btn-analytics" href="http://localhost:8043/" target="_blank" class="btn btn-outline-dark">📊 Open Analytics</a>
+  </div>
+  <div id="timer-wrap" class="mt-3 d-none">
+    <div class="progress"><div id="timer-bar" class="progress-bar" style="width:0%"></div></div>
+    <div class="small"><span id="timer-text">3:00</span></div>
+  </div>
+  <div id="alert-box" class="mt-3"></div>
+</div></div>
+
+<div class="card shadow-sm mt-3"><div class="card-body">
+  <div class="d-flex justify-content-between">
+    <h5 class="card-title">Pi Status</h5>
+    <span id="batch-id" class="badge bg-secondary">batch: —</span>
+  </div>
+  <div class="table-responsive">
+    <table class="table table-sm align-middle">
+      <thead><tr><th>Name</th><th>MAC</th><th>IP</th><th>Token</th><th>Log ID</th></tr></thead>
+      <tbody id="pi-table"><tr><td colspan="5" class="text-muted">No data yet.</td></tr></tbody>
+    </table>
+  </div>
+</div></div>
+
+<div class="card shadow-sm mt-3"><div class="card-body">
+  <h5 class="card-title">Logs</h5>
+  <pre id="log" class="bg-dark text-light p-3 rounded small" style="height:260px;overflow:auto;">Ready.</pre>
+</div></div>
+{% endblock %}
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+    const stopBtn = document.getElementById("stop-btn");
+    const logEl = document.getElementById("log");
+    const piTable = document.getElementById("pi-table");
+    const batchBadge = document.getElementById("batch-id");
+
+    stopBtn.addEventListener("click", async () => {
+        stopBtn.disabled = true;
+        stopBtn.innerText = "Stopping...";
+
+        const batchId = batchBadge.dataset.batchId;
+        if (!batchId) {
+            logEl.innerText += "\n[Error] No active batch found.";
+            stopBtn.disabled = false;
+            stopBtn.innerText = "🟥 STOP & TRANSFER";
+            return;
+        }
+
+        logEl.innerText += `\n[STOP] Initiating stop sequence for batch ${batchId}...`;
+
+        try {
+            const resp = await fetch("/stop", { method: "POST" });
+            if (!resp.ok) throw new Error("Stop request failed");
+            logEl.innerText += "\n[STOP] Stop process started.";
+        } catch (e) {
+            logEl.innerText += `\n[STOP] Error: ${e}`;
+            stopBtn.disabled = false;
+            stopBtn.innerText = "🟥 STOP & TRANSFER";
+            return;
+        }
+
+        const pollInterval = 2000;
+
+        async function pollStopStatus() {
+            try {
+                const statusResp = await fetch("/status");
+                if (!statusResp.ok) throw new Error("Failed to fetch status");
+                const statusData = await statusResp.json();
+
+                // Update table with Name / MAC / IP / Token / Log ID
+                const rows = Object.entries(statusData.pis).map(([mac, pi]) => {
+                    const token = pi.done ? "✅" : "—";
+                    const logId = pi.log_id || "—";
+                    const ip = pi.ip || "—";
+                    return `<tr>
+                        <td>${pi.name}</td>
+                        <td>${mac}</td>
+                        <td>${ip}</td>
+                        <td>${token}</td>
+                        <td>${logId}</td>
+                    </tr>`;
+                });
+                piTable.innerHTML = rows.join("");
+
+                // Check if all Pis done and Docker is running
+                const allDone = Object.values(statusData.pis).every(pi => pi.done);
+                const healthResp = await fetch("/health?fast=true");
+                const healthData = await healthResp.json();
+                const dockerUp = healthData.docker_status === "running";
+
+                if (allDone && dockerUp) {
+                    logEl.innerText += "\n[STOP] All Pis done and Docker started. Redirecting...";
+                    window.location.href = "http://localhost:8043/";
+                } else {
+                    logEl.innerText += "\n[STOP] Waiting for completion...";
+                    setTimeout(pollStopStatus, pollInterval);
+                }
+            } catch (e) {
+                logEl.innerText += `\n[STOP] Polling error: ${e}`;
+                setTimeout(pollStopStatus, pollInterval);
+            }
+        }
+
+        pollStopStatus();
+    });
+});
+</script>

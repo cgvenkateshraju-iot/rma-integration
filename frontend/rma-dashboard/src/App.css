@@ -1,0 +1,979 @@
+/* 🌿 Unified root layout (centered but responsive) */
+#root {
+  width: 100%;
+  margin: 0 auto;
+  padding: 0;
+  text-align: left;
+  background-color: #85a7a5 !important;
+  background: linear-gradient(145deg, #d8a063 0%, #408d87 100%);
+  font-family: "Inter", "Segoe UI", Roboto, sans-serif;
+}
+
+/* Balanced max width for dashboard-like views */
+.main-wrapper {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 2rem 1.5rem;
+}
+
+/* For wide reports (full page width) */
+.full-width {
+  max-width: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+
+/* 🧩 Logo Animations (keep existing) */
+.logo {
+  height: 6em;
+  padding: 1.5em;
+  will-change: filter;
+  transition: filter 300ms;
+}
+.logo:hover {
+  filter: drop-shadow(0 0 2em #646cffaa);
+}
+.logo.react:hover {
+  filter: drop-shadow(0 0 2em #61dafbaa);
+}
+
+@keyframes logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  a:nth-of-type(2) .logo {
+    animation: logo-spin infinite 20s linear;
+  }
+}
+
+/* 📄 Card utility */
+.card {
+  padding: 2em;
+  border-radius: 1rem;
+  background: #ffffff;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.04);
+}
+
+/* 📘 Docs link color */
+.read-the-docs {
+  color: #888;
+}
+
+/* ------------------------------ */
+/* 🌈 DASHBOARD TABLE STYLING     */
+/* ------------------------------ */
+
+/* Table wrapper */
+.table-responsive {
+  border-radius: 1rem;
+  overflow: hidden;
+  background-color: #fff;
+}
+
+/* Table head */
+.table thead {
+  background-color: #f3f6f9;
+  color: #495057;
+  font-weight: 600;
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+/* Table cells */
+.table td,
+.table th {
+  vertical-align: middle !important;
+  padding: 0.75rem 1rem !important;
+  border-color: #ebedf0;
+}
+
+/* Hover row */
+.hover-row:hover {
+  background-color: #f9fbfd !important;
+  transition: all 0.2s ease-in-out;
+}
+
+/* Buttons */
+.btn {
+  border-radius: 50rem !important;
+  font-weight: 500;
+  font-size: 0.85rem;
+}
+
+.btn:disabled,
+.btn.disabled {
+  cursor: not-allowed !important;
+  opacity: 0.6 !important;
+  pointer-events: none !important;
+}
+
+.btn:disabled:hover,
+.btn.disabled:hover {
+  background-color: inherit !important;
+  color: inherit !important;
+}
+
+/* Search box */
+input.form-control {
+  border-radius: 50rem;
+  padding: 0.6rem 1rem;
+  border: 1px solid #ccc;
+}
+input.form-control:focus {
+  box-shadow: 0 0 0 0.2rem rgba(13, 110, 253, 0.15);
+  border-color: #86b7fe;
+}
+
+/* Pagination buttons */
+.btn-group .btn {
+  min-width: 80px;
+}
+
+/* Subtle status badges */
+.badge.bg-success-subtle {
+  background-color: #e9f7ef !important;
+  color: #198754 !important;
+}
+.badge.bg-danger-subtle {
+  background-color: #fceaea !important;
+  color: #dc3545 !important;
+}
+
+/* ------------------------------ */
+/* 🌙 DARK MODE SUPPORT (optional) */
+/* ------------------------------ */
+@media (prefers-color-scheme: dark) {
+  body {
+    background-color: #181a1b;
+    color: #eaeaea;
+  }
+
+  .table {
+    color: #dcdcdc;
+  }
+
+  .table thead {
+    background-color: #232627;
+  }
+
+  .hover-row:hover {
+    background-color: #2a2d2e !important;
+  }
+
+  input.form-control {
+    background-color: #232627;
+    color: #eaeaea;
+    border-color: #343a40;
+  }
+}
+
+.rs-wrapper section {
+  transition: all 0.2s ease-in-out;
+}
+
+.rs-wrapper section:hover {
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  transform: translateY(-2px);
+}
+
+@media (min-width: 992px) {
+  .rs-wrapper main {
+    padding-left: 4rem !important;
+    padding-right: 4rem !important;
+  }
+}
+
+/* 🧩 Layout wrappers - transparent to reveal GIF */
+.base-layout-wrapper {
+  background-color: transparent !important; /* ✅ previously #f7f9fb */
+  min-height: 100vh;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  padding-top: 1rem;
+  padding-bottom: 2rem;
+}
+
+.main-wrapper {
+  background: transparent !important; /* ✅ ensure inner container doesn’t override */
+  max-width: 1200px;
+  margin: 0 auto;
+  width: 100%;
+  padding: 0 1.5rem;
+}
+
+/* ⚙️ Circuit Background */
+body {
+  background-color: #f7f9fb;
+  background-image: url("/assets/circuit-bg-glow.gif"); /* ✅ now from public */
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center center;
+  background-attachment: fixed;
+  font-family: "Inter", "Segoe UI", Roboto, sans-serif;
+  color: #212529;
+  overflow-x: hidden;
+}
+
+/* Optional readability overlay */
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  background: rgba(255, 255, 255, 0.7);
+  backdrop-filter: blur(2px);
+  z-index: -1;
+}
+
+
+
+/* 🧩 Centered container layout */
+.base-layout-wrapper {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  min-height: 100vh;
+  padding: 2rem 1rem;
+}
+
+/* 🌿 Login / Card Style */
+.card {
+  background: rgba(249, 225, 188, 0.95);
+  border-radius: 1rem;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+  padding: 2rem;
+  transition: all 0.3s ease-in-out;
+}
+.card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+}
+
+/* 🌈 Buttons */
+.btn {
+  border-radius: 50rem !important;
+  font-weight: 500;
+  font-size: 0.9rem;
+  transition: all 0.2s ease-in-out;
+}
+.btn:hover {
+  opacity: 0.9;
+}
+
+/* 🌙 Optional: Dark Mode Adaptation */
+@media (prefers-color-scheme: dark) {
+  body {
+    background-color: #0f1113;
+    background-image: url("/assets/circuit-bg-glow.gif");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center center;
+  }
+
+  body::before {
+    background: rgba(0, 0, 0, 0.6);
+  }
+
+  .card {
+    background: rgba(30, 30, 30, 0.9);
+    color: #f5f5f5;
+  }
+
+  .btn {
+    color: #fff;
+  }
+}
+
+/* 🧩 Full-width History Table - Final balanced fix */
+.history-outer {
+  width: 100vw; /* ✅ use full viewport width */
+  position: relative;
+  left: 50%;
+  right: 50%;
+  margin-left: -50vw;
+  margin-right: -50vw; /* ✅ breaks out of wrapper padding */
+  background: transparent;
+  overflow-x: visible;
+}
+
+.history-inner {
+  max-width: 94vw; /* ✅ balanced left-right breathing room */
+  margin: 0 auto;
+  background: rgba(255, 255, 255, 0.96);
+  border-radius: 16px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+  padding: 2rem 1rem;
+}
+
+/* ✅ Prevent column clipping inside */
+.history-inner .table-responsive {
+  overflow-x: auto;
+  padding-right: 1rem;
+  padding-left: 1rem;
+}
+
+.history-inner table {
+  width: 100%;
+  min-width: 1200px; /* ✅ ensures Actions column never squishes */
+}
+
+/* Responsive refinement */
+@media (min-width: 1600px) {
+  .history-inner {
+    max-width: 1350px; /* nice cap on ultrawide */
+  }
+}
+
+.btn.btn-primary {
+  background-color: #ff6f00; /* deep orange base */
+  color: white;
+  border: none;
+  box-shadow: 
+    0 0 8px #ff9100,       /* outer soft glow */
+    0 0 20px #ffab40,      /* mid glow */
+    inset 0 0 6px #ffe0b2; /* inner glow */
+  transition: all 0.3s ease-in-out;
+  text-shadow: 0 0 4px rgba(255, 255, 255, 0.7);
+}
+
+/* Slight pulse animation to keep it alive */
+@keyframes neonPulse {
+  0%, 100% {
+    box-shadow:
+      0 0 8px #ff9100,
+      0 0 20px #ffab40,
+      inset 0 0 6px #ffe0b2;
+  }
+  50% {
+    box-shadow:
+      0 0 14px #ffb300,
+      0 0 28px #ffd180,
+      inset 0 0 10px #fff3e0;
+  }
+}
+
+/* Always glowing + gently pulsing */
+.btn.btn-primary {
+  animation: neonPulse 2.2s infinite alternate;
+}
+
+/* Make it even brighter on hover */
+.btn.btn-primary:hover:not(:disabled) {
+  background-color: #ff8f00;
+  box-shadow:
+    0 0 15px #ffb74d,
+    0 0 35px #ffd54f,
+    inset 0 0 10px #fff3e0;
+  transform: scale(1.03);
+}
+
+
+/* 🎛 Common button base */
+.btn {
+  color: #140d0de0 !important;
+  font-weight: 600;
+  border: none !important;
+  transition: all 0.25s ease;
+  transform-origin: center;
+}
+
+/* 🟢 START — Play effect */
+.btn-success {
+  background-color: #f9fdfb !important;
+}
+.btn-success:hover {
+  background-color: #00e676 !important;
+  transform: scale(1.08) rotate(1deg);
+}
+.btn-success:active {
+  transform: scale(0.95);
+  background-color: #00a844 !important;
+}
+
+/* 🔵 STATUS — Pulse effect */
+.btn-info {
+  background-color: #fafafa !important;
+  position: relative;
+  overflow: hidden;
+}
+.btn-info:hover {
+  background-color: #07e9e9 !important;
+  transform: scale(1.08);
+}
+.btn-info:active {
+  transform: scale(0.95);
+  background-color: #0091b2 !important;
+}
+
+/* 🔴 STOP — Press-in effect */
+.btn-danger {
+  background-color: #f5f3f3 !important;
+}
+.btn-danger:hover {
+  background-color: #ff1744 !important;
+  transform: scale(1.08) rotate(-1deg);
+}
+.btn-danger:active {
+  transform: scale(0.94);
+  background-color: #b71c1c !important;
+}
+
+/* 🎬 Optional: subtle animation like a “heartbeat” for STATUS */
+@keyframes statusPulse {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.05); }
+}
+.btn-info.active {
+  animation: statusPulse 1.8s ease-in-out infinite;
+}
+
+
+.btn-danger:hover {
+  background-color: #ff1744 !important;
+  transform: scale(1.05);
+}
+
+.th-actions {
+  padding-left: 30px !important; /* adjust as needed */
+}
+
+/* 🎯 Proper spacing for START / STATUS / STOP buttons */
+.button-group-center {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;            /* ✅ actual space between buttons */
+  margin: 1rem 0 1.5rem 0;
+}
+
+.button-group-center .btn {
+  min-width: 110px;     /* ✅ equal width buttons */
+  border-radius: 50px;  /* keep your pill look */
+  padding: 0.5rem 1rem;
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+
+.rma-header {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 0.75rem;
+  text-align: center;
+  padding: 0.5rem 1rem;
+}
+
+.header-btn-left,
+.header-btn-right {
+  flex: 0 1 auto; 
+  white-space: nowrap; 
+  min-width: 100px;
+  max-width: 40%;
+  text-align: center;
+}
+
+.header-title {
+  flex: 1 1 200px;
+  min-width: 150px;
+  text-align: center;
+  padding: 0 0.5rem;
+}
+
+/* Small screens: stack in columns */
+@media (max-width: 768px) {
+  .rma-header {
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 0.5rem;
+  }
+
+  .header-btn-left,
+  .header-btn-right,
+  .header-title {
+    flex: 1 1 100%;
+    min-width: auto;
+    max-width: none;
+  }
+}
+
+h2.text-primary,
+h4.text-primary {
+  text-align: center !important;
+  letter-spacing: 0.5px;
+}
+
+h2.text-primary {
+  font-size: 1.75rem;
+}
+
+h4.text-primary {
+  font-size: 1.25rem;
+}
+
+/* 🚪 Logout Button — top-right alignment fix */
+.logout-btn {
+  position: fixed;
+  top: 1rem;
+  right: 1.2rem;
+  z-index: 2000;
+  border-radius: 50px;
+  padding: 0.4rem 0.9rem;
+  background: #ffffffd8;
+  backdrop-filter: blur(4px);
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+  transition: all 0.25s ease-in-out;
+}
+
+.logout-btn:hover {
+  background: #f8f9fa;
+  transform: scale(1.05);
+}
+
+
+
+.usb-grid-wrapper:hover {
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.08);
+}
+
+/* 💻 USB GRID LAYOUT */
+.usb-grid {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(150px, 1fr));
+  grid-auto-rows: auto;
+  gap: 25px 40px;
+  justify-items: center;
+}
+
+/* ⚙️ INDIVIDUAL SLOT */
+.usb-slot {
+  background: #d2e0b6;
+  border-radius: 12px;
+  padding: 0.8rem 0.5rem;
+  width: 120px;
+  height: 90px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.usb-slot:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.08);
+}
+
+/* 🧩 Center Icons */
+.usb-main-icon {
+  width: 42px;
+  height: 42px;
+  transition: transform 0.2s ease-in-out;
+}
+
+.usb-main-icon:hover {
+  transform: scale(1.1);
+}
+
+/* 🔤 Label */
+.usb-label {
+  font-size: 0.8rem;
+  color: #555;
+}
+
+/* 📱 Responsive layout */
+@media (max-width: 992px) {
+  .usb-grid {
+    grid-template-columns: repeat(3, minmax(120px, 1fr));
+  }
+}
+
+@media (max-width: 768px) {
+  .usb-grid {
+    grid-template-columns: repeat(2, minmax(120px, 1fr));
+  }
+}
+
+@media (max-width: 480px) {
+  .usb-grid {
+    grid-template-columns: repeat(1, minmax(120px, 1fr));
+  }
+}
+
+/* ⚡ Neon Orange Button (used for Login, View, PDF, etc.) */
+.btn-neon {
+  background-color: #ff6f00 !important; /* deep orange */
+  color: white !important;
+  border: none !important;
+  font-weight: 600;
+  box-shadow:
+    0 0 8px #ff9100,
+    0 0 20px #ffab40,
+    inset 0 0 6px #ffe0b2;
+  transition: all 0.3s ease-in-out;
+  text-shadow: 0 0 4px rgba(255, 255, 255, 0.7);
+  border-radius: 50px !important;
+}
+
+.btn-neon:hover {
+  background-color: #ff8f00 !important;
+  transform: scale(1.05);
+  box-shadow:
+    0 0 15px #ffb74d,
+    0 0 35px #ffd54f,
+    inset 0 0 10px #fff3e0;
+}
+
+.btn-neon:active {
+  transform: scale(0.95);
+  box-shadow:
+    0 0 10px #ff9100,
+    0 0 25px #ffab40,
+    inset 0 0 6px #ffe0b2;
+}
+
+.btn-neon-sm {
+  padding: 0.3rem 0.9rem !important;
+  font-size: 0.85rem;
+}
+
+
+/* Optional: give the login card a subtle glow like the neon buttons */
+.login-card-container .card {
+  border-radius: 16px;
+  background: linear-gradient(145deg, #d5b589, #f8f8f8);
+  box-shadow:
+    0 0 10px rgba(255, 111, 0, 0.3),
+    0 0 20px rgba(255, 171, 64, 0.2),
+    inset 0 0 6px rgba(255, 224, 178, 0.3);
+  transition: all 0.3s ease-in-out;
+}
+
+.login-card-container .card:hover {
+  transform: translateY(-4px);
+  box-shadow:
+    0 0 18px rgba(255, 111, 0, 0.5),
+    0 0 30px rgba(255, 171, 64, 0.4),
+    inset 0 0 10px rgba(255, 224, 178, 0.4);
+}
+
+
+/* 🌟 Glowing Pulse Animation for Connected USB Ports */
+@keyframes usbPulse {
+  0%, 100% {
+    filter: brightness(1.3) drop-shadow(0 0 4px #ff9100);
+  }
+  50% {
+    filter: brightness(1.8) drop-shadow(0 0 10px #ffd54f);
+  }
+}
+
+.active-usb {
+  animation: usbPulse 1.6s ease-in-out infinite;
+  transform-origin: center;
+}
+
+/* Optional subtle hover bounce */
+.usb-main-icon:hover {
+  transform: scale(1.1) rotate(2deg);
+}
+
+/* 🧩 Keeps USB grid visible across all states */
+.usb-grid-fixed-wrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 2rem auto;
+  transition: all 0.4s ease-in-out;
+}
+
+
+
+/* Subtle smooth fade-in animation */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Smooth phase transition */
+.fade-smooth {
+  opacity: 0;
+  transform: translateY(10px);
+  transition: opacity 0.4s ease, transform 0.4s ease;
+}
+.fade-smooth.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* 🎯 Fullscreen centered flex container for login */
+.login-phase-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  /* width: 100vw; */
+  background: transparent;
+  text-align: center;
+  overflow: hidden;
+  position: relative;
+}
+
+/* 🧭 Stack grid + login vertically and center horizontally */
+.login-center-stack {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 2.5rem;
+  /* width: 100%;
+  max-width: 1100px;
+  margin: 0 auto;
+  transform: translateX(-24%); */
+}
+
+/* ⚙️ Single Metallic Background (no clipping) */
+.usb-grid-wrapper {
+  background: linear-gradient(145deg, #1e1e1e 0%, #bfbfbf 100%) !important;
+  border-radius: 20px;
+  padding: 2rem 2.5rem 1.8rem 2.5rem;
+  box-shadow:
+    0 6px 20px rgba(0, 0, 0, 0.25),
+    inset 0 0 8px rgba(255, 255, 255, 0.15);
+  margin: 0 auto;
+  transition: all 0.4s ease;
+  width: auto !important;           /* ✅ prevent clipping */
+  max-width: none !important;       /* ✅ allow full grid width */
+  overflow: visible !important;     /* ✅ ensure last cell visible */
+}
+
+/* 💻 Proper 2×5 USB Grid Alignment */
+/* .usb-grid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);  
+  grid-template-rows: repeat(2, auto);
+  gap: 25px 40px;                        
+  justify-items: center;
+  align-items: center;
+  width: 100%;
+} */
+
+/* 🧩 USB Slot Styling (no change) */
+.usb-slot {
+  background: #d2e0b6;
+  border-radius: 12px;
+  padding: 0.8rem 0.5rem;
+  width: 150px;
+  height: 90px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.usb-slot:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.08);
+}
+
+
+
+/* 🧩 USB grid */
+.login-grid {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  max-width: 720px;
+  margin: 0 auto;
+}
+
+/* 💳 Login card */
+.login-card-box {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+}
+
+.login-card-box .card {
+  background: rgba(244, 224, 152, 0.95);
+  border-radius: 16px;
+  padding: 2rem;
+  box-shadow: 0 8px 28px rgba(0, 0, 0, 0.2);
+  min-width: 340px;
+  max-width: 420px;
+  transition: all 0.3s ease;
+}
+
+/* ✨ Hover effect */
+.login-card-box .card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 36px rgba(0, 0, 0, 0.25);
+}
+
+/* ⚙️ Fade-in animation */
+.fade-in {
+  animation: fadeInUp 0.5s ease;
+
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(25px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* 📱 Responsive fix for small screens */
+@media (max-width: 768px) {
+  .login-center-stack {
+    transform: none; /* no offset on small screens */
+    gap: 1.5rem;
+  }
+
+  .login-card-box .card {
+    min-width: 90%;
+  }
+}
+
+/* 📄 Pagination alignment fix */
+.dashboard-pagination {
+  display: flex;
+  justify-content: flex-end !important;
+  align-items: center;
+  margin-top: 1rem;
+  margin-bottom: 1rem;
+  padding-right: 1rem;
+  width: 100%;
+}
+
+.justify-content-cen  {
+  justify-content: center !important;
+}
+
+.align-items-cen {
+  align-items: center !important;
+}
+
+.text-cen {
+  text-align: center !important;
+}
+
+.mar-bottom-md {
+  margin-bottom: 1rem !important;
+}
+
+/* Overlay (background) */
+.pi-popup-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.45);
+  display: none;                 /* hidden by default */
+  justify-content: center;
+  align-items: center;
+  z-index: 9999;
+}
+
+.pi-popup-overlay.show {
+  display: flex;                 /* show when "show" is true */
+}
+
+/* Dialog container */
+.pi-popup-dialog {
+  width: 80%;
+  max-width: 900px;
+}
+
+/* Popup box */
+.pi-popup-content {
+  background: #fff;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 5px 25px rgba(0, 0, 0, 0.25);
+}
+
+/* Header */
+.pi-popup-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 14px 20px;
+  border-bottom: 1px solid #dee2e6;
+  background: #f8f9fa;
+}
+
+.pi-popup-title {
+  margin: 0;
+  font-size: 18px;
+  font-weight: 600;
+}
+
+/* Close button */
+.pi-popup-close {
+  background: none;
+  border: none;
+  font-size: 24px;
+  cursor: pointer;
+  line-height: 1;
+  padding: 0;
+}
+
+/* Body */
+.pi-popup-body {
+  padding: 20px;
+  max-height: 470px;
+  overflow-y: auto;
+}
+
+/* Footer */
+.pi-popup-footer {
+  padding: 12px 20px;
+  text-align: right;
+  border-top: 1px solid #dee2e6;
+  background: #f8f9fa;
+}
+
+.pi-popup-btn-close {
+  background: #6c757d;
+  color: #fff;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+/* Table */
+.pi-popup-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+}
+
+.pi-popup-table th,
+.pi-popup-table td {
+  padding: 10px;
+  border: 1px solid #ccc;
+}
+
+.pi-popup-table th {
+  background: #f1f1f1;
+  font-weight: 600;
+}

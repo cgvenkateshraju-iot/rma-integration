@@ -1,0 +1,1562 @@
+
+============ sysinfo ============
+
+Calix ONT GS5239E
+  GigEth ports:    5
+  POTS ports:      2       Slic:LE9540
+  RF ports:        0
+  MFG S/N:         662507121782
+  FSAN S/N:        CXNK01D1CCE5
+  SW Release Ver:  25.3.2.0.54
+  Kernel Version:  Linux 6.6.47 Sep 25 armv7l GNU/Linux 
+
+Running    : 25.3.2.0.54
+
+============ bspinfo ============
+
+      ont_type_string : GS5239E
+            module_id : 98 (0x62)
+        dtm_module_id : 0 (0x0)
+         manufacturer : Calix
+       num_feth_ports : 0
+       num_geth_ports : 4
+     num_10geth_ports : 1
+      num_gfast_ports : 0
+       num_pots_ports : 2
+         num_rf_ports : 0
+       num_usb2_ports : 1
+       num_usb3_ports : 0
+      num_wifi_radios : 3
+    num_mac_addresses : 13
+               mfg_sn : 662507121782
+              fsan_sn : CXNK01D1CCE5
+              gponPwd : 
+             mac_addr : 10:74:c5:b7:93:bc
+          part_number : 3000304612
+                 clei : BVMNG10ARB
+         country_code : US
+        firmware_flag : 0
+             wan_type : copper-ethernet (0)
+             wan_mode : 1
+           gfast_mode : 0
+            init_done : 0
+          ups_support : 1
+           gw_support : 1
+          poe_support : 0
+          puf_support : 1
+          gps_support : 0
+         lldp_support : 0
+    l2cp_port_support : 0
+10g_speedtest_support : 1
+             dual_soc : 0
+            work_mode : 1
+      lan_wan_support : 0
+   interface-mask-10g : 0x10
+        pluggable_wan : 0
+             meshonly : 0
+             virtual6 : 0
+    vendorProductInfo : ED (0x4544)
+     lan_port_devname : eth0 eth1 eth2 eth3 eth4
+     wan_port_devname : eth5
+lan_port_display_ports : 1 2 3 4 5
+wan_port_display_ports : 6
+wireless_5g_id_string : 
+        mfg_info_size : 0
+             mfg_info : (null)
+             mfg_date : 20250725
+           mfg_sw_ver : 25.2.500.251
+  clx_100_part_number : 1000596911
+       voice_led_ctrl : 1
+      voip_host_count : 1
+      mgmt_host_count : 0
+             soc_type : exos
+           en_wpa_key : 31905d3f0181821c
+---- label info ----
+                 ssid : CXNK01D1CCE5
+           encryption : AES
+              wpa_key : 0ffef66c868e8bc3
+           ip_address : 192.168.1.1
+             password : a32cfe8d
+            user_name : admin
+          support_pwd : a32cfe8d!5upporT
+
+============ dmesg ============
+
+[   20.402217] smart_antenna: module license 'Proprietary' taints kernel.
+[   20.402232] Disabling lock debugging due to kernel taint
+[   20.402236] smart_antenna: module license taints kernel.
+[   20.498157] wlan: [3137:I:ANY] qdf_ini_parse: Parse successful for INI file @ mlo_config.ini INI values read: 1
+[   20.498193] wlan: [3137:I:ANY] qdf_ini_section_parse: INI File: mlo_config.ini: Read 3 INI values from section MLO_GROUP_0
+[   20.498216] wlan: [3137:I:ANY] qdf_ini_section_parse: INI File: mlo_config.ini: Read 3 INI values from section MLO_SOC_CHIP_0
+[   20.498238] wlan: [3137:I:ANY] qdf_ini_section_parse: INI File: mlo_config.ini: Read 3 INI values from section MLO_SOC_CHIP_2
+[   20.498244] wlan: [3137:E:ANY] ol_ath_parse_mlo_params_section: ERROR: Invalid chip index for chip section 2; 2
+[   20.498244] 
+[   20.498249] wlan: [3137:I:ANY] init_mlo_cfg: fallback to default MLO config
+[   20.498262] cnss[39]: INFO: cnss_set_static_mlo_config: Default MLO Config updated for QCN9224_PCI2
+[   20.498267] cnss[3a]: INFO: cnss_set_static_mlo_config: Default MLO Config updated for QCN9224_PCI3
+[   20.498289] cnss[3a]: INFO: Default MLO configuration is set!
+[   20.506127] wlan: [3137:I:ANY] =======ol_if_register_wifi3_0==========
+[   20.506127] 
+[   20.515170] wlan: [3137:I:ANY] mlo_setup_update_total_socs: Grp_id 0 Total MLO socs = 2 links = 0
+[   20.515226] cnss[39]: INFO: Setting 0x32 to QRTR_NODE_ID_REG
+[   20.521038] cnss[39]: INFO: Value from QRTR_NODE_ID_REG: 0x32
+[   20.526766] mhi mhi1: Requested to power ON
+[   20.526783] mhi mhi1: Power on setup success
+[   21.058770] mhi mhi1: Wait for device to enter SBL or Mission mode
+[   21.058958] mhi mhi1: Reading NONCE from Endpoint
+[   21.059012] mhi mhi1: No license file passed in RSV1
+[   21.827697] cnss[39]: INFO: MHI status cb is called with reason MISSION MODE(5)
+[   21.827869] mhi_uci mhi1_LOOPBACK: channel:LOOPBACK successfully probed
+[   21.827975] wwan wwan0: port wwan0qcdm0 attached
+[   21.828032] cnss[39]: INFO: Waiting for FW ready. Device: 0x1109, FW ready timeout: 15 seconds
+[   21.836420] cnss[39]: INFO: QMI WLFW service connected, state: 0x1
+[   21.845386] cnss[39]: INFO: FW INI CFG file qcn9224/fw_ini_cfg.bin is present
+[   21.848658] cnss[39]: INFO: device_id : 0x1109 mem mode : [0]
+[   21.855869] cnss[39]: INFO: platform name: CALIX,GS5239E
+[   21.857025] cnss[39]: INFO: FW File 0 download
+[   21.873005] cnss[39]: INFO: Device memory info[0]: start = 0x10e000, size = 0x2000
+[   21.873029] cnss[39]: INFO: Device memory info[1]: start = 0x0, size = 0x0
+[   21.879466] cnss[39]: INFO: Device memory info[2]: start = 0x0, size = 0x0
+[   21.886316] cnss[39]: INFO: Device memory info[3]: start = 0x0, size = 0x0
+[   21.893174] cnss[39]: INFO: Target capability: chip_id: 0x0, chip_family: 0xb, board_id: 0xff, soc_id: 0x401a2200, fw_version: 0x15057fff, fw_build_timestamp: 2025-06-10 05:39, otp_version: 0x0 eeprom_caldata_read_timeout 0s bdf_dnld_method 1 regdb_mandatory 1 rxgainlut_support 1
+[   21.904619] cnss[39]: INFO: Downloading BDF: qcn9224/regdb.bin, size: 25656
+[   21.940389] cnss[39]: INFO: Downloading BDF: qcn9224/bdwlan.b0002, size: 100352
+[   21.965062] cnss[39]: INFO: Downloading BDF: qcn9224/caldata_3.b0002, size: 100352
+[   22.068753] cnss[39]: INFO: FW ready received for device 0x1109
+[   22.068784] cnss[39]: INFO: Sending mode message, mode: COLDBOOT CALIBRATION(7), state: 0xf
+[   23.331219] remoteproc remoteproc0: powering up cd00000.remoteproc
+[   23.331504] remoteproc remoteproc0: Booting fw image IPQ9574/q6_fw.mdt, size 1620
+[   23.331523] qcom-q6v5-wcss-sec cd00000.remoteproc: failed to get smem id
+[   23.334420] cnss[39]: INFO: Coldboot Calbration wait started for Device: 0x1109, timeout: 60 seconds
+[   23.341391] cnss[39]: INFO: Calibration took 1270 ms
+[   23.346421] cnss[39]: INFO: Coldboot Calibration completed successfully for device 0x1109
+[   23.448753] cnss[39]: INFO: Coldboot Calibration wait ended for device 0x1109
+[   23.448784] cnss[39]: INFO: Sending mode message, mode: OFF(4), state: 0x7
+[   23.456072] cnss[39]: INFO: QMI WLFW service disconnected, state: 0x26
+[   23.467769] cnss[39]: INFO: Switched from MHI SOC_RESET to RDDM state
+[   23.468156] cnss[39]: INFO: Shutting down QCN9224_PCI2
+[   23.518924] wwan wwan0: port wwan0qcdm0 disconnected
+[   23.519463] cnss[39]: INFO: cnss_pci_global_reset: PCIE_CFG_PCIE_STATUS: 0x00005640
+[   23.539495] cnss[39]: INFO: Setting MHI State to reset, current state: 0xff04
+[   23.539509] cnss[39]: INFO: __cnss_hif_get: driver_state: 0x0
+[   23.545616] wlan: [176:I:ANY] ol_ath_wifi_ssr: SSR event 0 bus_type 0
+[   23.545687] cnss[39]: INFO: Setting 0x32 to QRTR_NODE_ID_REG
+[   23.551349] cnss[39]: INFO: Value from QRTR_NODE_ID_REG: 0x32
+[   23.557071] mhi mhi1: Requested to power ON
+[   23.557100] mhi mhi1: Power on setup success
+[   23.681967] mhi mhi1: Wait for device to enter SBL or Mission mode
+[   23.682171] mhi mhi1: Reading NONCE from Endpoint
+[   23.682223] mhi mhi1: No license file passed in RSV1
+[   23.724140] qcom-q6v5-wcss-sec cd00000.remoteproc: m3 firmware IPQ9574/m3_fw.mdt loaded to DDR
+[   23.767078] remoteproc remoteproc0: remote processor cd00000.remoteproc is now up
+[   23.767104] cnss[2]: INFO: Waiting for FW ready. Device: 0xfffa, FW ready timeout: 15 seconds
+[   23.808818] cnss[2]: INFO: QMI WLFW service connected, state: 0x1
+[   23.812000] cnss[2]: INFO: device_id : 0xfffa mem mode : [0]
+[   23.813883] cnss[2]: INFO: platform name: CALIX,GS5239E
+[   23.823722] cnss[2]: INFO: Target capability: chip_id: 0x0, chip_family: 0x4, board_id: 0xff, soc_id: 0xffffffff, fw_version: 0x2d057fff, fw_build_timestamp: 2025-06-10 09:39, otp_version: 0x0 eeprom_caldata_read_timeout 0s bdf_dnld_method 1 regdb_mandatory 0 rxgainlut_support 0
+[   23.832202] cnss[2]: INFO: Downloading BDF: IPQ9574/regdb.bin, size: 24278
+[   23.862761] cnss[2]: INFO: Downloading BDF: IPQ9574/bdwlan.b20, size: 131072
+[   23.880797] cfg80211: failed to load regulatory.db
+[   23.924429] cnss[2]: INFO: Downloading BDF: IPQ9574/caldata.bin, size: 131072
+[   23.998801] cnss[2]: INFO: FW ready received for device 0xfffa
+[   23.998836] cnss[2]: INFO: Sending mode message, mode: COLDBOOT CALIBRATION(7), state: 0xf
+[   24.028234] cnss[3a]: INFO: Setting 0x33 to QRTR_NODE_ID_REG
+[   24.028267] cnss[3a]: INFO: Value from QRTR_NODE_ID_REG: 0x33
+[   24.032980] cnss[2]: INFO: Coldboot Calbration wait started for Device: 0xfffa, timeout: 60 seconds
+[   24.033606] mhi mhi0: Requested to power ON
+[   24.038631] mhi mhi0: Power on setup success
+[   24.208847] mhi mhi0: Wait for device to enter SBL or Mission mode
+[   24.209032] mhi mhi0: Reading NONCE from Endpoint
+[   24.209090] mhi mhi0: No license file passed in RSV1
+[   24.451169] cnss[39]: INFO: MHI status cb is called with reason MISSION MODE(5)
+[   24.451346] mhi_uci mhi1_LOOPBACK: channel:LOOPBACK successfully probed
+[   24.451452] wwan wwan0: port wwan0qcdm0 attached
+[   24.453404] wlan: [176:I:ANY] ol_ath_wifi_ssr: SSR event 1 bus_type 0
+[   24.453423] wlan: [176:I:ANY] ol_ath_wifi_ssr: Waiting for probe lock
+[   24.453428] wlan: [176:I:ANY] ol_ath_wifi_ssr: Starting Driver Probe
+[   24.453435] cnss[39]: INFO: Waiting for FW ready. Device: 0x1109, FW ready timeout: 15 seconds
+[   24.458496] cnss[39]: INFO: QMI WLFW service connected, state: 0x11
+[   24.469976] cnss[39]: INFO: FW INI CFG file qcn9224/fw_ini_cfg.bin is present
+[   24.472147] cnss[39]: INFO: device_id : 0x1109 mem mode : [0]
+[   24.479451] cnss[39]: INFO: platform name: CALIX,GS5239E
+[   24.479461] cnss[39]: INFO: MLO Capabilities added to QMI Host Cap msg
+[   24.492123] cnss[39]: INFO: FW File 0 download
+[   24.498502] cnss[39]: ERR: WARNING: More MLO global memory is reserved. Reserved size 0xd00000, Requested size 0xb80000.
+[   24.501370] cnss[39]: INFO: Resetting the MLO Global mem, memory size is 12058624
+[   24.530003] cnss[39]: INFO: Device memory info[0]: start = 0x10e000, size = 0x2000
+[   24.530039] cnss[39]: INFO: Device memory info[1]: start = 0x0, size = 0x0
+[   24.536467] cnss[39]: INFO: Device memory info[2]: start = 0x0, size = 0x0
+[   24.543368] cnss[39]: INFO: Device memory info[3]: start = 0x0, size = 0x0
+[   24.550205] cnss[39]: INFO: Target capability: chip_id: 0x0, chip_family: 0xb, board_id: 0xff, soc_id: 0x401a2200, fw_version: 0x15057fff, fw_build_timestamp: 2025-06-10 05:39, otp_version: 0x0 eeprom_caldata_read_timeout 0s bdf_dnld_method 1 regdb_mandatory 1 rxgainlut_support 1
+[   24.559824] cnss[39]: INFO: Downloading BDF: qcn9224/regdb.bin, size: 25656
+[   24.589599] cnss[39]: INFO: Downloading BDF: qcn9224/bdwlan.b0002, size: 100352
+[   24.610342] cnss[39]: INFO: Downloading BDF: qcn9224/caldata_3.b0002, size: 100352
+[   24.718769] cnss[39]: INFO: FW ready received for device 0x1109
+[   24.721214] cnss[39]: INFO: Sending mode message, mode: MISSION(0), state: 0x17
+[   24.978467] cnss[3a]: INFO: MHI status cb is called with reason MISSION MODE(5)
+[   24.978639] mhi_uci mhi0_LOOPBACK: channel:LOOPBACK successfully probed
+[   24.978771] wwan wwan1: port wwan1qcdm0 attached
+[   24.978833] cnss[3a]: INFO: Waiting for FW ready. Device: 0x1109, FW ready timeout: 15 seconds
+[   24.989967] cnss[3a]: INFO: QMI WLFW service connected, state: 0x1
+[   24.998826] cnss[3a]: INFO: FW INI CFG file qcn9224/fw_ini_cfg.bin is present
+[   24.999429] cnss[3a]: INFO: device_id : 0x1109 mem mode : [0]
+[   25.006651] cnss[3a]: INFO: platform name: CALIX,GS5239E
+[   25.007872] cnss[3a]: INFO: FW File 0 download
+[   25.029932] cnss[3a]: INFO: Device memory info[0]: start = 0x10e000, size = 0x2000
+[   25.029966] cnss[3a]: INFO: Device memory info[1]: start = 0x0, size = 0x0
+[   25.036389] cnss[3a]: INFO: Device memory info[2]: start = 0x0, size = 0x0
+[   25.043257] cnss[3a]: INFO: Device memory info[3]: start = 0x0, size = 0x0
+[   25.050112] cnss[3a]: INFO: Target capability: chip_id: 0x0, chip_family: 0xb, board_id: 0xff, soc_id: 0x401a2200, fw_version: 0x15057fff, fw_build_timestamp: 2025-06-10 05:39, otp_version: 0x0 eeprom_caldata_read_timeout 0s bdf_dnld_method 1 regdb_mandatory 1 rxgainlut_support 1
+[   25.059869] cnss[3a]: INFO: Downloading BDF: qcn9224/regdb.bin, size: 25656
+[   25.094379] cnss[3a]: INFO: Downloading BDF: qcn9224/bdwlan.b0004, size: 102400
+[   25.120570] cnss[3a]: INFO: Downloading BDF: qcn9224/caldata_4.b0004, size: 102400
+[   25.208060] cnss[2]: INFO: Calibration took 1200 ms
+[   25.208107] cnss[2]: INFO: Coldboot Calibration completed successfully for device 0xfffa
+[   25.218775] cnss[3a]: INFO: FW ready received for device 0x1109
+[   25.220084] cnss[3a]: INFO: Sending mode message, mode: COLDBOOT CALIBRATION(7), state: 0xf
+[   25.258759] cnss[2]: INFO: Coldboot Calibration wait ended for device 0xfffa
+[   25.258797] cnss[2]: INFO: Sending mode message, mode: OFF(4), state: 0x7
+[   25.288531] cnss[2]: INFO: QMI WLFW service disconnected, state: 0x26
+[   25.303294] remoteproc remoteproc0: stopped remote processor cd00000.remoteproc
+[   26.025590] cnss[39]: INFO: Starting QDSS for QCN9224_PCI2
+[   26.025624] cnss[39]: INFO: Sending QDSS config download message, state: 0x17
+[   26.039679] cnss[39]: INFO: No Custom QDSS config found, loading default file qcn9224/qdss_trace_config.bin
+[   26.041763] wlan: [176:D:dfs] WLAN_DEBUG_DFS1 : dfs_psoc_obj_create_notification: DFS obj attach to psoc successfully
+[   26.045012] cnss[39]: INFO: Sending QDSS Mode 1, option 0
+[   26.055082] wlan: [176:I:ANY] qdf_ini_parse: INI file parse fail: invalid file format
+[   26.055114] wlan: [176:E:CONFIG] cfg_ini_parse_to_store: Failed to parse *.ini file @ QCN9224.ini; status:4
+[   26.067479] wlan: [176:I:ANY] qdf_ini_parse: Parse successful for INI file @ internal/QCN9224_i.ini INI values read: 130
+[   26.068209] wlan: [176:I:ANY] qdf_ini_section_parse: INI File: internal/QCN9224_i.ini: Read 6 INI values from section 512M_OR_DP_MON_4CHAIN
+[   26.068273] wlan: [176:I:ANY] mlo_setup_update_num_links: Grp_id 0 Total MLO links = 1
+[   26.088778] cnss[39]: INFO: cnss_set_pci_link_speed_width The PCI Generation is 3
+[   26.158876] cnss[39]: INFO: cnss_set_pci_link_speed_width The PCI link width is 2
+[   26.158927] wlan: [176:I:ANY] ol_ath_soc_attach: WDS Extended is enabled
+[   26.158934] wlan: [176:I:ANY] osif_mldev_register_ops: MLD netdev MONITOR  mode 0
+[   26.160503] 4f9eeb60: PPE-DS alloc successful
+[   26.190273] wlan: [176:I:ANY] ol_target_init_complete: CDP soc:0 attach success
+[   26.191649] wlan: [40:I:TIF] HE_CAP Info = 9a18010d
+[   26.191666] wlan: [40:I:TIF] Num HW modes = 1
+[   26.191672] wlan: [40:I:TIF] Num PHY = 1
+[   26.191678] wlan: [40:I:TIF] FW Build Version (Ext.) = 536871562
+[   26.191683] wlan: [40:I:TIF] HDL Version: MajorVersion.MinorVersion = 10.10
+[   26.191691] wlan: [40:I:TIF] 11BE suport 1 
+[   26.191696] wlan: [40:I:TIF] Preferred HW Mode = 0 Num Radios = 1
+[   26.191748] wlan: [40:W:TIF] add_11ax_mode_flags: 11AX wireless modes are not populated by the target in reg capabilities, adding 11AX wireless modes
+[   26.191757] wlan: [40:I:TIF] init_deinit_add_11ax_modes: hw_mode_id = 0 phy_id = 0 wireless modes = 0
+[   26.191767] wlan: [40:I:ANY] BDF version: 2 CAL version: 2 Status: 0
+[   26.192625] wlan: [40:I:ANY] Rx FST attach successful, #entries:2048
+[   26.192625] 
+[   26.192639] wlan: [40:I:TIF] init_deinit_alloc_pdevs: CDP PDEV: 0 ATTACH success
+[   26.193024] wlan: [40:I:ANY] qdf_ini_section_parse: INI File: internal/QCN9224_i.ini: Read 9 INI values from section 5G
+[   26.193037] wlan: [40:I:MBSSIE] ol_ath_ema_init_ctx: mbss_ie_enable :0x0 
+[   26.193041] wlan: [40:I:MBSSIE] ol_ath_ema_init_ctx: max_pp: 10
+[   26.193047] wlan: [40:I:MBSSIE] ol_ath_ema_sanitize_vendor_ie_config: vendor_ie_config_low: 0x77777777
+[   26.193052] wlan: [40:I:MBSSIE] ol_ath_ema_sanitize_vendor_ie_config: vendor_ie_config_high: 0x77777777
+[   26.193057] wlan: [40:I:MBSSIE] ol_ath_ema_sanitize_vendor_ie_config: vendor_ie_size_limit: 128
+[   26.193062] wlan: [40:I:MBSSIE] ol_ath_ema_sanitize_optional_ie_config: optional_ie_size_limit: 166
+[   26.193066] wlan: [40:I:MBSSIE] ol_ath_ema_init_ctx:  max_pp:10  max_ngroups:1 
+[   26.193071] wlan: [40:I:TIF] ol_ath_ema_get_max_pp_single_group: ema_ap_max_pp: 6
+[   26.193075] wlan: [40:I:MBSSIE] ol_ath_ema_determine_max_pp: max_ngroup: 1
+[   26.193079] wlan: [40:I:MBSSIE] ol_ath_ema_determine_max_pp: grp_sz:     16
+[   26.193083] wlan: [40:I:MBSSIE] ol_ath_ema_determine_max_pp: max_pp:     6
+[   26.193087] wlan: [40:I:MBSSIE] ol_ath_ema_init_ctx: rnr_6ghz_adv_override:0
+[   26.193267] wlan: [40:I:ANY] qdf_ini_section_parse: INI File: internal/QCN9224_i.ini: Read 1 INI values from section SINGLE_PHY_5G
+[   26.193280] wlan: [40:I:TIF] init_deinit_get_total_num_ema_vaps: Psoc: 0 n_radios: 1 ema_max_vap_cnt: 0
+[   26.193286] wlan: [40:I:TIF] init_deinit_get_total_num_vdevs_for_soc: num_vdevs: 17
+[   26.193291] wlan: [40:I:TIF] init_deinit_get_total_num_ema_vaps: Psoc: 0 n_radios: 1 ema_max_vap_cnt: 0
+[   26.193297] wlan: [40:I:TIF] init_deinit_get_total_num_vdevs_for_soc: num_vdevs: 17
+[   26.193303] wlan: [40:I:TIF] init_deinit_get_total_num_ema_vaps: Psoc: 0 n_radios: 1 ema_max_vap_cnt: 0
+[   26.193308] wlan: [40:I:TIF] init_deinit_get_total_num_vdevs_for_soc: num_vdevs: 17
+[   26.193313] wlan: [40:I:TIF] init_deinit_get_total_num_ema_vaps: Psoc: 0 n_radios: 1 ema_max_vap_cnt: 0
+[   26.193318] wlan: [40:I:TIF] init_deinit_get_total_num_vdevs_for_soc: num_vdevs: 17
+[   26.201263] wlan: [40:I:TIF] init_deinit_update_pdev_tgt_info: CDP PDEV: 0 INIT success
+[   26.473493] wlan: [40:I:MLO_MGR] mlo_setup_update_soc_ready: SoC updated to mld grp 0 , chip idx 0 num soc 1
+[   26.473510] wlan: [40:E:TIF] init_deinit_ready_event_handler: Host Requested 529 peers. FW Supports 273 peers
+[   26.473573] wlan: [40:I:ANY] mlo_setup_link_ready: Pdev updated to Grp id 0 mld link 0 num_links 1 hw link id 0 Valid bitmap 1 tot links 1 num soc 1 tot soc 2
+[   26.473846] wlan: [176:E:TIF] target_if_mlo_register_event_handler: Couldn't register handler for link switch WMI event 11
+[   26.473905] wlan: [176:I:ANY] __ol_ath_attach: soc(0xec96b821): soc0 pdev: wifi0
+[   26.474488] wlan: [176:I:TIF] ol_ath_pdev_regdmn_init:  phy id = 0 Modes supported
+[   26.474497] wlan: [176:I:TIF] ol_ath_pdev_regdmn_init:  11b = 0 11g = 0 11a = 1 11n = 1 11ac = 1 11ax = 1
+[   26.474502] wlan: [176:I:TIF] ol_ath_pdev_regdmn_init:  11be = 1
+[   26.474510] wlan: [176:I:TIF] ol_ath_pdev_regdmn_init:  Reg cap - phy_id = 0 supp_bnd = 2, modes = 1f2f97f9001, lo_2ghz = 0, hi_2ghz = 0 lo_5ghz = 5170, hi_5ghz = 5835
+[   26.474521] wlan: [176:I:ANY] ol_ath_update_ext_eht_caps: 11be 5G supported case
+[   26.474567] wlan: [176:I:ANY] ol_ath_dev_attach: Macreq Ext enabled=0
+[   26.475496] wlan: [176:I:ANY] wlan_scan_update_channel_list: num_chan: 25
+[   26.475985] wlan: [176:E:CFR] wlan_cfr_pdev_open: cfr is disabled
+[   26.475996] wlan: [176:I:ANY] ol_ath_pdev_host_trig_txbf_sounding_init: TxBF Standalone Sounding is not enabled
+[   26.476013] wlan: [176:I:ANY] ol_ath_pdev_attach: Registered peer wdi events
+[   26.476090] wlan: [176:I:ANY] ol_ath_pri20_cfg_blockchanlist_parse: cfg block channel list is empty
+[   26.476100] wlan: [176:E:ANY] ol_ath_parse_wideband_support: Radio does not support wideband. Disabling
+[   26.476191] wlan: [176:I:ANY] ieee80211_cfg80211_mld_wiphy_update_band: Initialized iface_combinations on radio 0
+[   26.476197] wlan: [176:I:ANY] ieee80211_cfg80211_mld_wiphy_update_band: Number of 2G Channels: 0 5G Channels: 25 6G Channels: 0 
+[   26.476855] wlan: [176:I:Dynamic Mode Change] ol_ath_check_and_reconfig_hw_mode: Running with HW mode = 0
+[   26.477120] wlan: [176:E:ANY] ol_ath_get_fw_recov_mode: Target supports retaining MLO peer on non-asserted SoC with Mode1 recovery
+[   26.526172] cnss[3a]: INFO: Coldboot Calbration wait started for Device: 0x1109, timeout: 60 seconds
+[   26.528804] cnss[2]: INFO: Previous target probe took 1230 ms
+[   26.533210] ***** Fast boot VAP mode is disabled wifi0 *****
+[   26.534365] cnss[2]: INFO: __cnss_subsystem_get: driver_state: 0x0
+[   26.534378] remoteproc remoteproc0: powering up cd00000.remoteproc
+[   26.540094] remoteproc remoteproc0: Booting fw image IPQ9574/q6_fw.mdt, size 1620
+[   26.540117] qcom-q6v5-wcss-sec cd00000.remoteproc: failed to get smem id
+[   26.551643] qcom-q6v5-wcss-sec cd00000.remoteproc: m3 firmware IPQ9574/m3_fw.mdt loaded to DDR
+[   26.551669] wlan: [41:I:ANY] ol_ath_wifi_ssr: SSR event 0 bus_type 1
+[   26.594689] wlan: [41:I:ANY] ol_ath_wifi_ssr: SSR event 1 bus_type 1
+[   26.594710] wlan: [41:I:ANY] ol_ath_wifi_ssr: Waiting for probe lock
+[   26.594715] wlan: [41:I:ANY] ol_ath_wifi_ssr: Starting Driver Probe
+[   26.594723] cnss[2]: INFO: Waiting for FW ready. Device: 0xfffa, FW ready timeout: 15 seconds
+[   26.646552] cnss[2]: INFO: QMI WLFW service connected, state: 0x1
+[   26.649738] cnss[2]: INFO: device_id : 0xfffa mem mode : [0]
+[   26.651626] cnss[2]: INFO: platform name: CALIX,GS5239E
+[   26.661484] cnss[2]: INFO: Target capability: chip_id: 0x0, chip_family: 0x4, board_id: 0xff, soc_id: 0xffffffff, fw_version: 0x2d057fff, fw_build_timestamp: 2025-06-10 09:39, otp_version: 0x0 eeprom_caldata_read_timeout 0s bdf_dnld_method 1 regdb_mandatory 0 rxgainlut_support 0
+[   26.668036] cnss[2]: INFO: Downloading BDF: IPQ9574/regdb.bin, size: 24278
+[   26.700597] cnss[2]: INFO: Downloading BDF: IPQ9574/bdwlan.b20, size: 131072
+[   26.760949] cnss[2]: INFO: Downloading BDF: IPQ9574/caldata.bin, size: 131072
+[   26.948871] cnss[2]: INFO: FW ready received for device 0xfffa
+[   26.949048] wlan: [41:I:ANY] pld_ahb_wlan_enable: cnss_mode: Mission mode 
+[   26.954374] cnss[2]: INFO: Sending mode message, mode: MISSION(0), state: 0x7
+[   26.961285] wlan: [41:D:dfs] WLAN_DEBUG_DFS1 : dfs_psoc_obj_create_notification: DFS obj attach to psoc successfully
+[   26.965388] wlan: [41:I:ANY] qdf_ini_parse: INI file parse fail: invalid file format
+[   26.965402] wlan: [41:E:CONFIG] cfg_ini_parse_to_store: Failed to parse *.ini file @ QCA9574.ini; status:4
+[   26.968707] wlan: [41:E:CONFIG] cfg_bool_item_handler: dp_rx_hash=0xF - Invalid format (status 16); Using default 'true'
+[   26.974307] wlan: [41:I:ANY] qdf_ini_parse: Parse successful for INI file @ internal/QCA9574_i.ini INI values read: 96
+[   26.974744] wlan: [41:I:ANY] qdf_ini_section_parse: INI File: internal/QCA9574_i.ini: Read 4 INI values from section 512M_OR_DP_MON_4CHAIN
+[   26.974952] wlan: [41:I:ANY] ol_ath_soc_attach: WDS Extended is enabled
+[   26.989631] wlan: [41:I:ANY] ol_target_init_complete: CDP soc:1 attach success
+[   26.990184] wlan: [40:I:TIF] HE_CAP Info = 9a18010d
+[   26.990196] wlan: [40:I:TIF] Num HW modes = 1
+[   26.990201] wlan: [40:I:TIF] Num PHY = 1
+[   26.990205] wlan: [40:I:TIF] FW Build Version (Ext.) = 536870912
+[   26.990209] wlan: [40:I:TIF] HDL Version: MajorVersion.MinorVersion = 0.00
+[   26.990216] wlan: [40:I:TIF] Preferred HW Mode = 0 Num Radios = 1
+[   26.990237] wlan: [40:W:TIF] add_11ax_mode_flags: 11AX wireless modes are not populated by the target in reg capabilities, adding 11AX wireless modes
+[   26.990244] wlan: [40:I:TIF] init_deinit_add_11ax_modes: hw_mode_id = 0 phy_id = 0 wireless modes = 0
+[   26.990254] wlan: [40:I:ANY] BDF version: 1 CAL version: 1 Status: 0
+[   26.990264] wlan: [40:E:TIF] tgt_if_set_reg_afc_configure: service afc support not enable
+[   26.990706] wlan: [40:I:TIF] init_deinit_alloc_pdevs: CDP PDEV: 0 ATTACH success
+[   26.990847] wlan: [40:I:ANY] qdf_ini_section_parse: INI File: internal/QCA9574_i.ini: Read 5 INI values from section 2G
+[   26.990858] wlan: [40:I:MBSSIE] ol_ath_ema_init_ctx: mbss_ie_enable :0x0 
+[   26.990862] wlan: [40:I:MBSSIE] ol_ath_ema_init_ctx: max_pp: 10
+[   26.990869] wlan: [40:I:MBSSIE] ol_ath_ema_sanitize_vendor_ie_config: vendor_ie_config_low: 0x77777777
+[   26.990874] wlan: [40:I:MBSSIE] ol_ath_ema_sanitize_vendor_ie_config: vendor_ie_config_high: 0x77777777
+[   26.990879] wlan: [40:I:MBSSIE] ol_ath_ema_sanitize_vendor_ie_config: vendor_ie_size_limit: 128
+[   26.990884] wlan: [40:I:MBSSIE] ol_ath_ema_sanitize_optional_ie_config: optional_ie_size_limit: 166
+[   26.990889] wlan: [40:I:MBSSIE] ol_ath_ema_init_ctx:  max_pp:10  max_ngroups:1 
+[   26.990895] wlan: [40:I:TIF] ol_ath_ema_get_max_pp_single_group: ema_ap_max_pp: 6
+[   26.990899] wlan: [40:I:MBSSIE] ol_ath_ema_determine_max_pp: max_ngroup: 1
+[   26.990903] wlan: [40:I:MBSSIE] ol_ath_ema_determine_max_pp: grp_sz:     16
+[   26.990907] wlan: [40:I:MBSSIE] ol_ath_ema_determine_max_pp: max_pp:     6
+[   26.990912] wlan: [40:I:MBSSIE] ol_ath_ema_init_ctx: rnr_6ghz_adv_override:0
+[   26.990956] wlan: [40:I:ANY] qdf_ini_section_parse: INI File: internal/QCA9574_i.ini: Read 0 INI values from section SINGLE_PHY_2G
+[   26.990965] wlan: [40:E:TIF] init_deinit_set_per_pdev_mbssid_config: Large beacon not supported. !!Configured max_mgmt_frm_sz:2000
+[   26.990972] wlan: [40:I:TIF] init_deinit_get_total_num_ema_vaps: Psoc: 1 n_radios: 1 ema_max_vap_cnt: 0
+[   26.990979] wlan: [40:I:TIF] init_deinit_get_total_num_vdevs_for_soc: num_vdevs: 17
+[   26.990985] wlan: [40:I:TIF] init_deinit_get_total_num_ema_vaps: Psoc: 1 n_radios: 1 ema_max_vap_cnt: 0
+[   26.990990] wlan: [40:I:TIF] init_deinit_get_total_num_vdevs_for_soc: num_vdevs: 17
+[   26.990996] wlan: [40:I:TIF] init_deinit_get_total_num_ema_vaps: Psoc: 1 n_radios: 1 ema_max_vap_cnt: 0
+[   26.991001] wlan: [40:I:TIF] init_deinit_get_total_num_vdevs_for_soc: num_vdevs: 17
+[   26.991006] wlan: [40:I:TIF] init_deinit_get_total_num_ema_vaps: Psoc: 1 n_radios: 1 ema_max_vap_cnt: 0
+[   26.991010] wlan: [40:I:TIF] init_deinit_get_total_num_vdevs_for_soc: num_vdevs: 17
+[   26.993262] wlan: [40:I:TIF] init_deinit_update_pdev_tgt_info: CDP PDEV: 0 INIT success
+[   27.160468] wlan: [41:I:ANY] __ol_ath_attach: soc(0x7a3d4391): soc1 pdev: wifi1
+[   27.161044] wlan: [41:I:TIF] ol_ath_pdev_regdmn_init:  phy id = 0 Modes supported
+[   27.161051] wlan: [41:I:TIF] ol_ath_pdev_regdmn_init:  11b = 1 11g = 1 11a = 0 11n = 1 11ac = 1 11ax = 1
+[   27.161058] wlan: [41:I:TIF] ol_ath_pdev_regdmn_init:  Reg cap - phy_id = 0 supp_bnd = 1, modes = 680680c, lo_2ghz = 2312, hi_2ghz = 2732 lo_5ghz = 0, hi_5ghz = 0
+[   27.161101] wlan: [41:I:ANY] ol_ath_dev_attach: Macreq Ext enabled=0
+[   27.161526] wlan: [41:I:ANY] wlan_scan_update_channel_list: num_chan: 11
+[   27.161557] wlan: [41:E:ANY] ol_ath_pdev_attach: Error: LED GPIO is not configured!!
+[   27.162513] wlan: [41:I:ANY] ol_ath_pdev_host_trig_txbf_sounding_init: TxBF Standalone Sounding is not enabled
+[   27.162552] wlan: [41:I:ANY] ol_ath_pri20_cfg_blockchanlist_parse: cfg block channel list is empty
+[   27.162559] wlan: [41:E:ANY] ol_ath_parse_wideband_support: Radio does not support wideband. Disabling
+[   27.163292] wlan: [41:I:Dynamic Mode Change] ol_ath_check_and_reconfig_hw_mode: Running with HW mode = 0
+[   27.163544] wlan: [41:E:ANY] ol_ath_get_fw_recov_mode: Target supports retaining MLO peer on non-asserted SoC with Mode1 recovery
+[   27.163620] remoteproc remoteproc0: remote processor cd00000.remoteproc is now up
+[   27.217247] ***** Fast boot VAP mode is disabled wifi1 *****
+[   29.371539] FAT-fs (sda1): utf8 is not a recommended IO charset for FAT filesystems, filesystem will be case sensitive!
+[   34.570772] Skip hotplug events from /bin/sh/sbin/hotplug-callieee80211
+[   35.542931] Skip hotplug events from /bin/sh/sbin/hotplug-callieee80211
+[   49.903289] cnss[3a]: INFO: Calibration took 24680 ms
+[   49.903329] cnss[3a]: INFO: Coldboot Calibration completed successfully for device 0x1109
+[   49.978745] cnss[3a]: INFO: Coldboot Calibration wait ended for device 0x1109
+[   49.978764] cnss[3a]: INFO: Sending mode message, mode: OFF(4), state: 0x7
+[   49.986021] cnss[3a]: INFO: QMI WLFW service disconnected, state: 0x6
+[   49.997866] cnss[3a]: INFO: Switched from MHI SOC_RESET to RDDM state
+[   49.998127] cnss[3a]: INFO: Shutting down QCN9224_PCI3
+[   50.048890] wwan wwan1: port wwan1qcdm0 disconnected
+[   50.049487] cnss[3a]: INFO: cnss_pci_global_reset: PCIE_CFG_PCIE_STATUS: 0x00005640
+[   50.069511] cnss[3a]: INFO: Setting MHI State to reset, current state: 0xff04
+[   50.069519] cnss[3a]: INFO: Previous target probe took 0 ms
+[   50.075611] cnss[3a]: INFO: __cnss_hif_get: driver_state: 0x0
+[   50.081003] wlan: [176:I:ANY] ol_ath_wifi_ssr: SSR event 0 bus_type 0
+[   50.081058] cnss[3a]: INFO: Setting 0x33 to QRTR_NODE_ID_REG
+[   50.086897] cnss[3a]: INFO: Value from QRTR_NODE_ID_REG: 0x33
+[   50.092637] mhi mhi0: Requested to power ON
+[   50.092655] mhi mhi0: Power on setup success
+[   50.258768] mhi mhi0: Wait for device to enter SBL or Mission mode
+[   50.258948] mhi mhi0: Reading NONCE from Endpoint
+[   50.258999] mhi mhi0: No license file passed in RSV1
+[   51.027805] cnss[3a]: INFO: MHI status cb is called with reason MISSION MODE(5)
+[   51.027814] wlan: [176:I:ANY] ol_ath_wifi_ssr: SSR event 1 bus_type 0
+[   51.027834] wlan: [176:I:ANY] ol_ath_wifi_ssr: Waiting for probe lock
+[   51.027839] wlan: [176:I:ANY] ol_ath_wifi_ssr: Starting Driver Probe
+[   51.027846] cnss[3a]: INFO: Waiting for FW ready. Device: 0x1109, FW ready timeout: 15 seconds
+[   51.027947] mhi_uci mhi0_LOOPBACK: channel:LOOPBACK successfully probed
+[   51.034017] wwan wwan1: port wwan1qcdm0 attached
+[   51.036682] cnss[3a]: INFO: QMI WLFW service connected, state: 0x11
+[   51.043782] cnss[3a]: INFO: FW INI CFG file qcn9224/fw_ini_cfg.bin is present
+[   51.048761] cnss[3a]: INFO: device_id : 0x1109 mem mode : [0]
+[   51.056042] cnss[3a]: INFO: platform name: CALIX,GS5239E
+[   51.056047] cnss[3a]: INFO: MLO Capabilities added to QMI Host Cap msg
+[   51.068299] cnss[3a]: INFO: FW File 0 download
+[   51.080121] cnss[3a]: INFO: Device memory info[0]: start = 0x10e000, size = 0x2000
+[   51.080140] cnss[3a]: INFO: Device memory info[1]: start = 0x0, size = 0x0
+[   51.086566] cnss[3a]: INFO: Device memory info[2]: start = 0x0, size = 0x0
+[   51.093432] cnss[3a]: INFO: Device memory info[3]: start = 0x0, size = 0x0
+[   51.100293] cnss[3a]: INFO: Target capability: chip_id: 0x0, chip_family: 0xb, board_id: 0xff, soc_id: 0x401a2200, fw_version: 0x15057fff, fw_build_timestamp: 2025-06-10 05:39, otp_version: 0x0 eeprom_caldata_read_timeout 0s bdf_dnld_method 1 regdb_mandatory 1 rxgainlut_support 1
+[   51.109881] cnss[3a]: INFO: Downloading BDF: qcn9224/regdb.bin, size: 25656
+[   51.138203] cnss[3a]: INFO: Downloading BDF: qcn9224/bdwlan.b0004, size: 102400
+[   51.158824] cnss[3a]: INFO: Downloading BDF: qcn9224/caldata_4.b0004, size: 102400
+[   51.278749] cnss[3a]: INFO: FW ready received for device 0x1109
+[   51.281098] cnss[3a]: INFO: Sending mode message, mode: MISSION(0), state: 0x17
+[   52.492692] cnss[3a]: INFO: Starting QDSS for QCN9224_PCI3
+[   52.492707] cnss[3a]: INFO: Sending QDSS config download message, state: 0x17
+[   52.497131] cnss[3a]: INFO: No Custom QDSS config found, loading default file qcn9224/qdss_trace_config.bin
+[   52.506077] wlan: [176:D:dfs] WLAN_DEBUG_DFS1 : dfs_psoc_obj_create_notification: DFS obj attach to psoc successfully
+[   52.506133] wlan: [176:I:ANY] qdf_ini_parse: INI file parse fail: invalid file format
+[   52.506139] wlan: [176:E:CONFIG] cfg_ini_parse_to_store: Failed to parse *.ini file @ QCN9224.ini; status:4
+[   52.506808] wlan: [176:I:ANY] qdf_ini_section_parse: INI File: internal/QCN9224_i.ini: Read 6 INI values from section 512M_OR_DP_MON_4CHAIN
+[   52.506860] wlan: [176:I:ANY] mlo_setup_update_num_links: Grp_id 0 Total MLO links = 2
+[   52.509392] cnss[3a]: INFO: Sending QDSS Mode 1, option 0
+[   52.528749] cnss[3a]: INFO: cnss_set_pci_link_speed_width The PCI Generation is 3
+[   52.598747] cnss[3a]: INFO: cnss_set_pci_link_speed_width The PCI link width is 2
+[   52.598772] wlan: [176:I:ANY] ol_ath_soc_attach: WDS Extended is enabled
+[   52.598778] wlan: [176:I:ANY] osif_mldev_register_ops: MLD netdev MONITOR  mode 0
+[   52.599943] 61d46b60: PPE-DS alloc successful
+[   52.617127] wlan: [176:I:ANY] ol_target_init_complete: CDP soc:2 attach success
+[   52.618245] wlan: [40:I:TIF] HE_CAP Info = 9a18010d
+[   52.618252] wlan: [40:I:TIF] Num HW modes = 1
+[   52.618257] wlan: [40:I:TIF] Num PHY = 1
+[   52.618261] wlan: [40:I:TIF] FW Build Version (Ext.) = 536871562
+[   52.618266] wlan: [40:I:TIF] HDL Version: MajorVersion.MinorVersion = 10.10
+[   52.618272] wlan: [40:I:TIF] 11BE suport 1 
+[   52.618276] wlan: [40:I:TIF] Preferred HW Mode = 0 Num Radios = 1
+[   52.618674] wlan: [40:W:TIF] add_11ax_mode_flags: 11AX wireless modes are not populated by the target in reg capabilities, adding 11AX wireless modes
+[   52.618681] wlan: [40:I:TIF] init_deinit_add_11ax_modes: hw_mode_id = 0 phy_id = 0 wireless modes = 0
+[   52.618691] wlan: [40:I:ANY] BDF version: 2 CAL version: 2 Status: 0
+[   52.619061] wlan: [40:I:TIF] init_deinit_alloc_pdevs: CDP PDEV: 0 ATTACH success
+[   52.619458] wlan: [40:I:ANY] qdf_ini_section_parse: INI File: internal/QCN9224_i.ini: Read 9 INI values from section 6G
+[   52.619469] wlan: [40:I:MBSSIE] ol_ath_ema_init_ctx: mbss_ie_enable :0x0 
+[   52.619474] wlan: [40:I:MBSSIE] ol_ath_ema_init_ctx: max_pp: 10
+[   52.619481] wlan: [40:I:MBSSIE] ol_ath_ema_sanitize_vendor_ie_config: vendor_ie_config_low: 0x77777777
+[   52.619486] wlan: [40:I:MBSSIE] ol_ath_ema_sanitize_vendor_ie_config: vendor_ie_config_high: 0x77777777
+[   52.619490] wlan: [40:I:MBSSIE] ol_ath_ema_sanitize_vendor_ie_config: vendor_ie_size_limit: 128
+[   52.619495] wlan: [40:I:MBSSIE] ol_ath_ema_sanitize_optional_ie_config: optional_ie_size_limit: 166
+[   52.619500] wlan: [40:I:MBSSIE] ol_ath_ema_init_ctx:  max_pp:10  max_ngroups:1 
+[   52.619505] wlan: [40:I:TIF] ol_ath_ema_get_max_pp_single_group: ema_ap_max_pp: 6
+[   52.619510] wlan: [40:I:MBSSIE] ol_ath_ema_determine_max_pp: max_ngroup: 1
+[   52.619514] wlan: [40:I:MBSSIE] ol_ath_ema_determine_max_pp: grp_sz:     16
+[   52.619518] wlan: [40:I:MBSSIE] ol_ath_ema_determine_max_pp: max_pp:     6
+[   52.619522] wlan: [40:I:MBSSIE] ol_ath_ema_init_ctx: rnr_6ghz_adv_override:0
+[   52.619695] wlan: [40:I:ANY] qdf_ini_section_parse: INI File: internal/QCN9224_i.ini: Read 1 INI values from section SINGLE_PHY_6G
+[   52.619703] wlan: [40:I:ANY] wlan_rnr_register_soc: local id for soc_idx: 2 is 0
+[   52.619709] wlan: [40:I:TIF] init_deinit_set_per_pdev_mbssid_config: MBSSID feature enabled for 6ghz pdev  - pdev_idx: 0
+[   52.619714] wlan: [40:I:TIF] init_deinit_set_per_pdev_mbssid_config: EMA AP feature enabled for 6Ghz pdev - pdev_idx: 0
+[   52.619720] wlan: [40:I:TIF] init_deinit_get_total_num_ema_vaps: Psoc: 2 n_radios: 1 ema_max_vap_cnt: 16
+[   52.619725] wlan: [40:I:TIF] init_deinit_get_total_num_vdevs_for_soc: num_vdevs: 17
+[   52.619731] wlan: [40:I:TIF] init_deinit_get_total_num_ema_vaps: Psoc: 2 n_radios: 1 ema_max_vap_cnt: 16
+[   52.619735] wlan: [40:I:TIF] init_deinit_get_total_num_vdevs_for_soc: num_vdevs: 17
+[   52.619741] wlan: [40:I:TIF] init_deinit_get_total_num_ema_vaps: Psoc: 2 n_radios: 1 ema_max_vap_cnt: 16
+[   52.619745] wlan: [40:I:TIF] init_deinit_get_total_num_vdevs_for_soc: num_vdevs: 17
+[   52.619750] wlan: [40:I:TIF] init_deinit_get_total_num_ema_vaps: Psoc: 2 n_radios: 1 ema_max_vap_cnt: 16
+[   52.619754] wlan: [40:I:TIF] init_deinit_get_total_num_vdevs_for_soc: num_vdevs: 17
+[   52.626886] wlan: [40:I:TIF] init_deinit_update_pdev_tgt_info: CDP PDEV: 0 INIT success
+[   52.898292] wlan: [40:I:MLO_MGR] mlo_setup_update_soc_ready: SoC updated to mld grp 0 , chip idx 1 num soc 2
+[   52.899051] wlan: [40:E:TIF] init_deinit_ready_event_handler: Host Requested 529 peers. FW Supports 273 peers
+[   52.899115] wlan: [40:I:ANY] mlo_setup_link_ready: Pdev updated to Grp id 0 mld link 1 num_links 2 hw link id 1 Valid bitmap 3 tot links 2 num soc 2 tot soc 2
+[   52.899125] wlan: [40:I:ANY] mlo_setup_link_ready: Trigger MLO Setup request
+[   52.899131] wlan: [40:E:TIF] target_if_mlo_setup_send: Max Num ML Peers for Current PDEV: 256
+[   52.899138] wlan: [0:E:ANY] wlan_mlo_ap_update_max_ml_peer_count: PDEV obtained is NULL
+[   52.899142] wlan: [0:E:ANY] wlan_mlo_ap_update_max_ml_peer_count: PDEV obtained is NULL
+[   52.899148] wlan: [0:E:ANY] wlan_mlo_ap_update_max_ml_peer_count: PDEV obtained is NULL
+[   52.899152] wlan: [0:E:ANY] wlan_mlo_ap_update_max_ml_peer_count: PDEV obtained is NULL
+[   52.899157] wlan: [40:E:ANY] wlan_mlo_ap_update_max_ml_peer_count: Updated max_ml_peer_count to 256
+[   52.899178] wlan: [40:E:TIF] target_if_mlo_setup_send: Max Num ML Peers for Current PDEV: 256
+[   52.899183] wlan: [0:E:ANY] wlan_mlo_ap_update_max_ml_peer_count: PDEV obtained is NULL
+[   52.899191] wlan: [0:E:ANY] wlan_mlo_ap_update_max_ml_peer_count: PDEV obtained is NULL
+[   52.899196] wlan: [0:E:ANY] wlan_mlo_ap_update_max_ml_peer_count: PDEV obtained is NULL
+[   52.899200] wlan: [0:E:ANY] wlan_mlo_ap_update_max_ml_peer_count: PDEV obtained is NULL
+[   52.899212] wlan: [40:E:ANY] wlan_mlo_ap_update_max_ml_peer_count: Updated max_ml_peer_count to 256
+[   52.899444] wlan: [176:E:TIF] target_if_mlo_register_event_handler: Couldn't register handler for link switch WMI event 11
+[   52.899491] wlan: [176:I:ANY] __ol_ath_attach: soc(0x54af7bf6): soc2 pdev: wifi2
+[   52.900012] wlan: [176:I:TIF] ol_ath_pdev_regdmn_init:  phy id = 0 Modes supported
+[   52.900017] wlan: [176:I:TIF] ol_ath_pdev_regdmn_init:  11b = 0 11g = 0 11a = 1 11n = 1 11ac = 1 11ax = 1
+[   52.900023] wlan: [176:I:TIF] ol_ath_pdev_regdmn_init:  11be = 1
+[   52.900029] wlan: [176:I:TIF] ol_ath_pdev_regdmn_init:  Reg cap - phy_id = 0 supp_bnd = 2, modes = 1f2f97f9001, lo_2ghz = 0, hi_2ghz = 0 lo_5ghz = 5945, hi_5ghz = 7125
+[   52.900038] wlan: [176:I:ANY] ol_ath_update_ext_eht_caps: 11be 5G supported case
+[   52.900078] wlan: [176:I:ANY] ol_ath_dev_attach: Macreq Ext enabled=1
+[   52.900092] wlan: [0:I:MLO_MGR] mlo_ap_update_max_ml_peer_ids: max_ml_peer_ids update from: 1024 to: 512 for pdev: 0
+[   52.900098] wlan: [0:I:MLO_MGR] mlo_ap_update_max_ml_peer_ids: max_peer support from target obtained :512
+[   52.900160] wlan: [0:I:MLO_MGR] mlo_ap_update_max_ml_peer_ids: max_ml_peer_ids update from: 512 to: 512 for pdev: 0
+[   52.900165] wlan: [0:I:MLO_MGR] mlo_ap_update_max_ml_peer_ids: max_peer support from target obtained :512
+[   52.900170] wlan: [0:I:MLO_MGR] mlo_link_setup_complete: Trigger MLO ready
+[   52.900188] wlan: [176:I:MBSSIE] ieee80211_mbss_init_ctx: max_bssid_indicator: 0
+[   52.900194] wlan: [176:I:MBSSIE] ieee80211_mbss_init_ctx: num_max_vaps:16 max_ap_ngroups:1 max_ngroups:2 grp_sz:16
+[   52.900202] wlan: [176:I:MBSSIE] ieee80211_determine_max_non_transmit_vaps: :< 16
+[   52.900368] wlan: [176:I:MBSSIE] ol_ath_assign_mbssid_ref_bssid: MBSSID reference bssid is 02:03:7f:12:b4:b4 soc: soc2 pdev: wifi2
+[   52.900674] wlan: [176:I:ANY] wlan_scan_update_channel_list: num_chan: 59
+[   52.901151] wlan: [176:E:CFR] wlan_cfr_pdev_open: cfr is disabled
+[   52.901158] wlan: [176:I:ANY] ol_ath_pdev_host_trig_txbf_sounding_init: TxBF Standalone Sounding is not enabled
+[   52.901172] wlan: [176:I:ANY] ol_ath_pdev_attach: Registered peer wdi events
+[   52.901234] wlan: [176:I:ANY] ol_ath_pri20_cfg_blockchanlist_parse: cfg block channel list is empty
+[   52.901241] wlan: [176:E:ANY] ol_ath_parse_wideband_support: Radio does not support wideband. Disabling
+[   52.901311] wlan: [176:I:ANY] ieee80211_cfg80211_mld_wiphy_update_band: Initialized iface_combinations on radio 1
+[   52.901317] wlan: [176:I:ANY] ieee80211_cfg80211_mld_wiphy_update_band: Number of 2G Channels: 0 5G Channels: 0 6G Channels: 59 
+[   52.901740] wlan: [176:I:Dynamic Mode Change] ol_ath_check_and_reconfig_hw_mode: Running with HW mode = 0
+[   52.901945] wlan: [176:E:ANY] ol_ath_get_fw_recov_mode: Target supports retaining MLO peer on non-asserted SoC with Mode1 recovery
+[   52.956396] ***** Fast boot VAP mode is disabled wifi2 *****
+[   53.025581] wlan: [7641:I:ANY] dp_rx_mon_soc_attach_2_0: dp_rx_mon_soc_attach_2_0:3157 rx mon buf entries: 8192
+[   53.025663] wlan: [7641:I:ANY] dp_tx_mon_soc_attach_2_0: dp_tx_mon_soc_attach_2_0:2484 tx mon buf entries: 8192
+[   53.025721] wlan: [7641:I:ANY] dp_rx_mon_buf_desc_pool_alloc: dp_rx_mon_buf_desc_pool_alloc:3033 rx mon buf desc pool entries: 8192
+[   53.025760] wlan: [7641:I:ANY] dp_tx_mon_buf_desc_pool_alloc: dp_tx_mon_buf_desc_pool_alloc:470 tx mon buf desc pool entries: 8192
+[   53.029095] wlan: [7641:I:ANY] dp_rx_mon_soc_attach_2_0: dp_rx_mon_soc_attach_2_0:3157 rx mon buf entries: 8192
+[   53.029170] wlan: [7641:I:ANY] dp_tx_mon_soc_attach_2_0: dp_tx_mon_soc_attach_2_0:2484 tx mon buf entries: 8192
+[   53.029242] wlan: [7641:I:ANY] dp_rx_mon_buf_desc_pool_alloc: dp_rx_mon_buf_desc_pool_alloc:3033 rx mon buf desc pool entries: 8192
+[   53.029281] wlan: [7641:I:ANY] dp_tx_mon_buf_desc_pool_alloc: dp_tx_mon_buf_desc_pool_alloc:470 tx mon buf desc pool entries: 8192
+[   53.592943] wlan: [8206:I:ANY] pktlog_detach: ATH_PKTLOG[ wifi0 ] remove entry 0992078e root 768ce089
+[   53.592974] wlan: [8206:I:ANY] pktlog_detach: ATH_PKTLOG[ wifi1 ] remove entry bcb2103a root 768ce089
+[   53.592985] wlan: [8206:I:ANY] pktlog_detach: ATH_PKTLOG[ wifi2 ] remove entry 0f8295e7 root 768ce089
+[   54.192964] wlan: [8279:E:ANY] dp_rx_mon_deinit_wq_sm:  total free element: 128
+[   55.194628] wlan: [8279:E:ANY] dp_rx_mon_deinit_wq_sm:  total free element: 128
+[   55.308898] wlan: [8416:I:MLO_MGR] deinit_mlo_cfg: Reset MLO configuration
+[   55.308933] wlan: [8416:I:ANY] ol_ath_wifi_ssr: SSR event 2 bus_type 1
+[   55.308946] wlan: [8416:I:ANY] ol_ath_wifi_ssr: Recovery: SSR event 2 instance_id 0x2 Soc idx 1 Recovery In-progress 0 for QCA9574 mode 0
+[   55.308967] wlan: [8416:I:ANY] ol_ath_ahb_remove: Suspending Target - with disable_intr set :soc1 (sc 03274bf1) soc=7a3d4391
+[   55.308998] wlan: [8416:I:ANY] ol_ath_ahb_remove: waiting for target paused event from target :soc1 (sc 03274bf1)
+[   55.312890] wlan: [8416:I:ANY] wlan_pdev_operation: soc_txrx_handle e823e911 dp_pdev id 0
+[   55.313561] wlan: [8416:I:MBSSIE] ieee80211_mbss_detach: :>
+[   55.313568] wlan: [8416:E:ANY] wlan_global_6ghz_pdev_destroy: Fatal error: Invalid l_soc_id for soc_id:1
+[   55.313573] wlan: [8416:I:MBSSIE] ieee80211_mbss_detach: :<
+[   55.313591] wlan: [8416:E:DIRECT_BUF_RX] target_if_deinit_dbr_ring: module(0) srng(0) was not initialized
+[   55.313597] wlan: [8416:I:ANY] ol_manual_trig_ulofdma_streamfs_remove: mulofdma is not supported:0
+[   55.313603] wlan: [8416:E:DIRECT_BUF_RX] target_if_deinit_dbr_ring: module(1) srng(0) was not initialized
+[   55.313609] wlan: [8416:E:CFR] cfr_dbr_deinit_pdev: Failed to register with dbr
+[   55.313614] wlan: [8416:E:CFR] tgt_cfr_deinit_pdev: Error occurred with exit code 16
+[   55.313614] 
+[   55.313618] wlan: [8416:E:CFR] cfr_deinitialize_pdev: cfr_deinitialize_pdev status=16
+[   55.313618] 
+[   55.313624] wlan: [8416:E:ANY] ol_ath_pdev_power_boost_deinit: Power Boost INI is disabled
+[   55.313631] wlan: [0:I:ANY] ol_ath_pdev_detach: remove global_ic[2]..gloabl_ic ptr:0970ff01
+[   55.313644] wlan: [8416:I:ANY] ieee80211_cfg80211_radio_detach: ieee80211_cfg80211_radio_detach: ic: 0xb32d192c, wdev: 0x2043a931, netdev: 0x(einval) 
+[   55.449077] wlan: [8416:E:DIRECT_BUF_RX] target_if_deinit_dbr_ring: module(0) srng(0) was not initialized
+[   55.449092] wlan: [8416:E:DIRECT_BUF_RX] target_if_deinit_dbr_ring: module(1) srng(0) was not initialized
+[   55.518928] wlan: [8416:I:ANY] ol_ath_phyerr_detach: 6ol_ath_phyerr_detach: called
+[   55.518952] wlan: [8416:E:WMI] wmi_unified_unregister_event_handler: event handler is not registered: evt id 0x48001
+[   55.518959] wlan: [8416:E:WMI] wmi_unified_unregister_event_handler: event handler is not registered: evt id 0x48005
+[   55.518964] wlan: [8416:E:WMI] wmi_unified_unregister_event_handler: event handler is not registered: evt id 0x48006
+[   56.850094] cnss[2]: INFO: Sending mode message, mode: OFF(4), state: 0x7
+[   56.852872] cnss[2]: INFO: QMI WLFW service disconnected, state: 0x6
+[   56.853029] wlan: [8416:I:ANY] ath_ahb_remove
+[   56.870654] wlan: [8416:I:ANY] ol_ath_wifi_ssr: SSR event 3 bus_type 1
+[   56.870676] remoteproc remoteproc0: stopped remote processor cd00000.remoteproc
+[   56.938750] wlan: [8416:I:ANY] ol_ath_wifi_ssr: SSR event 2 bus_type 0
+[   56.938760] wlan: [8416:I:ANY] ol_ath_wifi_ssr: Recovery: SSR event 2 instance_id 0x39 Soc idx 0 Recovery In-progress 0 for QCN9224_PCI2 mode 0
+[   56.939238] wlan: [0:I:ANY] mlo_link_teardown_complete: Teardown complete
+[   56.939253] wlan: [8416:I:ANY] ol_ath_pci_remove: 6Suspending Target - with disable_intr set :soc0 (sc 35cbaecd)
+[   56.939265] wlan: [8416:I:ANY] ol_ath_pci_remove: 6waiting for target paused event from target :soc0 (sc 35cbaecd)
+[   56.946860] wlan: [8416:I:ANY] ol_ath_unsubscribe_peer_wdi_event: soc_txrx_handle a5edf0fe dp_pdev id 0
+[   56.956715] wlan: [8416:I:ANY] wlan_pdev_operation: soc_txrx_handle a5edf0fe dp_pdev id 0
+[   56.957399] wlan: [8416:I:MBSSIE] ieee80211_mbss_detach: :>
+[   56.957406] wlan: [8416:E:ANY] wlan_global_6ghz_pdev_destroy: Fatal error: Invalid l_soc_id for soc_id:0
+[   56.957411] wlan: [8416:I:MBSSIE] ieee80211_mbss_detach: :<
+[   56.957433] wlan: [8416:E:DIRECT_BUF_RX] target_if_deinit_dbr_ring: module(0) srng(0) was not initialized
+[   56.957439] wlan: [8416:I:ANY] ol_manual_trig_ulofdma_streamfs_remove: mulofdma is not supported:0
+[   56.957452] wlan: [8416:E:ANY] ol_ath_pdev_power_boost_deinit: Power Boost INI is disabled
+[   56.957464] wlan: [0:I:ANY] ol_ath_pdev_detach: remove global_ic[1]..gloabl_ic ptr:0970ff01
+[   56.957477] wlan: [8416:I:ANY] ieee80211_cfg80211_radio_detach: ieee80211_cfg80211_radio_detach: ic: 0xdd2993be, wdev: 0x5a13fd38, netdev: 0x(einval) 
+[   56.998993] wlan: [8416:E:CFR] wlan_cfr_pdev_close: cfr is disabled
+[   56.999071] wlan: [8416:E:DIRECT_BUF_RX] target_if_deinit_dbr_ring: module(0) srng(0) was not initialized
+[   56.999077] wlan: [8416:E:DIRECT_BUF_RX] target_if_deinit_dbr_ring: module(1) srng(0) was not initialized
+[   56.999082] wlan: [8416:E:DIRECT_BUF_RX] target_if_deinit_dbr_ring: module(2) srng(0) was not initialized
+[   56.999087] wlan: [8416:E:DIRECT_BUF_RX] target_if_deinit_dbr_ring: module(3) srng(0) was not initialized
+[   57.098895] wlan: [8416:I:ANY] ol_ath_phyerr_detach: 6ol_ath_phyerr_detach: called
+[   59.059361] cnss[39]: INFO: Sending mode message, mode: OFF(4), state: 0x20127
+[   59.063401] cnss[39]: INFO: QMI WLFW service disconnected, state: 0x20126
+[   59.063518] wlan: [8416:E:MLO_MGR] mlo_setup_update_soc_down: Unable to fetch chip idx for psoc id 0 grp id 0
+[   59.065520] wlan: [8416:I:ANY] ath_pci_remove
+[   59.077690] cnss[39]: INFO: Switched from MHI SOC_RESET to RDDM state
+[   59.077711] cnss[39]: INFO: Shutting down QCN9224_PCI2
+[   59.128893] wwan wwan0: port wwan0qcdm0 disconnected
+[   59.129472] cnss[39]: INFO: cnss_pci_global_reset: PCIE_CFG_PCIE_STATUS: 0x00005640
+[   59.149497] cnss[39]: INFO: Setting MHI State to reset, current state: 0xff04
+[   59.149507] wlan: [8416:I:ANY] ol_ath_wifi_ssr: SSR event 3 bus_type 0
+[   59.149531] wlan: [8416:I:ANY] ol_ath_wifi_ssr: SSR event 2 bus_type 0
+[   59.149541] wlan: [8416:I:ANY] ol_ath_wifi_ssr: Recovery: SSR event 2 instance_id 0x3a Soc idx 2 Recovery In-progress 0 for QCN9224_PCI3 mode 0
+[   59.149559] wlan: [8416:I:ANY] ol_ath_pci_remove: 6Suspending Target - with disable_intr set :soc2 (sc fa27e2f8)
+[   59.149588] wlan: [8416:I:ANY] ol_ath_pci_remove: 6waiting for target paused event from target :soc2 (sc fa27e2f8)
+[   59.168499] wlan: [8416:I:ANY] ol_ath_unsubscribe_peer_wdi_event: soc_txrx_handle a8163e18 dp_pdev id 0
+[   59.178215] wlan: [8416:I:ANY] wlan_pdev_operation: soc_txrx_handle a8163e18 dp_pdev id 0
+[   59.178961] wlan: [8416:I:MBSSIE] ieee80211_mbss_detach: :>
+[   59.178971] wlan: [8416:I:MBSSIE] ieee80211_mbss_detach: :<
+[   59.179016] wlan: [8416:I:ANY] acfg_detach: acfg_detach Netlink socket released
+[   59.179026] wlan: [8416:E:DIRECT_BUF_RX] target_if_deinit_dbr_ring: module(0) srng(0) was not initialized
+[   59.179032] wlan: [8416:I:ANY] ol_manual_trig_ulofdma_streamfs_remove: mulofdma is not supported:0
+[   59.179038] wlan: [8416:E:ANY] ol_ath_pdev_power_boost_deinit: Power Boost INI is disabled
+[   59.179046] wlan: [0:I:ANY] ol_ath_pdev_detach: remove global_ic[0]..gloabl_ic ptr:0970ff01
+[   59.179058] wlan: [8416:I:ANY] ieee80211_cfg80211_radio_detach: ieee80211_cfg80211_radio_detach: ic: 0xc2fbae6a, wdev: 0xbe842fc3, netdev: 0x(einval) 
+[   59.328910] wlan: [8416:E:CFR] wlan_cfr_pdev_close: cfr is disabled
+[   59.328997] wlan: [8416:E:DIRECT_BUF_RX] target_if_deinit_dbr_ring: module(0) srng(0) was not initialized
+[   59.329004] wlan: [8416:E:DIRECT_BUF_RX] target_if_deinit_dbr_ring: module(1) srng(0) was not initialized
+[   59.329009] wlan: [8416:E:DIRECT_BUF_RX] target_if_deinit_dbr_ring: module(2) srng(0) was not initialized
+[   59.329015] wlan: [8416:E:DIRECT_BUF_RX] target_if_deinit_dbr_ring: module(3) srng(0) was not initialized
+[   59.408896] wlan: [8416:I:ANY] ol_ath_phyerr_detach: 6ol_ath_phyerr_detach: called
+[   61.245501] cnss[3a]: INFO: Sending mode message, mode: OFF(4), state: 0x20127
+[   61.249554] cnss[3a]: INFO: QMI WLFW service disconnected, state: 0x20126
+[   61.249690] wlan: [8416:E:MLO_MGR] mlo_setup_update_soc_down: Unable to fetch chip idx for psoc id 2 grp id 0
+[   61.251665] wlan: [8416:I:ANY] ath_pci_remove
+[   61.263867] cnss[3a]: INFO: Switched from MHI SOC_RESET to RDDM state
+[   61.263888] cnss[3a]: INFO: Shutting down QCN9224_PCI3
+[   61.318890] wwan wwan1: port wwan1qcdm0 disconnected
+[   61.319376] cnss[3a]: INFO: cnss_pci_global_reset: PCIE_CFG_PCIE_STATUS: 0x00005640
+[   61.339399] cnss[3a]: INFO: Setting MHI State to reset, current state: 0xff04
+[   61.339412] wlan: [8416:I:ANY] ol_ath_wifi_ssr: SSR event 3 bus_type 0
+[   61.339437] wlan: [8416:I:ANY] =======ol_if_unregister_wifi3_0==========
+[   61.339437] 
+[   61.691541] wlan: [8672:I:ANY] unregister_telemetry_agent_ops: UnRegistered Telemetry Agent ops: 00000000
+[   61.691555] SAWF Telemetry: Agent SAWF context is freed
+[   61.801432] wlan: [8673:I:RPTR] qca_multi_link_deinit_module: 
+[   61.801432] ******QCA RPtr De-Init Done***********
+[   63.023560] wlan: [9310:I:ANY] qdf_ini_parse: Parse successful for INI file @ global.ini INI values read: 107
+[   63.027104] wlan: [9310:I:ANY] qdf_ini_parse: Parse successful for INI file @ internal/global_i.ini INI values read: 73
+[   63.027117] wlan: [9310:I:SAWF] wlan_sawf_init: SAWF: SAWF ctx is initialized
+[   63.034787] wlan: [9316:I:ANY] register_telemetry_agent_ops: Registered Telemetry Agent ops: 0d312c8d
+[   63.035902] SAWF Telemetry: SAWF ctx is initialized
+[   63.151173] cnss[39]: INFO: Setting cold_boot_support=1 for instance_id 0x39
+[   63.157766] cnss[3a]: INFO: Setting cold_boot_support=1 for instance_id 0x3a
+[   63.214906] cnss[2]: INFO: Setting cold_boot_support=1 for instance_id 0x2
+[   63.564140] cnss[39]: INFO: Setting qdss_support=1 for instance_id 0x39
+[   63.570965] cnss[3a]: INFO: Setting qdss_support=1 for instance_id 0x3a
+[   63.706499] wlan: [10112:I:ANY] qdf_ini_parse: Parse successful for INI file @ mlo_config.ini INI values read: 1
+[   63.706536] wlan: [10112:I:ANY] qdf_ini_section_parse: INI File: mlo_config.ini: Read 3 INI values from section MLO_GROUP_0
+[   63.706558] wlan: [10112:I:ANY] qdf_ini_section_parse: INI File: mlo_config.ini: Read 3 INI values from section MLO_SOC_CHIP_0
+[   63.706580] wlan: [10112:I:ANY] qdf_ini_section_parse: INI File: mlo_config.ini: Read 3 INI values from section MLO_SOC_CHIP_2
+[   63.706586] wlan: [10112:E:ANY] ol_ath_parse_mlo_params_section: ERROR: Invalid chip index for chip section 2; 2
+[   63.706586] 
+[   63.706591] wlan: [10112:I:ANY] init_mlo_cfg: fallback to default MLO config
+[   63.706604] cnss[39]: INFO: cnss_set_static_mlo_config: Default MLO Config updated for QCN9224_PCI2
+[   63.706609] cnss[3a]: INFO: cnss_set_static_mlo_config: Default MLO Config updated for QCN9224_PCI3
+[   63.706632] cnss[3a]: INFO: Default MLO configuration is set!
+[   63.714472] wlan: [10112:I:ANY] =======ol_if_register_wifi3_0==========
+[   63.714472] 
+[   63.723622] wlan: [10112:I:ANY] mlo_setup_update_total_socs: Grp_id 0 Total MLO socs = 2 links = 0
+[   63.723635] wlan: [10112:I:ANY] ol_ath_wifi_ssr: SSR event 0 bus_type 0
+[   63.723690] cnss[39]: INFO: Setting 0x32 to QRTR_NODE_ID_REG
+[   63.729378] cnss[39]: INFO: Value from QRTR_NODE_ID_REG: 0x32
+[   63.735104] mhi mhi1: Requested to power ON
+[   63.735161] mhi mhi1: Power on setup success
+[   63.898765] mhi mhi1: Wait for device to enter SBL or Mission mode
+[   63.898950] mhi mhi1: Reading NONCE from Endpoint
+[   63.899000] mhi mhi1: No license file passed in RSV1
+[   64.667598] cnss[39]: INFO: MHI status cb is called with reason MISSION MODE(5)
+[   64.667740] mhi_uci mhi1_LOOPBACK: channel:LOOPBACK successfully probed
+[   64.667843] wwan wwan0: port wwan0qcdm0 attached
+[   64.667903] wlan: [10112:I:ANY] ol_ath_wifi_ssr: SSR event 1 bus_type 0
+[   64.667913] wlan: [10112:I:ANY] ol_ath_wifi_ssr: Waiting for probe lock
+[   64.667918] wlan: [10112:I:ANY] ol_ath_wifi_ssr: Starting Driver Probe
+[   64.667925] cnss[39]: INFO: Waiting for FW ready. Device: 0x1109, FW ready timeout: 15 seconds
+[   64.676296] cnss[39]: INFO: QMI WLFW service connected, state: 0x11
+[   64.683573] cnss[39]: INFO: FW INI CFG file qcn9224/fw_ini_cfg.bin is present
+[   64.688543] cnss[39]: INFO: device_id : 0x1109 mem mode : [0]
+[   64.695842] cnss[39]: INFO: platform name: CALIX,GS5239E
+[   64.695847] cnss[39]: INFO: MLO Capabilities added to QMI Host Cap msg
+[   64.708092] cnss[39]: INFO: FW File 0 download
+[   64.714740] cnss[39]: INFO: Resetting the MLO Global mem, memory size is 12058624
+[   64.734594] cnss[39]: INFO: Device memory info[0]: start = 0x10e000, size = 0x2000
+[   64.734612] cnss[39]: INFO: Device memory info[1]: start = 0x0, size = 0x0
+[   64.741044] cnss[39]: INFO: Device memory info[2]: start = 0x0, size = 0x0
+[   64.747895] cnss[39]: INFO: Device memory info[3]: start = 0x0, size = 0x0
+[   64.754758] cnss[39]: INFO: Target capability: chip_id: 0x0, chip_family: 0xb, board_id: 0xff, soc_id: 0x401a2200, fw_version: 0x15057fff, fw_build_timestamp: 2025-06-10 05:39, otp_version: 0x0 eeprom_caldata_read_timeout 0s bdf_dnld_method 1 regdb_mandatory 1 rxgainlut_support 1
+[   64.764352] cnss[39]: INFO: Downloading BDF: qcn9224/regdb.bin, size: 25656
+[   64.792804] cnss[39]: INFO: Downloading BDF: qcn9224/bdwlan.b0002, size: 100352
+[   64.813253] cnss[39]: INFO: Downloading BDF: qcn9224/caldata_3.b0002, size: 100352
+[   64.908749] cnss[39]: INFO: FW ready received for device 0x1109
+[   64.911122] cnss[39]: INFO: Sending mode message, mode: MISSION(0), state: 0x17
+[   65.980334] cnss[39]: INFO: Starting QDSS for QCN9224_PCI2
+[   65.980349] cnss[39]: INFO: Sending QDSS config download message, state: 0x17
+[   65.984726] cnss[39]: INFO: No Custom QDSS config found, loading default file qcn9224/qdss_trace_config.bin
+[   65.993666] wlan: [10112:D:dfs] WLAN_DEBUG_DFS1 : dfs_psoc_obj_create_notification: DFS obj attach to psoc successfully
+[   65.993719] wlan: [10112:I:ANY] qdf_ini_parse: INI file parse fail: invalid file format
+[   65.993726] wlan: [10112:E:CONFIG] cfg_ini_parse_to_store: Failed to parse *.ini file @ QCN9224.ini; status:4
+[   65.996955] cnss[39]: INFO: Sending QDSS Mode 1, option 0
+[   66.005843] wlan: [10112:I:ANY] qdf_ini_parse: Parse successful for INI file @ internal/QCN9224_i.ini INI values read: 130
+[   66.006517] wlan: [10112:I:ANY] qdf_ini_section_parse: INI File: internal/QCN9224_i.ini: Read 6 INI values from section 512M_OR_DP_MON_4CHAIN
+[   66.006570] wlan: [10112:I:ANY] mlo_setup_update_num_links: Grp_id 0 Total MLO links = 1
+[   66.028745] cnss[39]: INFO: cnss_set_pci_link_speed_width The PCI Generation is 3
+[   66.098747] cnss[39]: INFO: cnss_set_pci_link_speed_width The PCI link width is 2
+[   66.098774] wlan: [10112:I:ANY] ol_ath_soc_attach: WDS Extended is enabled
+[   66.098779] wlan: [10112:I:ANY] osif_mldev_register_ops: MLD netdev MONITOR  mode 0
+[   66.100293] 4fa0ab60: PPE-DS alloc successful
+[   66.128295] wlan: [10112:I:ANY] ol_target_init_complete: CDP soc:0 attach success
+[   66.129401] wlan: [40:I:TIF] HE_CAP Info = 9a18010d
+[   66.129408] wlan: [40:I:TIF] Num HW modes = 1
+[   66.129412] wlan: [40:I:TIF] Num PHY = 1
+[   66.129416] wlan: [40:I:TIF] FW Build Version (Ext.) = 536871562
+[   66.129422] wlan: [40:I:TIF] HDL Version: MajorVersion.MinorVersion = 10.10
+[   66.129427] wlan: [40:I:TIF] 11BE suport 1 
+[   66.129431] wlan: [40:I:TIF] Preferred HW Mode = 0 Num Radios = 1
+[   66.129757] wlan: [40:W:TIF] add_11ax_mode_flags: 11AX wireless modes are not populated by the target in reg capabilities, adding 11AX wireless modes
+[   66.129764] wlan: [40:I:TIF] init_deinit_add_11ax_modes: hw_mode_id = 0 phy_id = 0 wireless modes = 0
+[   66.129774] wlan: [40:I:ANY] BDF version: 2 CAL version: 2 Status: 0
+[   66.130565] wlan: [40:I:ANY] Rx FST attach successful, #entries:2048
+[   66.130565] 
+[   66.130572] wlan: [40:I:TIF] init_deinit_alloc_pdevs: CDP PDEV: 0 ATTACH success
+[   66.130957] wlan: [40:I:ANY] qdf_ini_section_parse: INI File: internal/QCN9224_i.ini: Read 9 INI values from section 5G
+[   66.130968] wlan: [40:I:MBSSIE] ol_ath_ema_init_ctx: mbss_ie_enable :0x0 
+[   66.130972] wlan: [40:I:MBSSIE] ol_ath_ema_init_ctx: max_pp: 10
+[   66.130978] wlan: [40:I:MBSSIE] ol_ath_ema_sanitize_vendor_ie_config: vendor_ie_config_low: 0x77777777
+[   66.130983] wlan: [40:I:MBSSIE] ol_ath_ema_sanitize_vendor_ie_config: vendor_ie_config_high: 0x77777777
+[   66.130987] wlan: [40:I:MBSSIE] ol_ath_ema_sanitize_vendor_ie_config: vendor_ie_size_limit: 128
+[   66.130992] wlan: [40:I:MBSSIE] ol_ath_ema_sanitize_optional_ie_config: optional_ie_size_limit: 166
+[   66.130997] wlan: [40:I:MBSSIE] ol_ath_ema_init_ctx:  max_pp:10  max_ngroups:1 
+[   66.131003] wlan: [40:I:TIF] ol_ath_ema_get_max_pp_single_group: ema_ap_max_pp: 6
+[   66.131007] wlan: [40:I:MBSSIE] ol_ath_ema_determine_max_pp: max_ngroup: 1
+[   66.131011] wlan: [40:I:MBSSIE] ol_ath_ema_determine_max_pp: grp_sz:     16
+[   66.131015] wlan: [40:I:MBSSIE] ol_ath_ema_determine_max_pp: max_pp:     6
+[   66.131019] wlan: [40:I:MBSSIE] ol_ath_ema_init_ctx: rnr_6ghz_adv_override:0
+[   66.131191] wlan: [40:I:ANY] qdf_ini_section_parse: INI File: internal/QCN9224_i.ini: Read 1 INI values from section SINGLE_PHY_5G
+[   66.131201] wlan: [40:I:TIF] init_deinit_get_total_num_ema_vaps: Psoc: 0 n_radios: 1 ema_max_vap_cnt: 0
+[   66.131206] wlan: [40:I:TIF] init_deinit_get_total_num_vdevs_for_soc: num_vdevs: 17
+[   66.131212] wlan: [40:I:TIF] init_deinit_get_total_num_ema_vaps: Psoc: 0 n_radios: 1 ema_max_vap_cnt: 0
+[   66.131216] wlan: [40:I:TIF] init_deinit_get_total_num_vdevs_for_soc: num_vdevs: 17
+[   66.131222] wlan: [40:I:TIF] init_deinit_get_total_num_ema_vaps: Psoc: 0 n_radios: 1 ema_max_vap_cnt: 0
+[   66.131227] wlan: [40:I:TIF] init_deinit_get_total_num_vdevs_for_soc: num_vdevs: 17
+[   66.131231] wlan: [40:I:TIF] init_deinit_get_total_num_ema_vaps: Psoc: 0 n_radios: 1 ema_max_vap_cnt: 0
+[   66.131236] wlan: [40:I:TIF] init_deinit_get_total_num_vdevs_for_soc: num_vdevs: 17
+[   66.138139] wlan: [40:I:TIF] init_deinit_update_pdev_tgt_info: CDP PDEV: 0 INIT success
+[   66.409896] wlan: [40:I:MLO_MGR] mlo_setup_update_soc_ready: SoC updated to mld grp 0 , chip idx 0 num soc 1
+[   66.409907] wlan: [40:E:TIF] init_deinit_ready_event_handler: Host Requested 529 peers. FW Supports 273 peers
+[   66.409974] wlan: [40:I:ANY] mlo_setup_link_ready: Pdev updated to Grp id 0 mld link 0 num_links 1 hw link id 0 Valid bitmap 1 tot links 1 num soc 1 tot soc 2
+[   66.410232] wlan: [10112:E:TIF] target_if_mlo_register_event_handler: Couldn't register handler for link switch WMI event 11
+[   66.410281] wlan: [10112:I:ANY] __ol_ath_attach: soc(0xc8a63bb5): soc0 pdev: wifi0
+[   66.410866] wlan: [10112:I:TIF] ol_ath_pdev_regdmn_init:  phy id = 0 Modes supported
+[   66.410872] wlan: [10112:I:TIF] ol_ath_pdev_regdmn_init:  11b = 0 11g = 0 11a = 1 11n = 1 11ac = 1 11ax = 1
+[   66.410878] wlan: [10112:I:TIF] ol_ath_pdev_regdmn_init:  11be = 1
+[   66.410884] wlan: [10112:I:TIF] ol_ath_pdev_regdmn_init:  Reg cap - phy_id = 0 supp_bnd = 2, modes = 1f2f97f9001, lo_2ghz = 0, hi_2ghz = 0 lo_5ghz = 5170, hi_5ghz = 5835
+[   66.410892] wlan: [10112:I:ANY] ol_ath_update_ext_eht_caps: 11be 5G supported case
+[   66.410934] wlan: [10112:I:ANY] ol_ath_dev_attach: Macreq Ext enabled=0
+[   66.411835] wlan: [10112:I:ANY] wlan_scan_update_channel_list: num_chan: 25
+[   66.412291] wlan: [10112:E:CFR] wlan_cfr_pdev_open: cfr is disabled
+[   66.412298] wlan: [10112:I:ANY] ol_ath_pdev_host_trig_txbf_sounding_init: TxBF Standalone Sounding is not enabled
+[   66.412312] wlan: [10112:I:ANY] ol_ath_pdev_attach: Registered peer wdi events
+[   66.412374] wlan: [10112:I:ANY] ol_ath_pri20_cfg_blockchanlist_parse: cfg block channel list is empty
+[   66.412381] wlan: [10112:E:ANY] ol_ath_parse_wideband_support: Radio does not support wideband. Disabling
+[   66.412460] wlan: [10112:I:ANY] ieee80211_cfg80211_mld_wiphy_update_band: Initialized iface_combinations on radio 0
+[   66.412467] wlan: [10112:I:ANY] ieee80211_cfg80211_mld_wiphy_update_band: Number of 2G Channels: 0 5G Channels: 25 6G Channels: 0 
+[   66.413015] wlan: [10112:I:Dynamic Mode Change] ol_ath_check_and_reconfig_hw_mode: Running with HW mode = 0
+[   66.413215] wlan: [10112:E:ANY] ol_ath_get_fw_recov_mode: Target supports retaining MLO peer on non-asserted SoC with Mode1 recovery
+[   66.413294] remoteproc remoteproc0: powering up cd00000.remoteproc
+[   66.413356] remoteproc remoteproc0: Booting fw image IPQ9574/q6_fw.mdt, size 1620
+[   66.413375] qcom-q6v5-wcss-sec cd00000.remoteproc: failed to get smem id
+[   66.420284] qcom-q6v5-wcss-sec cd00000.remoteproc: m3 firmware IPQ9574/m3_fw.mdt loaded to DDR
+[   66.420314] wlan: [10112:I:ANY] ol_ath_wifi_ssr: SSR event 0 bus_type 1
+[   66.463456] wlan: [10112:I:ANY] ol_ath_wifi_ssr: SSR event 1 bus_type 1
+[   66.463478] wlan: [10112:I:ANY] ol_ath_wifi_ssr: Waiting for probe lock
+[   66.463483] wlan: [10112:I:ANY] ol_ath_wifi_ssr: Starting Driver Probe
+[   66.463491] cnss[2]: INFO: Waiting for FW ready. Device: 0xfffa, FW ready timeout: 15 seconds
+[   66.475062] ***** Fast boot VAP mode is disabled wifi0 *****
+[   66.505240] cnss[2]: INFO: QMI WLFW service connected, state: 0x1
+[   66.508432] cnss[2]: INFO: device_id : 0xfffa mem mode : [0]
+[   66.512295] cnss[2]: INFO: platform name: CALIX,GS5239E
+[   66.522123] cnss[2]: INFO: Target capability: chip_id: 0x0, chip_family: 0x4, board_id: 0xff, soc_id: 0xffffffff, fw_version: 0x2d057fff, fw_build_timestamp: 2025-06-10 09:39, otp_version: 0x0 eeprom_caldata_read_timeout 0s bdf_dnld_method 1 regdb_mandatory 0 rxgainlut_support 0
+[   66.528680] cnss[2]: INFO: Downloading BDF: IPQ9574/regdb.bin, size: 24278
+[   66.561115] cnss[2]: INFO: Downloading BDF: IPQ9574/bdwlan.b20, size: 131072
+[   66.604784] Skip hotplug events from /bin/sh/sbin/hotplug-callieee80211
+[   66.630365] cnss[2]: INFO: Downloading BDF: IPQ9574/caldata.bin, size: 131072
+[   66.818788] cnss[2]: INFO: FW ready received for device 0xfffa
+[   66.818979] wlan: [10112:I:ANY] pld_ahb_wlan_enable: cnss_mode: Mission mode 
+[   66.823404] cnss[2]: INFO: Sending mode message, mode: MISSION(0), state: 0x7
+[   66.830960] wlan: [10112:D:dfs] WLAN_DEBUG_DFS1 : dfs_psoc_obj_create_notification: DFS obj attach to psoc successfully
+[   66.831058] wlan: [10112:I:ANY] qdf_ini_parse: INI file parse fail: invalid file format
+[   66.831064] wlan: [10112:E:CONFIG] cfg_ini_parse_to_store: Failed to parse *.ini file @ QCA9574.ini; status:4
+[   66.834540] wlan: [10112:E:CONFIG] cfg_bool_item_handler: dp_rx_hash=0xF - Invalid format (status 16); Using default 'true'
+[   66.840582] wlan: [10112:I:ANY] qdf_ini_parse: Parse successful for INI file @ internal/QCA9574_i.ini INI values read: 96
+[   66.841080] wlan: [10112:I:ANY] qdf_ini_section_parse: INI File: internal/QCA9574_i.ini: Read 4 INI values from section 512M_OR_DP_MON_4CHAIN
+[   66.841287] wlan: [10112:I:ANY] ol_ath_soc_attach: WDS Extended is enabled
+[   66.855880] wlan: [10112:I:ANY] ol_target_init_complete: CDP soc:1 attach success
+[   66.856387] wlan: [40:I:TIF] HE_CAP Info = 9a18010d
+[   66.856394] wlan: [40:I:TIF] Num HW modes = 1
+[   66.856398] wlan: [40:I:TIF] Num PHY = 1
+[   66.856403] wlan: [40:I:TIF] FW Build Version (Ext.) = 536870912
+[   66.856407] wlan: [40:I:TIF] HDL Version: MajorVersion.MinorVersion = 0.00
+[   66.856414] wlan: [40:I:TIF] Preferred HW Mode = 0 Num Radios = 1
+[   66.856435] wlan: [40:W:TIF] add_11ax_mode_flags: 11AX wireless modes are not populated by the target in reg capabilities, adding 11AX wireless modes
+[   66.856442] wlan: [40:I:TIF] init_deinit_add_11ax_modes: hw_mode_id = 0 phy_id = 0 wireless modes = 0
+[   66.856450] wlan: [40:I:ANY] BDF version: 1 CAL version: 1 Status: 0
+[   66.856460] wlan: [40:E:TIF] tgt_if_set_reg_afc_configure: service afc support not enable
+[   66.856879] wlan: [40:I:TIF] init_deinit_alloc_pdevs: CDP PDEV: 0 ATTACH success
+[   66.857035] wlan: [40:I:ANY] qdf_ini_section_parse: INI File: internal/QCA9574_i.ini: Read 5 INI values from section 2G
+[   66.857044] wlan: [40:I:MBSSIE] ol_ath_ema_init_ctx: mbss_ie_enable :0x0 
+[   66.857049] wlan: [40:I:MBSSIE] ol_ath_ema_init_ctx: max_pp: 10
+[   66.857055] wlan: [40:I:MBSSIE] ol_ath_ema_sanitize_vendor_ie_config: vendor_ie_config_low: 0x77777777
+[   66.857060] wlan: [40:I:MBSSIE] ol_ath_ema_sanitize_vendor_ie_config: vendor_ie_config_high: 0x77777777
+[   66.857065] wlan: [40:I:MBSSIE] ol_ath_ema_sanitize_vendor_ie_config: vendor_ie_size_limit: 128
+[   66.857070] wlan: [40:I:MBSSIE] ol_ath_ema_sanitize_optional_ie_config: optional_ie_size_limit: 166
+[   66.857075] wlan: [40:I:MBSSIE] ol_ath_ema_init_ctx:  max_pp:10  max_ngroups:1 
+[   66.857080] wlan: [40:I:TIF] ol_ath_ema_get_max_pp_single_group: ema_ap_max_pp: 6
+[   66.857084] wlan: [40:I:MBSSIE] ol_ath_ema_determine_max_pp: max_ngroup: 1
+[   66.857088] wlan: [40:I:MBSSIE] ol_ath_ema_determine_max_pp: grp_sz:     16
+[   66.857092] wlan: [40:I:MBSSIE] ol_ath_ema_determine_max_pp: max_pp:     6
+[   66.857096] wlan: [40:I:MBSSIE] ol_ath_ema_init_ctx: rnr_6ghz_adv_override:0
+[   66.857136] wlan: [40:I:ANY] qdf_ini_section_parse: INI File: internal/QCA9574_i.ini: Read 0 INI values from section SINGLE_PHY_2G
+[   66.857144] wlan: [40:E:TIF] init_deinit_set_per_pdev_mbssid_config: Large beacon not supported. !!Configured max_mgmt_frm_sz:2000
+[   66.857150] wlan: [40:I:TIF] init_deinit_get_total_num_ema_vaps: Psoc: 1 n_radios: 1 ema_max_vap_cnt: 0
+[   66.857157] wlan: [40:I:TIF] init_deinit_get_total_num_vdevs_for_soc: num_vdevs: 17
+[   66.857163] wlan: [40:I:TIF] init_deinit_get_total_num_ema_vaps: Psoc: 1 n_radios: 1 ema_max_vap_cnt: 0
+[   66.857168] wlan: [40:I:TIF] init_deinit_get_total_num_vdevs_for_soc: num_vdevs: 17
+[   66.857173] wlan: [40:I:TIF] init_deinit_get_total_num_ema_vaps: Psoc: 1 n_radios: 1 ema_max_vap_cnt: 0
+[   66.857178] wlan: [40:I:TIF] init_deinit_get_total_num_vdevs_for_soc: num_vdevs: 17
+[   66.857182] wlan: [40:I:TIF] init_deinit_get_total_num_ema_vaps: Psoc: 1 n_radios: 1 ema_max_vap_cnt: 0
+[   66.857187] wlan: [40:I:TIF] init_deinit_get_total_num_vdevs_for_soc: num_vdevs: 17
+[   66.859159] wlan: [40:I:TIF] init_deinit_update_pdev_tgt_info: CDP PDEV: 0 INIT success
+[   67.025249] wlan: [10112:I:ANY] __ol_ath_attach: soc(0xdd4508b9): soc1 pdev: wifi1
+[   67.025865] wlan: [10112:I:TIF] ol_ath_pdev_regdmn_init:  phy id = 0 Modes supported
+[   67.025873] wlan: [10112:I:TIF] ol_ath_pdev_regdmn_init:  11b = 1 11g = 1 11a = 0 11n = 1 11ac = 1 11ax = 1
+[   67.025880] wlan: [10112:I:TIF] ol_ath_pdev_regdmn_init:  Reg cap - phy_id = 0 supp_bnd = 1, modes = 680680c, lo_2ghz = 2312, hi_2ghz = 2732 lo_5ghz = 0, hi_5ghz = 0
+[   67.025923] wlan: [10112:I:ANY] ol_ath_dev_attach: Macreq Ext enabled=0
+[   67.026350] wlan: [10112:I:ANY] wlan_scan_update_channel_list: num_chan: 11
+[   67.026382] wlan: [10112:E:ANY] ol_ath_pdev_attach: Error: LED GPIO is not configured!!
+[   67.027440] wlan: [10112:I:ANY] ol_ath_pdev_host_trig_txbf_sounding_init: TxBF Standalone Sounding is not enabled
+[   67.027525] wlan: [10112:I:ANY] ol_ath_pri20_cfg_blockchanlist_parse: cfg block channel list is empty
+[   67.027535] wlan: [10112:E:ANY] ol_ath_parse_wideband_support: Radio does not support wideband. Disabling
+[   67.028396] wlan: [10112:I:Dynamic Mode Change] ol_ath_check_and_reconfig_hw_mode: Running with HW mode = 0
+[   67.028606] wlan: [10112:E:ANY] ol_ath_get_fw_recov_mode: Target supports retaining MLO peer on non-asserted SoC with Mode1 recovery
+[   67.028685] remoteproc remoteproc0: remote processor cd00000.remoteproc is now up
+[   67.028710] wlan: [10112:I:ANY] ol_ath_wifi_ssr: SSR event 0 bus_type 0
+[   67.029013] cnss[3a]: INFO: Setting 0x33 to QRTR_NODE_ID_REG
+[   67.029038] cnss[3a]: INFO: Value from QRTR_NODE_ID_REG: 0x33
+[   67.033754] mhi mhi0: Requested to power ON
+[   67.033821] mhi mhi0: Power on setup success
+[   67.081760] ***** Fast boot VAP mode is disabled wifi1 *****
+[   67.198799] mhi mhi0: Wait for device to enter SBL or Mission mode
+[   67.198959] mhi mhi0: Reading NONCE from Endpoint
+[   67.199021] mhi mhi0: No license file passed in RSV1
+[   67.541242] Skip hotplug events from /bin/sh/sbin/hotplug-callieee80211
+[   67.968792] cnss[3a]: INFO: MHI status cb is called with reason MISSION MODE(5)
+[   67.968829] wlan: [10112:I:ANY] ol_ath_wifi_ssr: SSR event 1 bus_type 0
+[   67.968842] wlan: [10112:I:ANY] ol_ath_wifi_ssr: Waiting for probe lock
+[   67.968847] wlan: [10112:I:ANY] ol_ath_wifi_ssr: Starting Driver Probe
+[   67.968856] cnss[3a]: INFO: Waiting for FW ready. Device: 0x1109, FW ready timeout: 15 seconds
+[   67.968970] mhi_uci mhi0_LOOPBACK: channel:LOOPBACK successfully probed
+[   67.975020] wwan wwan1: port wwan1qcdm0 attached
+[   67.978686] cnss[3a]: INFO: QMI WLFW service connected, state: 0x11
+[   67.990086] cnss[3a]: INFO: FW INI CFG file qcn9224/fw_ini_cfg.bin is present
+[   67.990121] cnss[3a]: INFO: device_id : 0x1109 mem mode : [0]
+[   67.997042] cnss[3a]: INFO: platform name: CALIX,GS5239E
+[   67.997048] cnss[3a]: INFO: MLO Capabilities added to QMI Host Cap msg
+[   68.009382] cnss[3a]: INFO: FW File 0 download
+[   68.029967] cnss[3a]: INFO: Device memory info[0]: start = 0x10e000, size = 0x2000
+[   68.030003] cnss[3a]: INFO: Device memory info[1]: start = 0x0, size = 0x0
+[   68.036426] cnss[3a]: INFO: Device memory info[2]: start = 0x0, size = 0x0
+[   68.043316] cnss[3a]: INFO: Device memory info[3]: start = 0x0, size = 0x0
+[   68.050199] cnss[3a]: INFO: Target capability: chip_id: 0x0, chip_family: 0xb, board_id: 0xff, soc_id: 0x401a2200, fw_version: 0x15057fff, fw_build_timestamp: 2025-06-10 05:39, otp_version: 0x0 eeprom_caldata_read_timeout 0s bdf_dnld_method 1 regdb_mandatory 1 rxgainlut_support 1
+[   68.059811] cnss[3a]: INFO: Downloading BDF: qcn9224/regdb.bin, size: 25656
+[   68.088415] cnss[3a]: INFO: Downloading BDF: qcn9224/bdwlan.b0004, size: 102400
+[   68.109396] cnss[3a]: INFO: Downloading BDF: qcn9224/caldata_4.b0004, size: 102400
+[   68.208769] cnss[3a]: INFO: FW ready received for device 0x1109
+[   68.211278] cnss[3a]: INFO: Sending mode message, mode: MISSION(0), state: 0x17
+[   69.266722] cnss[3a]: INFO: Starting QDSS for QCN9224_PCI3
+[   69.266754] cnss[3a]: INFO: Sending QDSS config download message, state: 0x17
+[   69.271168] cnss[3a]: INFO: No Custom QDSS config found, loading default file qcn9224/qdss_trace_config.bin
+[   69.280108] wlan: [10112:D:dfs] WLAN_DEBUG_DFS1 : dfs_psoc_obj_create_notification: DFS obj attach to psoc successfully
+[   69.280164] wlan: [10112:I:ANY] qdf_ini_parse: INI file parse fail: invalid file format
+[   69.280170] wlan: [10112:E:CONFIG] cfg_ini_parse_to_store: Failed to parse *.ini file @ QCN9224.ini; status:4
+[   69.280850] wlan: [10112:I:ANY] qdf_ini_section_parse: INI File: internal/QCN9224_i.ini: Read 6 INI values from section 512M_OR_DP_MON_4CHAIN
+[   69.280910] wlan: [10112:I:ANY] mlo_setup_update_num_links: Grp_id 0 Total MLO links = 2
+[   69.283460] cnss[3a]: INFO: Sending QDSS Mode 1, option 0
+[   69.308744] cnss[3a]: INFO: cnss_set_pci_link_speed_width The PCI Generation is 3
+[   69.378747] cnss[3a]: INFO: cnss_set_pci_link_speed_width The PCI link width is 2
+[   69.378771] wlan: [10112:I:ANY] ol_ath_soc_attach: WDS Extended is enabled
+[   69.378778] wlan: [10112:I:ANY] osif_mldev_register_ops: MLD netdev MONITOR  mode 0
+[   69.379952] 66a92b60: PPE-DS alloc successful
+[   69.398282] wlan: [10112:I:ANY] ol_target_init_complete: CDP soc:2 attach success
+[   69.399403] wlan: [40:I:TIF] HE_CAP Info = 9a18010d
+[   69.399410] wlan: [40:I:TIF] Num HW modes = 1
+[   69.399414] wlan: [40:I:TIF] Num PHY = 1
+[   69.399418] wlan: [40:I:TIF] FW Build Version (Ext.) = 536871562
+[   69.399423] wlan: [40:I:TIF] HDL Version: MajorVersion.MinorVersion = 10.10
+[   69.399428] wlan: [40:I:TIF] 11BE suport 1 
+[   69.399433] wlan: [40:I:TIF] Preferred HW Mode = 0 Num Radios = 1
+[   69.399836] wlan: [40:W:TIF] add_11ax_mode_flags: 11AX wireless modes are not populated by the target in reg capabilities, adding 11AX wireless modes
+[   69.399843] wlan: [40:I:TIF] init_deinit_add_11ax_modes: hw_mode_id = 0 phy_id = 0 wireless modes = 0
+[   69.399853] wlan: [40:I:ANY] BDF version: 2 CAL version: 2 Status: 0
+[   69.400186] wlan: [40:I:TIF] init_deinit_alloc_pdevs: CDP PDEV: 0 ATTACH success
+[   69.400583] wlan: [40:I:ANY] qdf_ini_section_parse: INI File: internal/QCN9224_i.ini: Read 9 INI values from section 6G
+[   69.400594] wlan: [40:I:MBSSIE] ol_ath_ema_init_ctx: mbss_ie_enable :0x0 
+[   69.400600] wlan: [40:I:MBSSIE] ol_ath_ema_init_ctx: max_pp: 10
+[   69.400606] wlan: [40:I:MBSSIE] ol_ath_ema_sanitize_vendor_ie_config: vendor_ie_config_low: 0x77777777
+[   69.400611] wlan: [40:I:MBSSIE] ol_ath_ema_sanitize_vendor_ie_config: vendor_ie_config_high: 0x77777777
+[   69.400616] wlan: [40:I:MBSSIE] ol_ath_ema_sanitize_vendor_ie_config: vendor_ie_size_limit: 128
+[   69.400621] wlan: [40:I:MBSSIE] ol_ath_ema_sanitize_optional_ie_config: optional_ie_size_limit: 166
+[   69.400626] wlan: [40:I:MBSSIE] ol_ath_ema_init_ctx:  max_pp:10  max_ngroups:1 
+[   69.400631] wlan: [40:I:TIF] ol_ath_ema_get_max_pp_single_group: ema_ap_max_pp: 6
+[   69.400635] wlan: [40:I:MBSSIE] ol_ath_ema_determine_max_pp: max_ngroup: 1
+[   69.400639] wlan: [40:I:MBSSIE] ol_ath_ema_determine_max_pp: grp_sz:     16
+[   69.400643] wlan: [40:I:MBSSIE] ol_ath_ema_determine_max_pp: max_pp:     6
+[   69.400647] wlan: [40:I:MBSSIE] ol_ath_ema_init_ctx: rnr_6ghz_adv_override:0
+[   69.400821] wlan: [40:I:ANY] qdf_ini_section_parse: INI File: internal/QCN9224_i.ini: Read 1 INI values from section SINGLE_PHY_6G
+[   69.400830] wlan: [40:I:ANY] wlan_rnr_register_soc: local id for soc_idx: 2 is 0
+[   69.400835] wlan: [40:I:TIF] init_deinit_set_per_pdev_mbssid_config: MBSSID feature enabled for 6ghz pdev  - pdev_idx: 0
+[   69.400840] wlan: [40:I:TIF] init_deinit_set_per_pdev_mbssid_config: EMA AP feature enabled for 6Ghz pdev - pdev_idx: 0
+[   69.400847] wlan: [40:I:TIF] init_deinit_get_total_num_ema_vaps: Psoc: 2 n_radios: 1 ema_max_vap_cnt: 16
+[   69.400852] wlan: [40:I:TIF] init_deinit_get_total_num_vdevs_for_soc: num_vdevs: 17
+[   69.400857] wlan: [40:I:TIF] init_deinit_get_total_num_ema_vaps: Psoc: 2 n_radios: 1 ema_max_vap_cnt: 16
+[   69.400862] wlan: [40:I:TIF] init_deinit_get_total_num_vdevs_for_soc: num_vdevs: 17
+[   69.400868] wlan: [40:I:TIF] init_deinit_get_total_num_ema_vaps: Psoc: 2 n_radios: 1 ema_max_vap_cnt: 16
+[   69.400873] wlan: [40:I:TIF] init_deinit_get_total_num_vdevs_for_soc: num_vdevs: 17
+[   69.400877] wlan: [40:I:TIF] init_deinit_get_total_num_ema_vaps: Psoc: 2 n_radios: 1 ema_max_vap_cnt: 16
+[   69.400882] wlan: [40:I:TIF] init_deinit_get_total_num_vdevs_for_soc: num_vdevs: 17
+[   69.408131] wlan: [40:I:TIF] init_deinit_update_pdev_tgt_info: CDP PDEV: 0 INIT success
+[   69.679759] wlan: [40:I:MLO_MGR] mlo_setup_update_soc_ready: SoC updated to mld grp 0 , chip idx 1 num soc 2
+[   69.680495] wlan: [40:E:TIF] init_deinit_ready_event_handler: Host Requested 529 peers. FW Supports 273 peers
+[   69.680558] wlan: [40:I:ANY] mlo_setup_link_ready: Pdev updated to Grp id 0 mld link 1 num_links 2 hw link id 1 Valid bitmap 3 tot links 2 num soc 2 tot soc 2
+[   69.680567] wlan: [40:I:ANY] mlo_setup_link_ready: Trigger MLO Setup request
+[   69.680573] wlan: [40:E:TIF] target_if_mlo_setup_send: Max Num ML Peers for Current PDEV: 256
+[   69.680580] wlan: [0:E:ANY] wlan_mlo_ap_update_max_ml_peer_count: PDEV obtained is NULL
+[   69.680584] wlan: [0:E:ANY] wlan_mlo_ap_update_max_ml_peer_count: PDEV obtained is NULL
+[   69.680591] wlan: [0:E:ANY] wlan_mlo_ap_update_max_ml_peer_count: PDEV obtained is NULL
+[   69.680595] wlan: [0:E:ANY] wlan_mlo_ap_update_max_ml_peer_count: PDEV obtained is NULL
+[   69.680600] wlan: [40:E:ANY] wlan_mlo_ap_update_max_ml_peer_count: Updated max_ml_peer_count to 256
+[   69.680618] wlan: [40:E:TIF] target_if_mlo_setup_send: Max Num ML Peers for Current PDEV: 256
+[   69.680623] wlan: [0:E:ANY] wlan_mlo_ap_update_max_ml_peer_count: PDEV obtained is NULL
+[   69.680632] wlan: [0:E:ANY] wlan_mlo_ap_update_max_ml_peer_count: PDEV obtained is NULL
+[   69.680636] wlan: [0:E:ANY] wlan_mlo_ap_update_max_ml_peer_count: PDEV obtained is NULL
+[   69.680641] wlan: [0:E:ANY] wlan_mlo_ap_update_max_ml_peer_count: PDEV obtained is NULL
+[   69.680650] wlan: [40:E:ANY] wlan_mlo_ap_update_max_ml_peer_count: Updated max_ml_peer_count to 256
+[   69.680898] wlan: [10112:E:TIF] target_if_mlo_register_event_handler: Couldn't register handler for link switch WMI event 11
+[   69.680945] wlan: [10112:I:ANY] __ol_ath_attach: soc(0x6c71e05c): soc2 pdev: wifi2
+[   69.681527] wlan: [10112:I:TIF] ol_ath_pdev_regdmn_init:  phy id = 0 Modes supported
+[   69.681546] wlan: [0:I:MLO_MGR] mlo_ap_update_max_ml_peer_ids: max_ml_peer_ids update from: 1024 to: 512 for pdev: 0
+[   69.681552] wlan: [0:I:MLO_MGR] mlo_ap_update_max_ml_peer_ids: max_peer support from target obtained :512
+[   69.681571] wlan: [10112:I:TIF] ol_ath_pdev_regdmn_init:  11b = 0 11g = 0 11a = 1 11n = 1 11ac = 1 11ax = 1
+[   69.681576] wlan: [10112:I:TIF] ol_ath_pdev_regdmn_init:  11be = 1
+[   69.681582] wlan: [10112:I:TIF] ol_ath_pdev_regdmn_init:  Reg cap - phy_id = 0 supp_bnd = 2, modes = 1f2f97f9001, lo_2ghz = 0, hi_2ghz = 0 lo_5ghz = 5945, hi_5ghz = 7125
+[   69.681591] wlan: [10112:I:ANY] ol_ath_update_ext_eht_caps: 11be 5G supported case
+[   69.681610] wlan: [0:I:MLO_MGR] mlo_ap_update_max_ml_peer_ids: max_ml_peer_ids update from: 512 to: 512 for pdev: 0
+[   69.681616] wlan: [0:I:MLO_MGR] mlo_ap_update_max_ml_peer_ids: max_peer support from target obtained :512
+[   69.681621] wlan: [0:I:MLO_MGR] mlo_link_setup_complete: Trigger MLO ready
+[   69.681742] wlan: [10112:I:ANY] ol_ath_dev_attach: Macreq Ext enabled=1
+[   69.681853] wlan: [10112:I:MBSSIE] ieee80211_mbss_init_ctx: max_bssid_indicator: 0
+[   69.681859] wlan: [10112:I:MBSSIE] ieee80211_mbss_init_ctx: num_max_vaps:16 max_ap_ngroups:1 max_ngroups:2 grp_sz:16
+[   69.681867] wlan: [10112:I:MBSSIE] ieee80211_determine_max_non_transmit_vaps: :< 16
+[   69.682022] wlan: [10112:I:MBSSIE] ol_ath_assign_mbssid_ref_bssid: MBSSID reference bssid is 02:03:7f:12:3a:3a soc: soc2 pdev: wifi2
+[   69.682330] wlan: [10112:I:ANY] wlan_scan_update_channel_list: num_chan: 59
+[   69.682811] wlan: [10112:E:CFR] wlan_cfr_pdev_open: cfr is disabled
+[   69.682818] wlan: [10112:I:ANY] ol_ath_pdev_host_trig_txbf_sounding_init: TxBF Standalone Sounding is not enabled
+[   69.682832] wlan: [10112:I:ANY] ol_ath_pdev_attach: Registered peer wdi events
+[   69.682896] wlan: [10112:I:ANY] ol_ath_pri20_cfg_blockchanlist_parse: cfg block channel list is empty
+[   69.682902] wlan: [10112:E:ANY] ol_ath_parse_wideband_support: Radio does not support wideband. Disabling
+[   69.682969] wlan: [10112:I:ANY] ieee80211_cfg80211_mld_wiphy_update_band: Initialized iface_combinations on radio 1
+[   69.682975] wlan: [10112:I:ANY] ieee80211_cfg80211_mld_wiphy_update_band: Number of 2G Channels: 0 5G Channels: 0 6G Channels: 59 
+[   69.683455] wlan: [10112:I:Dynamic Mode Change] ol_ath_check_and_reconfig_hw_mode: Running with HW mode = 0
+[   69.683668] wlan: [10112:E:ANY] ol_ath_get_fw_recov_mode: Target supports retaining MLO peer on non-asserted SoC with Mode1 recovery
+[   69.697476] wlan: [11286:I:ANY] dp_rx_mon_soc_attach_2_0: dp_rx_mon_soc_attach_2_0:3157 rx mon buf entries: 8192
+[   69.697570] wlan: [11286:I:ANY] dp_tx_mon_soc_attach_2_0: dp_tx_mon_soc_attach_2_0:2484 tx mon buf entries: 8192
+[   69.697636] wlan: [11286:I:ANY] dp_rx_mon_buf_desc_pool_alloc: dp_rx_mon_buf_desc_pool_alloc:3033 rx mon buf desc pool entries: 8192
+[   69.697686] wlan: [11286:I:ANY] dp_tx_mon_buf_desc_pool_alloc: dp_tx_mon_buf_desc_pool_alloc:470 tx mon buf desc pool entries: 8192
+[   69.701146] wlan: [11286:I:ANY] dp_rx_mon_soc_attach_2_0: dp_rx_mon_soc_attach_2_0:3157 rx mon buf entries: 8192
+[   69.701233] wlan: [11286:I:ANY] dp_tx_mon_soc_attach_2_0: dp_tx_mon_soc_attach_2_0:2484 tx mon buf entries: 8192
+[   69.701297] wlan: [11286:I:ANY] dp_rx_mon_buf_desc_pool_alloc: dp_rx_mon_buf_desc_pool_alloc:3033 rx mon buf desc pool entries: 8192
+[   69.701340] wlan: [11286:I:ANY] dp_tx_mon_buf_desc_pool_alloc: dp_tx_mon_buf_desc_pool_alloc:470 tx mon buf desc pool entries: 8192
+[   69.747351] ***** Fast boot VAP mode is disabled wifi2 *****
+[   69.767636] qca-wifi loaded
+[   71.694187] zram0: detected capacity change from 0 to 1855488
+[   71.726315] Adding 927740k swap on /dev/zram0.  Priority:100 extents:1 across:927740k SSDsc
+[   72.441724] edma_cfg_rx_rps[1753]:EDMA RPS configured to use 3 cores
+[   72.456313] edma_cfg_rx_rps[1753]:EDMA RPS configured to use 2 cores
+[   72.517659] diag-router failed to start for al02-c6
+[   74.098018] br_dev_newlink, 1592, br-lan added by netifd(12846)
+[   74.122840] br-lan: using kernel STP
+[   74.125434] br-lan: port 1(eth0) entered blocking state
+[   74.125459] br-lan: port 1(eth0) entered disabled state
+[   74.125507] nss-dp 3a500000.dp1 eth0: entered allmulticast mode
+[   74.125790] nss-dp 3a500000.dp1 eth0: entered promiscuous mode
+[   74.126000] br-lan: eth0 br_stp_change_bridge_id, designated bridge changed
+[   74.127227] dev_change_flags, 9430, br-lan turned UP operated by netifd(12846)
+[   74.135171] br-lan: eth1 br_become_designated_port, designated bridge is changing
+[   74.135219] br-lan: port 2(eth1) entered blocking state
+[   74.135233] br-lan: port 2(eth1) entered disabled state
+[   74.135283] nss-dp 3a504000.dp2 eth1: entered allmulticast mode
+[   74.135598] nss-dp 3a504000.dp2 eth1: entered promiscuous mode
+[   74.139898] br-lan: eth2 br_become_designated_port, designated bridge is changing
+[   74.140276] br-lan: port 3(eth2) entered blocking state
+[   74.140310] br-lan: port 3(eth2) entered disabled state
+[   74.140370] nss-dp 3a508000.dp3 eth2: entered allmulticast mode
+[   74.140684] nss-dp 3a508000.dp3 eth2: entered promiscuous mode
+[   74.144503] br-lan: eth3 br_become_designated_port, designated bridge is changing
+[   74.144549] br-lan: port 4(eth3) entered blocking state
+[   74.144561] br-lan: port 4(eth3) entered disabled state
+[   74.144638] nss-dp 3a50c000.dp4 eth3: entered allmulticast mode
+[   74.146783] nss-dp 3a50c000.dp4 eth3: entered promiscuous mode
+[   74.190652] br-lan: eth4 br_become_designated_port, designated bridge is changing
+[   74.190697] br-lan: port 5(eth4) entered blocking state
+[   74.190708] br-lan: port 5(eth4) entered disabled state
+[   74.190750] nss-dp 3a510000.dp5 eth4: entered allmulticast mode
+[   74.191018] nss-dp 3a510000.dp5 eth4: entered promiscuous mode
+[   74.196321] br-lan: clxdmy br_become_designated_port, designated bridge is changing
+[   74.196375] br-lan: port 6(clxdmy) entered blocking state
+[   74.196389] br-lan: port 6(clxdmy) entered disabled state
+[   74.196447] clxdmy: entered allmulticast mode
+[   74.196579] clxdmy: entered promiscuous mode
+[   74.196682] br-lan: port 6(clxdmy) entered blocking state
+[   74.196690] br-lan: port 6(clxdmy) entered listening state
+[   74.460478] qcawificfg80211 CALLER: /bin/sh/etc/rc.common/etc/init.d/qcawifi-legacyrunning, PID: 13037 arg: disable   reload_legacy network_reload_legacy 
+[   74.473330] ECM init: selected_front_end=5
+[   74.473381] ECM database jhash random seed: 0x8695bd53
+[   74.619086] ECM init complete
+[   74.834695] event-mod creating device!
+[   74.834804] event-mod major=501
+[   74.834808] event-mod started!
+[   75.650844] qcawificfg80211 CALLER: /bin/sh/etc/rc.common/etc/init.d/qcawifi-legacyrunning, PID: 13037 arg: enable   reload_legacy network_reload_legacy 
+[   75.716961] wlan: [14625:I:ANY] osif_mldev_create_mld: ath0: MLD iftype 3
+[   75.717493] wlan: [14625:I:ANY] osif_mldev_create_mld: ath0: vp user type: ds vpai.core_mask = 7 vp_num = 64
+[   75.717517] wlan: [14625:I:ANY] wlan_cfg80211_mld_add_virtual_intf: PROC_DBG: created mld:ath0 proc
+[   75.730781] wlan: [14642:I:ANY] osif_mldev_create_mld: ath2: MLD iftype 3
+[   75.731395] wlan: [14642:I:ANY] osif_mldev_create_mld: ath2: vp user type: ds vpai.core_mask = 7 vp_num = 65
+[   75.731423] wlan: [14642:I:ANY] wlan_cfg80211_mld_add_virtual_intf: PROC_DBG: created mld:ath2 proc
+[   75.745127] wlan: [14659:I:ANY] osif_mldev_create_mld: ath08: MLD iftype 3
+[   75.745719] wlan: [14659:I:ANY] osif_mldev_create_mld: ath08: vp user type: ds vpai.core_mask = 7 vp_num = 66
+[   75.745748] wlan: [14659:I:ANY] wlan_cfg80211_mld_add_virtual_intf: PROC_DBG: created mld:ath08 proc
+[   75.758673] wlan: [14674:I:ANY] osif_mldev_create_mld: ath28: MLD iftype 3
+[   75.759494] wlan: [14674:I:ANY] osif_mldev_create_mld: ath28: vp user type: ds vpai.core_mask = 7 vp_num = 67
+[   75.759515] wlan: [14674:I:ANY] wlan_cfg80211_mld_add_virtual_intf: PROC_DBG: created mld:ath28 proc
+[   76.217676] qca_nss_wifi_plugin_init_module[38]:QCA_WIFI_PLUGIN module loaded
+[   77.127507] wlan: [16263:I:ANY] wlan_scan_update_channel_list: num_chan: 25
+[   77.128378] wlan: [16263:I:ANY] wlan_scan_update_channel_list: num_chan: 25
+[   77.128513] wlan: [16263:I:ANY] number of channels: 2G = 0 5G = 25, 6G = 0
+[   77.128530] wlan: [16263:I:ANY] wlan_cfg80211_set_country: wlan_cfg80211_set_country: Country: US ret: 0 
+[   77.301899] wlan: [16460:E:ANY] ol_ath_set_config_param: Target does not support burst command
+[   77.368149] wlan: [16538:E:ANY] ol_ath_get_fw_recov_mode: Target supports retaining MLO peer on non-asserted SoC with Mode1 recovery
+[   77.520832] wlan: [0:I:RPTR] RPTR Same ssid disable:1
+[   77.540582] wlan: [16673:I:ANY] ol_ath_set_config_param: Range 1-256 clients
+[   77.774412] wlan: [16967:I:ANY] wlan_cfg80211_add_intf_link: LinkID: 0 - Linkmac :10:74:c5:b7:93:c5
+[   77.774445] wlan: [16967:I:ANY] wlan_cfg80211_add_intf_link: MLD ath0 link_id 0: opmode: 0x6 flags: 0x10000001
+[   77.774461] wlan: [16967:I:MBSSIE] osif_mbssid_sanity_check: mbssid_sanity_ok: YES
+[   77.774469] wlan: [16967:I:ANY] osifp_create_wlan_vap: vap_mac 10:74:c5:b7:93:c5
+[   77.774469] 
+[   77.774478] wlan: [16967:I:ANY] osifp_create_wlan_vap: VDEV Create 10:74:c5:b7:93:c5 Psoc: 0
+[   77.774488] wlan: [16967:I:ANY] osifp_create_wlan_vap: Not a Multiband radio. Continue with MBSSID check
+[   77.774488] 
+[   77.774512] wlan: [16967:I:ANY] wlan_vap_create: devhandle=0x8050070a, opmode=IEEE80211_M_HOSTAP, flags=0x10000001
+[   77.774512] 
+[   77.774627] wlan: [16967:E:ANY] ieee80211_vap_setup: DEBUG: iv_cur_mode 0
+[   77.774627] 
+[   77.774690] wlan: [16967:I:ANY] ol_ath_pdev_is_multi_band_supported: 2 GHz modes: 0, 5GHz/6GHz modes: 1f2f97f9001
+[   77.774690] 
+[   77.799150] wlan: [16967:I:ANY] osif_pltfrm_create_ppe_vp: vp user type: ds vpai.core_mask: 7 target type: 32 vpnum: 64 icp_flags: 10400001
+[   77.799150] 
+[   77.799173] wlan: [16967:I:ANY] osif_pltfrm_create_ppe_vp_802_3_redir_vap: 
+[   77.799173] dev:00000000, dev->name:(null) osnetdev:1c457595, allocated VP # 64 
+[   77.799206] wlan: [16967:I:ANY] ieee80211_proc_vattach: PROC_DBG: vap ath0:0 entries created
+[   77.799218] wlan: [16967:I:RPTR] RPTR vdev flags:0 pdev flags:0 vdev_id:0 pdev_id:0
+[   77.799230] wlan: [16967:I:ANY] osif_mld_map_link_dev: ath0: psoc_id 0 pdev_id 0 chip_id 0 is_bridge_link = 0mlo_link_id= 0
+[   78.101261] wlan: [17255:I:ANY] ol_ath_vap_set_param: Implicitly disabling dependant feature igmp ME
+[   78.128052] wlan: [17281:I:ANY] ol_ath_vap_set_param: Implicitly disabling dependant feature igmp ME
+[   78.469724] wlan: [17773:I:MLO_MGR] ieee80211_ucfg_setparam_util: ML: 10:74:c5:b7:93:c5 link rejection set to 1
+[   78.491668] wlan: [17807:I:ANY] wlan_cfg80211_add_intf_link: LinkID: 0 - Linkmac :10:74:c5:b7:93:c5
+[   78.491701] wlan: [17807:I:ANY] wlan_cfg80211_add_intf_link: MLD ath08 link_id 0: opmode: 0x6 flags: 0x10000001
+[   78.491725] wlan: [17807:I:MBSSIE] osif_mbssid_sanity_check: mbssid_sanity_ok: YES
+[   78.491735] wlan: [17807:I:ANY] osifp_create_wlan_vap: osifp_create_wlan_vap: Hack Allocate BSSID for valid vdev id 8 name ath08 
+[   78.491735] 
+[   78.491742] wlan: [17807:I:ANY] osifp_create_wlan_vap: vap_mac 32:74:c5:b7:93:c5
+[   78.491742] 
+[   78.491749] wlan: [17807:I:ANY] osifp_create_wlan_vap: VDEV Create 32:74:c5:b7:93:c5 Psoc: 0
+[   78.491758] wlan: [17807:I:ANY] osifp_create_wlan_vap: Not a Multiband radio. Continue with MBSSID check
+[   78.491758] 
+[   78.491782] wlan: [17807:I:ANY] wlan_vap_create: devhandle=0x8050070a, opmode=IEEE80211_M_HOSTAP, flags=0x10000001
+[   78.491782] 
+[   78.491889] wlan: [17807:E:ANY] ieee80211_vap_setup: DEBUG: iv_cur_mode 0
+[   78.491889] 
+[   78.491956] wlan: [17807:I:ANY] ol_ath_pdev_is_multi_band_supported: 2 GHz modes: 0, 5GHz/6GHz modes: 1f2f97f9001
+[   78.491956] 
+[   78.518906] wlan: [17807:I:ANY] osif_pltfrm_create_ppe_vp: vp user type: ds vpai.core_mask: 7 target type: 32 vpnum: 66 icp_flags: 10400001
+[   78.518906] 
+[   78.518926] wlan: [17807:I:ANY] osif_pltfrm_create_ppe_vp_802_3_redir_vap: 
+[   78.518926] dev:00000000, dev->name:(null) osnetdev:b9360666, allocated VP # 66 
+[   78.518968] wlan: [17807:I:ANY] ieee80211_proc_vattach: PROC_DBG: vap ath08:0 entries created
+[   78.518981] wlan: [17807:I:RPTR] RPTR vdev flags:0 pdev flags:1 vdev_id:1 pdev_id:0
+[   78.518993] wlan: [17807:I:ANY] osif_mld_map_link_dev: ath08: psoc_id 0 pdev_id 0 chip_id 0 is_bridge_link = 0mlo_link_id= 0
+[   78.852154] wlan: [18024:I:ANY] ol_ath_vap_set_param: Implicitly disabling dependant feature igmp ME
+[   79.006192] wlan: [18127:I:ANY] wlan_acs_block_channel_list: [EXT] Freq (5580MHz) is already in the list
+[   79.006208] wlan: [18127:I:ANY] wlan_acs_block_channel_list: [EXT] Freq (5600MHz) is already in the list
+[   79.006214] wlan: [18127:I:ANY] wlan_acs_block_channel_list: [EXT] Freq (5620MHz) is already in the list
+[   79.006219] wlan: [18127:I:ANY] wlan_acs_block_channel_list: [EXT] Freq (5640MHz) is already in the list
+[   79.006224] wlan: [18127:I:ANY] wlan_acs_block_channel_list: [EXT] Freq (5700MHz) is already in the list
+[   79.006229] wlan: [18127:I:ANY] wlan_acs_block_channel_list: [EXT] Freq (5720MHz) is already in the list
+[   79.006234] wlan: [18127:I:ANY] wlan_acs_block_channel_list: [EXT] Freq (5825MHz) is already in the list
+[   79.112657] wlan: [18223:I:MLO_MGR] ieee80211_ucfg_setparam_util: ML: 32:74:c5:b7:93:c5 link rejection set to 1
+[   79.130217] wlan: [18234:I:ANY] wlan_cfg80211_add_virtual_intf: proprietary mode 6 for interface: ath010 : clone params: 0x00005001 
+[   79.130256] wlan: [18234:I:MBSSIE] osif_mbssid_sanity_check: mbssid_sanity_ok: YES
+[   79.130265] wlan: [18234:I:ANY] osifp_create_wlan_vap: osifp_create_wlan_vap: Hack Allocate BSSID for valid vdev id 10 name ath010 
+[   79.130265] 
+[   79.130271] wlan: [18234:I:ANY] osifp_create_wlan_vap: vap_mac 3a:74:c5:b7:93:c5
+[   79.130271] 
+[   79.130279] wlan: [18234:I:ANY] osifp_create_wlan_vap: VDEV Create 3a:74:c5:b7:93:c5 Psoc: 0
+[   79.130300] wlan: [18234:I:ANY] wlan_vap_create: devhandle=0x8050070a, opmode=IEEE80211_M_HOSTAP, flags=0x5001
+[   79.130300] 
+[   79.130402] wlan: [18234:E:ANY] ieee80211_vap_setup: DEBUG: iv_cur_mode 0
+[   79.130402] 
+[   79.130457] wlan: [18234:I:ANY] ol_ath_pdev_is_multi_band_supported: 2 GHz modes: 0, 5GHz/6GHz modes: 1f2f97f9001
+[   79.130457] 
+[   79.159065] wlan: [18234:I:ANY] osif_pltfrm_create_ppe_vp: vp user type: ds vpai.core_mask: 7 target type: 32 vpnum: 68 icp_flags: 405001
+[   79.159065] 
+[   79.159083] wlan: [18234:I:ANY] osif_pltfrm_create_ppe_vp_802_3_redir_vap: 
+[   79.159083] dev:57595ab6, dev->name:ath010 osnetdev:9d22b66a, allocated VP # 68 
+[   79.159177] wlan: [18234:I:ANY] ieee80211_proc_vattach: PROC_DBG: vap ath010:255 entries created
+[   79.159189] wlan: [18234:I:RPTR] RPTR vdev flags:0 pdev flags:1 vdev_id:2 pdev_id:0
+[   79.232291] wlan: [18268:I:ANY] DES SSID SET=Mon-ApD1CCE5
+[   79.661450] Calix Flow Abstract Layer Init
+[   79.712743] wlan: [18771:I:ANY] ieee80211_ucfg_setparam_util: Skipped advance monitor filter for smart monitor!
+[   79.712743] 
+[   79.744955] wlan: [18815:I:ANY] wlan_acs_block_channel_list: [EXT] Freq (5580MHz) is already in the list
+[   79.744972] wlan: [18815:I:ANY] wlan_acs_block_channel_list: [EXT] Freq (5600MHz) is already in the list
+[   79.744978] wlan: [18815:I:ANY] wlan_acs_block_channel_list: [EXT] Freq (5620MHz) is already in the list
+[   79.744983] wlan: [18815:I:ANY] wlan_acs_block_channel_list: [EXT] Freq (5640MHz) is already in the list
+[   79.744989] wlan: [18815:I:ANY] wlan_acs_block_channel_list: [EXT] Freq (5700MHz) is already in the list
+[   79.744993] wlan: [18815:I:ANY] wlan_acs_block_channel_list: [EXT] Freq (5720MHz) is already in the list
+[   79.744998] wlan: [18815:I:ANY] wlan_acs_block_channel_list: [EXT] Freq (5825MHz) is already in the list
+[   79.823731] wlan: [18856:I:RPTR] qca_multi_link_set_primary_radio: 
+[   79.823731] ******Setting primary radio for ic ****8050070a
+[   79.823750] wlan: [18856:I:RPTR] multi_link set primary radio flag as 1 for pdev_id: 0
+[   79.823760] wlan: [0:I:ANY] ol_ath_set_config_param: Setting primary radio for 10:74:c5:b7:93:c5
+[   79.823769] wlan: [18856:I:ANY] wlan_update_radio_priorities: radio mac:10:74:c5:b7:93:c5 priority:1
+[   79.823776] wlan: [18856:I:ANY] wlan_update_radio_priorities: radio mac:00:03:7f:12:33:33 priority:2
+[   79.823782] wlan: [18856:I:ANY] wlan_update_radio_priorities: radio mac:00:03:7f:12:3a:3a priority:3
+[   81.487881] wlan: [20271:I:ANY] wlan_scan_update_channel_list: num_chan: 11
+[   81.487936] wlan: [20271:I:ANY] number of channels: 2G = 11 5G = 0, 6G = 0
+[   81.487953] wlan: [20271:I:ANY] wlan_cfg80211_set_country: wlan_cfg80211_set_country: Country: US ret: 0 
+[   81.632408] wlan: [20310:E:ANY] ol_ath_set_config_param: Target does not support burst command
+[   81.687253] wlan: [20325:E:ANY] ol_ath_get_fw_recov_mode: Target supports retaining MLO peer on non-asserted SoC with Mode1 recovery
+[   81.830765] wlan: [0:I:RPTR] RPTR Same ssid disable:1
+[   81.896779] [LIONIC] [INFO] [SYS] Initialize security system
+[   81.896906] [LIONIC] [INFO] [DEV] Reversed device table is loaded with maximum 10000 entries.
+[   81.897004] [LIONIC] [INFO] [URINORM] Pre-allocated code page and lookup table: 1032 bytes
+[   81.897012] [LIONIC] [INFO] [HTTP] Memory for a HTTP info: 20
+[   81.897017] [LIONIC] [INFO] [HTTP] Memory for a HTTP trans: 364
+[   81.897220] [LIONIC] [INFO] [DNS] Memory used by name hash table: 160044 bytes
+[   81.897225] [LIONIC] [INFO] [DNS] Memory used by domain hash table: 480044 bytes
+[   81.897320] [LIONIC] [INFO] [DECOMP] Created decomp00~decomp00, zip sess=64, rar sess=4, rar5 sess=4.
+[   81.897387] [LIONIC] [INFO] [APG] apg_history_init ok, max: 500
+[   81.897428] [LIONIC] [INFO] [APG] Maximum memory used by torrent tracking: 4080044 bytes
+[   81.897433] [LIONIC] [INFO] [APG] Memory used by a torrent track 40
+[   81.897536] [LIONIC] [INFO] [DS] DNS Sinkhole module is loaded.
+[   81.897635] [LIONIC] [INFO] [FLOW] Initialize flow table...
+[   81.897640] [LIONIC] [INFO] [FLOW] flow table number of hash rows: 10000 max number of entries: 20000
+[   81.898003] [LIONIC] [INFO] [FLOW] Memory used by flow table: 1040044 bytes
+[   81.898012] [LIONIC] [INFO] [FLOW] Memory for a tcp flow: 776 bytes
+[   81.898017] [LIONIC] [INFO] [FLOW] Memory for a udp flow: 496 bytes
+[   81.898021] [LIONIC] [INFO] [FLOW] Max memory for flow table: 16560044 bytes
+[   81.898026] [LIONIC] [INFO] [FLOW] Initialize flowmeta table...
+[   81.898030] [LIONIC] [INFO] [FLOW] flowmeta table number of hash rows: 10000 max number of entries: 40000
+[   81.898797] [LIONIC] [INFO] [FLOW] Memory used by flowmeta table: 2000044 bytes
+[   81.898816] [LIONIC] [INFO] [FLOW] Memory for a flowmeta: 160 bytes
+[   81.898821] [LIONIC] [INFO] [FLOW] Max memory for flowmeta table: 8400044 bytes
+[   81.898859] [LIONIC] [INFO] [PKT] Max packet count = 20000.
+[   81.898865] [LIONIC] [INFO] [PKT] Per packet used mem: 620 bytes.
+[   81.898870] [LIONIC] [INFO] [PKT] Create kmem_cache for pkt_entry
+[   81.898921] [LIONIC] [INFO] [SYS] SMP(2)
+[   81.914674] [LIONIC] Initialize packet abstraction layer
+[   81.930467] [LIONIC] Initialize event module
+[   82.055382] wlan: [20555:I:ANY] wlan_cfg80211_add_virtual_intf: proprietary mode 6 for interface: ath1 : clone params: 0x00000001 
+[   82.055416] wlan: [20555:I:MBSSIE] osif_mbssid_sanity_check: mbssid_sanity_ok: YES
+[   82.055424] wlan: [20555:I:ANY] osifp_create_wlan_vap: vap_mac 10:74:c5:b7:93:c4
+[   82.055424] 
+[   82.055432] wlan: [20555:I:ANY] osifp_create_wlan_vap: VDEV Create 10:74:c5:b7:93:c4 Psoc: 1
+[   82.055455] wlan: [20555:I:ANY] wlan_vap_create: devhandle=0xa84df839, opmode=IEEE80211_M_HOSTAP, flags=0x1
+[   82.055455] 
+[   82.055564] wlan: [20555:E:ANY] ieee80211_vap_setup: DEBUG: iv_cur_mode 0
+[   82.055564] 
+[   82.055624] wlan: [20555:I:ANY] ol_ath_pdev_is_multi_band_supported: 2 GHz modes: 680680c, 5GHz/6GHz modes: 0
+[   82.055624] 
+[   82.078921] wlan: [20555:I:ANY] osif_pltfrm_create_ppe_vp: vp user type: passive vpai.core_mask: 7 target type: 33 vpnum: 69 icp_flags: 100001
+[   82.078921] 
+[   82.078941] wlan: [20555:I:ANY] osif_pltfrm_create_ppe_vp_802_3_redir_vap: 
+[   82.078941] dev:31e8ea4e, dev->name:ath1 osnetdev:7ca1b737, allocated VP # 69 
+[   82.079002] wlan: [20555:I:ANY] ieee80211_proc_vattach: PROC_DBG: vap ath1:255 entries created
+[   82.079013] wlan: [20555:I:RPTR] RPTR vdev flags:0 pdev flags:0 vdev_id:0 pdev_id:0
+[   82.113948] [LIONIC] [INFO] [FLOW] Set fin tcp flow period to 120!
+[   82.118459] [LIONIC] [INFO] [MPP] Start to write MPP signature, current memory: 4218145
+[   82.118966] [LIONIC] [INFO] [MPP] Signature writing done, current memory: 4261673
+[   82.120975] [LIONIC] [INFO] [TLD] Start to write tld.tab, current memory: 4261673
+[   82.126800] [LIONIC] [INFO] [TLD] TLD.tab writing done, duration: (0/100) sec, current memory: 4638725
+[   82.129123] [LIONIC] [INFO] [DS] Start to write encrypted DNS JSON, current memory: 4638725
+[   82.132419] [LIONIC] [INFO] [DS] ds_ecp DNS JSON writing done, duration: (0/100) sec, current memory: 4688181
+[   82.137816] Lionic DPI: set fast-path mode to MODE_ACCEL
+[   82.145668] [LIONIC] [INFO] [AV] Start to write Anti-Virus signature, current memory: 4688181
+[   82.145715] [LIONIC] [INFO] [AV] Sig version: 3.1.1
+[   82.145720] [LIONIC] [INFO] [AV] Inspection Code Size: 45560 Bytes
+[   82.145725] [LIONIC] [INFO] [AV] Sig date time: 2019/7/23 11:41:14
+[   82.145848] [LIONIC] [INFO] [AV] Signature writing done, current memory: 4735045
+[   82.155335] [LIONIC] [INFO] [IPS] Start to write IPS signature, current memory: 4735045
+[   82.155590] [LIONIC] [INFO] [IPS] Signature writing done, current memory: 4757206
+[   82.302632] wlan: [20749:I:ANY] ol_ath_vap_set_param: Implicitly disabling dependant feature igmp ME
+[   82.322829] wlan: [20764:I:ANY] ol_ath_vap_set_param: Implicitly disabling dependant feature igmp ME
+[   82.408763] br-lan: port 6(clxdmy) entered learning state
+[   82.541984] wlan: [20966:I:ANY] wlan_cfg80211_add_virtual_intf: proprietary mode 6 for interface: ath18 : clone params: 0x00000001 
+[   82.542028] wlan: [20966:I:MBSSIE] osif_mbssid_sanity_check: mbssid_sanity_ok: YES
+[   82.542040] wlan: [20966:I:ANY] osifp_create_wlan_vap: osifp_create_wlan_vap: Hack Allocate BSSID for valid vdev id 8 name ath18 
+[   82.542040] 
+[   82.542048] wlan: [20966:I:ANY] osifp_create_wlan_vap: vap_mac 32:74:c5:b7:93:c4
+[   82.542048] 
+[   82.542056] wlan: [20966:I:ANY] osifp_create_wlan_vap: VDEV Create 32:74:c5:b7:93:c4 Psoc: 1
+[   82.542079] wlan: [20966:I:ANY] wlan_vap_create: devhandle=0xa84df839, opmode=IEEE80211_M_HOSTAP, flags=0x1
+[   82.542079] 
+[   82.542173] wlan: [20966:E:ANY] ieee80211_vap_setup: DEBUG: iv_cur_mode 0
+[   82.542173] 
+[   82.542230] wlan: [20966:I:ANY] ol_ath_pdev_is_multi_band_supported: 2 GHz modes: 680680c, 5GHz/6GHz modes: 0
+[   82.542230] 
+[   82.568920] wlan: [20966:I:ANY] osif_pltfrm_create_ppe_vp: vp user type: passive vpai.core_mask: 7 target type: 33 vpnum: 70 icp_flags: 100001
+[   82.568920] 
+[   82.568942] wlan: [20966:I:ANY] osif_pltfrm_create_ppe_vp_802_3_redir_vap: 
+[   82.568942] dev:06e07ed0, dev->name:ath18 osnetdev:8e0cae33, allocated VP # 70 
+[   82.569013] wlan: [20966:I:ANY] ieee80211_proc_vattach: PROC_DBG: vap ath18:255 entries created
+[   82.569027] wlan: [20966:I:RPTR] RPTR vdev flags:0 pdev flags:1 vdev_id:1 pdev_id:0
+[   82.679162] [LIONIC] [INFO] [WG] Start to write Web Guard signature, current memory: 4757206
+[   82.679190] [LIONIC] [INFO] [WG] Sig version = 2.0.1
+[   82.679195] [LIONIC] [INFO] [WG] Number of signatures in system = 1
+[   82.679273] [LIONIC] [INFO] [WG] Signature writing done, duration: (0/100) sec, current memory: 4757451 
+[   82.691750] [LIONIC] [INFO] [APG] Start to write AVC signature, current memory: 4757451
+[   82.735011] [LIONIC] [INFO] [APG] Total App rules = 2910
+[   82.735416] [LIONIC] [INFO] [APG] Signature writing done, current memory: 10910377
+[   82.737464] [LIONIC] [INFO] [APG] Start to write AVC spec JSON, current memory: 10910377
+[   82.746817] [LIONIC] [INFO] [APG] AVC spec JSON writing done, duration: (1/100) sec, current memory: 10910377
+[   82.760957] [LIONIC] [INFO] [DM] Start to write DM signature, current memory: 10910377
+[   82.835432] wlan: [21180:I:ANY] ol_ath_vap_set_param: Implicitly disabling dependant feature igmp ME
+[   82.841932] [LIONIC] [INFO] [DM] Total DM rules: 14784
+[   82.953420] [LIONIC] [INFO] [DM] Signature writing done, current memory: 27934669
+[   82.958275] [LIONIC] [WARN] [SYS] Unsupport rule format! Please check it again.
+[   82.959092] [LIONIC] [WARN] [SYS] Unsupport rule channel type! Please check it again.
+[   82.962633] [LIONIC] [INFO] [DM] Start to read dm_spec.json, current memory: 27934669
+[   83.199086] wlan: [21468:I:ANY] wlan_cfg80211_add_virtual_intf: proprietary mode 6 for interface: ath110 : clone params: 0x00005001 
+[   83.199260] wlan: [21468:I:MBSSIE] osif_mbssid_sanity_check: mbssid_sanity_ok: YES
+[   83.199270] wlan: [21468:I:ANY] osifp_create_wlan_vap: osifp_create_wlan_vap: Hack Allocate BSSID for valid vdev id 10 name ath110 
+[   83.199270] 
+[   83.199278] wlan: [21468:I:ANY] osifp_create_wlan_vap: vap_mac 3a:74:c5:b7:93:c4
+[   83.199278] 
+[   83.199286] wlan: [21468:I:ANY] osifp_create_wlan_vap: VDEV Create 3a:74:c5:b7:93:c4 Psoc: 1
+[   83.199388] wlan: [21468:I:ANY] wlan_vap_create: devhandle=0xa84df839, opmode=IEEE80211_M_HOSTAP, flags=0x5001
+[   83.199388] 
+[   83.199635] wlan: [21468:E:ANY] ieee80211_vap_setup: DEBUG: iv_cur_mode 0
+[   83.199635] 
+[   83.199690] wlan: [21468:I:ANY] ol_ath_pdev_is_multi_band_supported: 2 GHz modes: 680680c, 5GHz/6GHz modes: 0
+[   83.199690] 
+[   83.228930] wlan: [21468:I:ANY] osif_pltfrm_create_ppe_vp: vp user type: passive vpai.core_mask: 7 target type: 33 vpnum: 71 icp_flags: 105001
+[   83.228930] 
+[   83.228952] wlan: [21468:I:ANY] osif_pltfrm_create_ppe_vp_802_3_redir_vap: 
+[   83.228952] dev:4efd3e3a, dev->name:ath110 osnetdev:09d7e1a5, allocated VP # 71 
+[   83.229024] wlan: [21468:I:ANY] ieee80211_proc_vattach: PROC_DBG: vap ath110:255 entries created
+[   83.229038] wlan: [21468:I:RPTR] RPTR vdev flags:0 pdev flags:1 vdev_id:2 pdev_id:0
+[   83.251632] [LIONIC] [INFO] [DM] dm_spec.json writing done (14709), duration: (29/100) sec, current memory: 27939769
+[   83.255435] [LIONIC] [INFO] [DM] Start to read dm_oui file, current memory: 27939769
+[   83.293717] wlan: [21519:I:ANY] DES SSID SET=Mon-ApD1CCE5
+[   83.489676] [LIONIC] [INFO] [DM] dm_oui.json writing done (641), duration: (24/100) sec, current memory: 29285669
+[   83.491491] Lionic DPI: set fast-path mode to MODE_USER
+[   83.855574] wlan: [21942:I:ANY] wlan_cfg80211_add_virtual_intf: proprietary mode 1 for interface: ath19 : clone params: 0x00000003 
+[   83.855615] wlan: [21942:I:MBSSIE] osif_mbssid_sanity_check: mbssid_sanity_ok: YES
+[   83.855625] wlan: [21942:I:ANY] osifp_create_wlan_vap: osifp_create_wlan_vap: Hack Allocate BSSID for valid vdev id 9 name ath19 
+[   83.855625] 
+[   83.855632] wlan: [21942:I:ANY] osifp_create_wlan_vap: vap_mac 36:74:c5:b7:93:c4
+[   83.855632] 
+[   83.855640] wlan: [21942:I:ANY] osifp_create_wlan_vap: VDEV Create 36:74:c5:b7:93:c4 Psoc: 1
+[   83.855668] wlan: [21942:I:ANY] wlan_vap_create: devhandle=0xa84df839, opmode=IEEE80211_M_STA, flags=0x3
+[   83.855668] 
+[   83.855782] wlan: [21942:E:ANY] ieee80211_vap_setup: DEBUG: iv_cur_mode 0
+[   83.855782] 
+[   83.856100] wlan: [21942:I:ANY] osif_pltfrm_create_ppe_vp: vp user type: passive vpai.core_mask: 7 target type: 33 vpnum: 72 icp_flags: 100003
+[   83.856100] 
+[   83.856110] wlan: [21942:I:ANY] osif_pltfrm_create_ppe_vp_802_3_redir_vap: 
+[   83.856110] dev:dcc2bab9, dev->name:ath19 osnetdev:046c3402, allocated VP # 72 
+[   83.856174] wlan: [21942:I:ANY] ieee80211_proc_vattach: PROC_DBG: vap ath19:255 entries created
+[   83.856183] wlan: [21942:I:RPTR] RPTR vdev flags:0 pdev flags:1 vdev_id:3 pdev_id:0
+[   84.206341] wlan: [22207:I:ANY] DES SSID SET=forget-this-network
+[   84.681037] Lionic DPI: set fast-path mode to MODE_USER
+[   85.845813] wlan: [23977:I:ANY] ath_band_steering_netlink_receive: ath_band_steering_netlink_receive: Invalid interface index:0
+[   86.761176] wlan: [24549:I:ANY] wlan_scan_update_channel_list: num_chan: 59
+[   86.761295] wlan: [24549:I:ANY] number of channels: 2G = 0 5G = 0, 6G = 59
+[   86.761317] wlan: [24549:I:ANY] wlan_cfg80211_set_country: wlan_cfg80211_set_country: Country: US ret: 0 
+[   86.847975] wlan: [24583:I:ANY] ieee80211_acs_set_param: [EXT] ACS PSC-only configuration: enabled
+[   86.942291] wlan: [24620:E:ANY] ol_ath_set_config_param: Target does not support burst command
+[   87.029126] wlan: [24667:E:ANY] ol_ath_get_fw_recov_mode: Target supports retaining MLO peer on non-asserted SoC with Mode1 recovery
+[   87.049094] wlan: [24683:I:MBSSIE] ol_ath_assign_mbssid_ref_bssid: MBSSID reference bssid is 6a:74:c5:b7:93:c6 soc: soc2 pdev: wifi2
+[   87.180765] wlan: [0:I:RPTR] RPTR Same ssid disable:1
+[   87.197931] wlan: [24812:I:ANY] ol_ath_set_config_param: Range 1-256 clients
+[   87.341188] wlan: [25008:I:ANY] wlan_cfg80211_add_intf_link: LinkID: 1 - Linkmac :6a:74:c5:b7:93:c6
+[   87.341223] wlan: [25008:I:ANY] wlan_cfg80211_add_intf_link: MLD ath2 link_id 1: opmode: 0x6 flags: 0x10000000
+[   87.341240] wlan: [25008:I:MBSSIE] osif_mbssid_sanity_check: mbssid_sanity_ok: YES
+[   87.341247] wlan: [25008:I:ANY] osifp_create_wlan_vap: No cloning
+[   87.341254] wlan: [25008:I:ANY] osifp_create_wlan_vap: VDEV Create 6a:74:c5:b7:93:c6 Psoc: 2
+[   87.341264] wlan: [25008:I:ANY] osifp_create_wlan_vap: Not a Multiband radio. Continue with MBSSID check
+[   87.341264] 
+[   87.341288] wlan: [25008:I:ANY] wlan_vap_create: devhandle=0x4a20741d, opmode=IEEE80211_M_HOSTAP, flags=0x10000000
+[   87.341288] 
+[   87.341310] wlan: [25008:I:MBSSIE] ieee80211_mbssid_get_cumulative_rot_factor: Rotation factor is: 10
+[   87.341316] wlan: [25008:I:MBSSIE] ieee80211_mbssid_refactor_bssid_idx: tx_vap: (null) vdev_id: 0 bssid_lsb_n_bit_tx: 0x6
+[   87.341323] wlan: [0:I:MBSSIE] ieee80211_mbssid_reassign_bcn_pos_of_last_mbss_node: No entry in last node of MBSS cache
+[   87.341328] wlan: [25008:I:MBSSIE] ieee80211_mbssid_reassign_bcn_pos_of_last_mbss_node: << last node beacon_pos: 0
+[   87.341335] wlan: [25008:I:MBSSIE] ieee80211_mbssid_setup: tx_bssid: 6a:74:c5:b7:93:c6
+[   87.341341] wlan: [25008:I:MBSSIE] ieee80211_mbssid_setup: Added default Tx-VAP - vdev_id: 0, max_bssid_indicator:4 group_id: 0
+[   87.341443] wlan: [25008:E:ANY] ieee80211_vap_setup: DEBUG: iv_cur_mode 0
+[   87.341443] 
+[   87.341506] wlan: [25008:I:ANY] ol_ath_pdev_is_multi_band_supported: 2 GHz modes: 0, 5GHz/6GHz modes: 1f2f97f9001
+[   87.341506] 
+[   87.368940] wlan: [25008:I:ANY] osif_pltfrm_create_ppe_vp: vp user type: ds vpai.core_mask: 7 target type: 32 vpnum: 65 icp_flags: 10400000
+[   87.368940] 
+[   87.368959] wlan: [25008:I:ANY] osif_pltfrm_create_ppe_vp_802_3_redir_vap: 
+[   87.368959] dev:00000000, dev->name:(null) osnetdev:3e7eb3cd, allocated VP # 65 
+[   87.368990] wlan: [25008:I:ANY] ieee80211_proc_vattach: PROC_DBG: vap ath2:1 entries created
+[   87.369002] wlan: [25008:I:RPTR] RPTR vdev flags:0 pdev flags:0 vdev_id:0 pdev_id:0
+[   87.369013] wlan: [25008:I:ANY] osif_mld_map_link_dev: ath2: psoc_id 2 pdev_id 0 chip_id 1 is_bridge_link = 0mlo_link_id= 1
+[   87.649672] wlan: [25246:I:ANY] ol_ath_vap_set_param: Implicitly disabling dependant feature igmp ME
+[   87.673084] wlan: [25258:I:ANY] ol_ath_vap_set_param: Implicitly disabling dependant feature igmp ME
+[   87.959526] wlan: [25482:I:MLO_MGR] ieee80211_ucfg_setparam_util: ML: 6a:74:c5:b7:93:c6 link rejection set to 1
+[   87.979026] wlan: [25501:I:ANY] wlan_cfg80211_add_intf_link: LinkID: 1 - Linkmac :6a:74:c5:b7:93:c6
+[   87.979062] wlan: [25501:I:ANY] wlan_cfg80211_add_intf_link: MLD ath28 link_id 1: opmode: 0x6 flags: 0x10000000
+[   87.979081] wlan: [25501:I:MBSSIE] osif_mbssid_sanity_check: mbssid_sanity_ok: YES
+[   87.979087] wlan: [25501:I:ANY] osifp_create_wlan_vap: No cloning
+[   87.979095] wlan: [25501:I:ANY] osifp_create_wlan_vap: VDEV Create 6a:74:c5:b7:93:ce Psoc: 2
+[   87.979104] wlan: [25501:I:ANY] osifp_create_wlan_vap: Not a Multiband radio. Continue with MBSSID check
+[   87.979104] 
+[   87.979127] wlan: [25501:I:ANY] wlan_vap_create: devhandle=0x4a20741d, opmode=IEEE80211_M_HOSTAP, flags=0x10000000
+[   87.979127] 
+[   87.979155] wlan: [25501:I:MBSSIE] ieee80211_mbssid_assign_and_sanitize_super_grp_bssid_idx: vdev_id: 0 bssid_idx(super_grp) is: 8
+[   87.979163] wlan: [25501:I:MBSSIE] ieee80211_mbssid_assign_and_sanitize_sub_grp_bssid_idx: vdev_id: 0 bssid_idx(sub_grp) is: 8
+[   87.979171] wlan: [25501:I:MBSSIE] ieee80211_mbssid_setup: Added non-transmitting VAP - vdev_id: 1 with bssid-idx(sub-grp):8 group_id: 0
+[   87.979305] wlan: [25501:I:MBSSIE] ieee80211_vap_setup: Setting DTIM: 6
+[   87.979316] wlan: [25501:E:ANY] ieee80211_vap_setup: DEBUG: iv_cur_mode 0
+[   87.979316] 
+[   87.979382] wlan: [25501:I:ANY] ol_ath_pdev_is_multi_band_supported: 2 GHz modes: 0, 5GHz/6GHz modes: 1f2f97f9001
+[   87.979382] 
+[   88.008819] wlan: [25501:I:ANY] osif_pltfrm_create_ppe_vp: vp user type: ds vpai.core_mask: 7 target type: 32 vpnum: 67 icp_flags: 10400000
+[   88.008819] 
+[   88.008839] wlan: [25501:I:ANY] osif_pltfrm_create_ppe_vp_802_3_redir_vap: 
+[   88.008839] dev:00000000, dev->name:(null) osnetdev:d440c454, allocated VP # 67 
+[   88.008878] wlan: [25501:I:ANY] ieee80211_proc_vattach: PROC_DBG: vap ath28:1 entries created
+[   88.008890] wlan: [25501:I:RPTR] RPTR vdev flags:0 pdev flags:1 vdev_id:1 pdev_id:0
+[   88.008901] wlan: [25501:I:ANY] osif_mld_map_link_dev: ath28: psoc_id 2 pdev_id 0 chip_id 1 is_bridge_link = 0mlo_link_id= 1
+[   88.305559] wlan: [25707:I:ANY] ol_ath_vap_set_param: Implicitly disabling dependant feature igmp ME
+[   88.428273] wlan: [25795:E:WMI] send_multiple_vdev_set_param_cmd_tlv: vdev's not found for multi vdev set cmd
+[   88.428292] wlan: [25795:E:CMN_MLME] tgt_vdev_mgr_multiple_vdev_set_param: Tx Ops Error: 5
+[   88.551431] wlan: [25862:I:MLO_MGR] ieee80211_ucfg_setparam_util: ML: 6a:74:c5:b7:93:ce link rejection set to 1
+[   88.569587] wlan: [25873:I:ANY] wlan_cfg80211_add_virtual_intf: proprietary mode 6 for interface: ath210 : clone params: 0x00005000 
+[   88.569620] wlan: [25873:E:MBSSIE] osif_mbssid_sanity_check: mbssid sanity required for AP VAPs only
+[   88.569625] wlan: [25873:I:MBSSIE] osif_mbssid_sanity_check: mbssid_sanity_ok: YES
+[   88.569631] wlan: [25873:I:ANY] osifp_create_wlan_vap: No cloning
+[   88.569638] wlan: [25873:I:ANY] osifp_create_wlan_vap: VDEV Create 6a:74:c5:b7:93:c0 Psoc: 2
+[   88.569660] wlan: [25873:I:ANY] wlan_vap_create: devhandle=0x4a20741d, opmode=IEEE80211_M_HOSTAP, flags=0x5000
+[   88.569660] 
+[   88.569763] wlan: [25873:E:ANY] ieee80211_vap_setup: DEBUG: iv_cur_mode 0
+[   88.569763] 
+[   88.569819] wlan: [25873:I:ANY] ol_ath_pdev_is_multi_band_supported: 2 GHz modes: 0, 5GHz/6GHz modes: 1f2f97f9001
+[   88.569819] 
+[   88.599101] wlan: [25873:I:ANY] osif_pltfrm_create_ppe_vp: vp user type: ds vpai.core_mask: 7 target type: 32 vpnum: 73 icp_flags: 405000
+[   88.599101] 
+[   88.599121] wlan: [25873:I:ANY] osif_pltfrm_create_ppe_vp_802_3_redir_vap: 
+[   88.599121] dev:befef737, dev->name:ath210 osnetdev:96506652, allocated VP # 73 
+[   88.599193] wlan: [25873:I:ANY] ieee80211_proc_vattach: PROC_DBG: vap ath210:255 entries created
+[   88.599205] wlan: [25873:I:RPTR] RPTR vdev flags:0 pdev flags:1 vdev_id:2 pdev_id:0
+[   88.683320] wlan: [25924:I:ANY] DES SSID SET=Mon-ApD1CCE5
+[   89.116536] wlan: [26333:I:ANY] ieee80211_ucfg_setparam_util: Skipped advance monitor filter for smart monitor!
+[   89.116536] 
+[   89.268728] [LIONIC] [INFO] [HOTPLUG] NETDEV_CHANGE dev=br-lan iif=29 up=1 carrier=0
+[   89.268895] [LIONIC] [INFO] [HOTPLUG] DPI is paused, flush packets and flows
+[   89.268903] Lionic DPI: set fast-path mode to MODE_ACCEL
+[   89.532583] mc_attach: enabled snooping on br-lan.
+[   89.628212] mc_attach: bridge br-lan is already attached
+[   90.052230] fxx: module_init_func begin
+[   90.052252] fxx: init pcm channel 0
+[   90.052258] fxx: init pcm channel 1
+[   90.052263] fxx: register_chrdev fxs
+[   90.052276] fxx: registered char device with major number 500
+[   90.052280] fxx: class_create fxx
+[   90.052322] fxx: device class fxx registered
+[   90.052328] fxx: device_create ee66cacf 500 0 fxs
+[   90.052386] fxx fxs0: device created
+[   90.052391] fxx: device_create ee66cacf 500 1 fxs
+[   90.052418] fxx fxs1: device created
+[   90.052423] fxx: pcm_index=0
+[   90.052428] fxx: pcm_params: bit_width=16, rate_hz=8000, slot_count=16, act_slot_count=2
+[   90.052435] fxx: pcm_params: rx_slots[0]=0, tx_slots[0]=0
+[   90.052440] fxx: pcm_params: rx_slots[1]=1, tx_slots[1]=1
+[   90.052446] fxx: circbuf size: rx=512 tx=512
+[   90.052978] fxx: tdm_thread_func: entry
+[   90.053000] fxx: module_init_func end
+[   90.112788] fxx fxs0: dev_open (non-blocking)
+[   90.112810] fxx fxs0: open pcm channel 0
+[   90.402824] S99ipq-done (27691): drop_caches: 3
+[   90.738756] br-lan: port 6(clxdmy) entered forwarding state
+[   90.738778] br-lan: topology change detected, propagating
+[   90.739042] [LIONIC] [INFO] [HOTPLUG] NETDEV_CHANGE dev=br-lan iif=29 up=1 carrier=1
+[   90.756789] wlan: [27763:E:MBSSIE] ieee80211_ucfg_set_txvap: VAP2 is either smart monitor 1 or special vap 1, not configuring
+[   90.756871] wlan: [27763:I:ANY] wlan_mbss_start_acs: vap-2(ath010), ACS Arg: 00000000
+[   91.902127] br-lan: ath1 br_become_designated_port, designated bridge is changing
+[   91.902227] br-lan: port 7(ath1) entered blocking state
+[   91.902238] br-lan: port 7(ath1) entered disabled state
+[   91.902268] ath1: entered allmulticast mode
+[   91.902436] ath1: entered promiscuous mode
+[   91.902494] br-lan: port 7(ath1) entered blocking state
+[   91.902500] br-lan: port 7(ath1) entered listening state
+[   91.959992] wlan: [13475:I:ANY] wlan_cfg80211_do_acs: vap-0(ath1):ACS Params
+[   91.960009] wlan: [13475:I:ANY] wlan_cfg80211_do_acs: ht_enabled:1|ht40_enabled:0|vht_enabled:1|hw_mode:23|chwidth:20|
+[   91.960040] wlan: [13475:I:ANY] wlan_mbss_start_acs: vap-0(ath1), ACS Arg: 40594123
+[   92.626428] wlan: [13475:I:ANY] wlan_cfg80211_do_acs: vap-1(ath18):ACS Params
+[   92.626445] wlan: [13475:I:ANY] wlan_cfg80211_do_acs: ht_enabled:1|ht40_enabled:0|vht_enabled:1|hw_mode:23|chwidth:20|
+[   92.852202] wlan: [28506:E:MBSSIE] ieee80211_ucfg_set_txvap: VAP2 is either smart monitor 1 or special vap 1, not configuring
+[   93.384000] [LIONIC] [INFO] [HOTPLUG] NETDEV_CHANGE dev=ath19 iif=38 up=1 carrier=1
+[   93.384165] [LIONIC] [INFO] [HOTPLUG] NETDEV_CHANGE dev=ath19 iif=38 up=1 carrier=1
+[   93.793763] wlan: [28805:E:MBSSIE] ieee80211_ucfg_set_txvap: VAP2 is either smart monitor 1 or special vap 1, not configuring
+[   93.793846] wlan: [28805:I:ANY] wlan_mbss_start_acs: vap-2(ath210), ACS Arg: 00000000
+[   94.484851] wlan: [13475:I:ANY] wlan_cfg80211_add_intf_link: LinkID: 0 - Linkmac :10:74:c5:b7:93:c5
+[   94.485826] wlan: [13475:I:ANY] wlan_cfg80211_do_acs: vap-0(ath0):ACS Params
+[   94.485836] wlan: [13475:I:ANY] wlan_cfg80211_do_acs: ht_enabled:1|ht40_enabled:0|vht_enabled:1|hw_mode:41|chwidth:20|
+[   95.114559] fxx fxs1: dev_open (non-blocking)
+[   95.114578] fxx fxs1: open pcm channel 1
+[   95.371625] wlan: [0:I:ANY] ieee80211_acs_post_event: [EXT] Channel number: c0ce2026
+[   95.371644] wlan: [0:I:ANY] wlan_mbss_done_acs: Channel: c0ce2026, vap-0(ath1)
+[   95.371714] wlan: [0:I:ANY] vap-0(ath1): ACS result PCH 11 freq 2462, SCH 0 freq 0, hw_mode 1 chwidth 20, vht_seg0 11 freq 2462, vht_seg1 0 freq 0 puncture pattern ffff LinkID: 255
+[   95.371764] wlan: [0:I:ANY] vap-1(ath18): ACS result PCH 11 freq 2462, SCH 0 freq 0, hw_mode 1 chwidth 20, vht_seg0 11 freq 2462, vht_seg1 0 freq 0 puncture pattern ffff LinkID: 255
+[   95.371884] wlan: [0:I:ANY] ol_ath_pdev_is_multi_band_supported: 2 GHz modes: 680680c, 5GHz/6GHz modes: 0
+[   95.371884] 
+[   95.407560] wlan: [13475:I:ANY] DES SSID SET=CXNK01D1CCE5
+[   95.407579] wlan: [13475:I:ANY] desired hw mode: 23
+[   95.407670] wlan: [13475:I:ANY] wlan_cfg80211_chan_to_phymode: band:0 width: 1 channel_cfreq: 2462 center_freq1: 2462 chandef.center_freq2: 0 flags: 524688
+[   95.407681] wlan: [13475:I:ANY] HT Support:a5ff4d71 VHT Support:f68a38f7 HE Support:e96c7951
+[   95.407686] wlan: [13475:I:ANY] Max supported wireless mode: 3
+[   95.407690] wlan: [13475:I:ANY] Phymode: 23 
+[   95.407690] 
+[   95.407704] wlan: [13475:I:ANY] ieee80211_ucfg_set_freq_internal: 
+[   95.407704]  Channel is configured already!!
+[   95.407776] wlan: [13475:I:MBSSIE] wlan_cfg80211_start_ap: Set tx-vap ath1: vdev_id:0
+[   95.407956] wlan: [0:I:ANY] ol_ath_pdev_is_multi_band_supported: 2 GHz modes: 680680c, 5GHz/6GHz modes: 0
+[   95.407956] 
+[   95.408295] [LIONIC] [INFO] [HOTPLUG] NETDEV_CHANGE dev=ath1 iif=35 up=1 carrier=1
+[   95.422790] wlan: [13475:I:ANY] DES SSID SET=Calix-2G-backhaulD1CCE5
+[   95.422811] wlan: [13475:I:ANY] desired hw mode: 23
+[   95.422910] wlan: [13475:I:ANY] wlan_cfg80211_chan_to_phymode: band:0 width: 1 channel_cfreq: 2462 center_freq1: 2462 chandef.center_freq2: 0 flags: 524688
+[   95.422922] wlan: [13475:I:ANY] HT Support:d6d37516 VHT Support:f9a3e480 HE Support:c78fb342
+[   95.422927] wlan: [13475:I:ANY] Max supported wireless mode: 3
+[   95.422931] wlan: [13475:I:ANY] Phymode: 23 
+[   95.422931] 
+[   95.422946] wlan: [13475:I:ANY] ieee80211_ucfg_set_freq_internal: 
+[   95.422946]  Channel is configured already!!
+[   95.423015] wlan: [13475:I:MBSSIE] wlan_cfg80211_start_ap: Set tx-vap ath18: vdev_id:1
+[   95.423206] wlan: [0:I:ANY] ol_ath_pdev_is_multi_band_supported: 2 GHz modes: 680680c, 5GHz/6GHz modes: 0
+[   95.423206] 
+[   95.423716] [LIONIC] [INFO] [HOTPLUG] NETDEV_CHANGE dev=ath18 iif=36 up=1 carrier=1
+[   95.458663] wlan: [13475:I:ANY] wlan_cfg80211_add_intf_link: LinkID: 1 - Linkmac :6a:74:c5:b7:93:c6
+[   95.459905] wlan: [13475:I:ANY] wlan_cfg80211_do_acs: vap-0(ath2):ACS Params
+[   95.459920] wlan: [13475:I:ANY] wlan_cfg80211_do_acs: ht_enabled:1|ht40_enabled:0|vht_enabled:1|hw_mode:43|chwidth:320|
+[   95.500184] wlan: [0:I:ANY] ieee80211_mlme_create_infra_continue: Skipping CAC for smart monitor Vap
+[   95.500520] wlan: [0:E:ANY] mlme_ext_vap_up: VAP (ath1) 10:74:c5:b7:93:c4 is up, vdev_id:0 pdev_id:0 psoc_id:1
+[   95.500753] wlan: [0:E:ANY] mlme_ext_vap_up: VAP (ath18) 32:74:c5:b7:93:c4 is up, vdev_id:1 pdev_id:0 psoc_id:1
+[   95.500967] wlan: [0:I:ANY] ol_ath_pdev_is_multi_band_supported: 2 GHz modes: 680680c, 5GHz/6GHz modes: 0
+[   95.500967] 
+[   95.502906] wlan: [0:E:ANY] mlme_vdev_start_continue_cb: DEBUG: iv_cur_mode 23
+[   95.502906] 
+[   95.502930] wlan: [0:I:ANY] ieee80211_mlme_create_infra_continue: Skipping CAC for smart monitor Vap
+[   95.529764] wlan: [29733:I:ANY] ieee80211_ucfg_setparam: vdev_id 0, first value 0 is already set for param 518
+[   95.553638] wlan: [29742:I:ANY] ieee80211_ucfg_getparam: eht bfmee: lt80mhz 1 160mhz 1 320mhz 1
+[   96.264441]  p2-msg : 2025/09/25 11:40:55 : rgcommon-copy-uci : ==== uci(network) change ====
+[   96.356969] wlan: [13475:I:ANY] wlan_cfg80211_add_intf_link: LinkID: 0 - Linkmac :32:74:c5:b7:93:c5
+[   96.358694] wlan: [13475:I:ANY] wlan_cfg80211_do_acs: vap-1(ath08):ACS Params
+[   96.358712] wlan: [13475:I:ANY] wlan_cfg80211_do_acs: ht_enabled:1|ht40_enabled:0|vht_enabled:1|hw_mode:41|chwidth:20|
+[   96.666421]  p2-msg : 2025/09/25 11:40:56 : rgcommon-copy-uci : ==== getting lock ====
+[   96.673794]  p2-msg : 2025/09/25 11:40:56 : rgcommon-copy-uci : ==== got lock ====
+[   96.770432]  p2-msg : 2025/09/25 11:40:56 : rgcommon-copy-uci : ==== released lock ====
+[   97.520879] wlan: [13475:I:ANY] wlan_cfg80211_add_intf_link: LinkID: 1 - Linkmac :6a:74:c5:b7:93:ce
+[   97.521970] wlan: [13475:I:ANY] wlan_cfg80211_do_acs: vap-1(ath28):ACS Params
+[   97.521981] wlan: [13475:I:ANY] wlan_cfg80211_do_acs: ht_enabled:1|ht40_enabled:0|vht_enabled:1|hw_mode:43|chwidth:320|
+[   97.566672] wlan: [30801:I:ANY] ieee80211_ucfg_setparam: vdev_id 1, first value 0 is already set for param 534
+[   97.590821] wlan: [30810:I:ANY] ieee80211_ucfg_setparam: vdev_id 1, first value 0 is already set for param 518
+[   97.613595] wlan: [30819:I:ANY] ieee80211_ucfg_getparam: eht bfmee: lt80mhz 0 160mhz 0 320mhz 0
+[   97.613613] wlan: [30819:I:ANY] ieee80211_ucfg_setparam: vdev_id 1, first value 0 is already set for param 761
+[   97.733854] br-lan: ath0 br_become_designated_port, designated bridge is changing
+[   97.733911] br-lan: port 8(ath0) entered blocking state
+[   97.733919] br-lan: port 8(ath0) entered disabled state
+[   97.733982] ath0: entered allmulticast mode
+[   97.734909] ath0: entered promiscuous mode
+[   97.735051] br-lan: port 8(ath0) entered blocking state
+[   97.735061] br-lan: port 8(ath0) entered listening state
+[   97.814784] br-lan: ath2 br_become_designated_port, designated bridge is changing
+[   97.815036] br-lan: port 9(ath2) entered blocking state
+[   97.815053] br-lan: port 9(ath2) entered disabled state
+[   97.815110] ath2: entered allmulticast mode
+[   97.815355] ath2: entered promiscuous mode
+[   97.815438] br-lan: port 9(ath2) entered blocking state
+[   97.815446] br-lan: port 9(ath2) entered listening state
+[   97.895226] br-lan: ath08 br_become_designated_port, designated bridge is changing
+[   97.895296] br-lan: port 10(ath08) entered blocking state
+[   97.895400] br-lan: port 10(ath08) entered disabled state
+[   97.895468] ath08: entered allmulticast mode
+[   97.895744] ath08: entered promiscuous mode
+[   97.895866] br-lan: port 10(ath08) entered blocking state
+[   97.895878] br-lan: port 10(ath08) entered listening state
+[   97.990751] br-lan: ath28 br_become_designated_port, designated bridge is changing
+[   97.990813] br-lan: port 11(ath28) entered blocking state
+[   97.990820] br-lan: port 11(ath28) entered disabled state
+[   97.990881] ath28: entered allmulticast mode
+[   97.991152] ath28: entered promiscuous mode
+[   97.991270] br-lan: port 11(ath28) entered blocking state
+[   97.991280] br-lan: port 11(ath28) entered listening state
+[   98.707382] wlan: [0:I:ANY] ieee80211_acs_post_event: [EXT] Channel number: c0ce2026
+[   98.707403] wlan: [0:I:ANY] wlan_mbss_done_acs: Channel: c0ce2026, vap-2(ath010)
+[   98.707496] wlan: [0:I:ANY] vap-0(ath0): ACS result PCH 100 freq 5500, SCH 108 freq 5540, hw_mode 2 chwidth 80, vht_seg0 106 freq 5530, vht_seg1 0 freq 0 puncture pattern 0 LinkID: 0
+[   98.707551] wlan: [0:I:ANY] vap-1(ath08): ACS result PCH 100 freq 5500, SCH 108 freq 5540, hw_mode 2 chwidth 80, vht_seg0 106 freq 5530, vht_seg1 0 freq 0 puncture pattern 0 LinkID: 0
+[   98.707704] wlan: [0:I:ANY] ol_ath_pdev_is_multi_band_supported: 2 GHz modes: 0, 5GHz/6GHz modes: 1f2f97f9001
+[   98.707704] 
+[   98.735312] wlan: [0:I:ANY] ieee80211_mlme_create_infra_continue: Skipping CAC for smart monitor Vap
+[   98.735474] wlan: [0:I:ANY] ol_ath_pdev_is_multi_band_supported: 2 GHz modes: 0, 5GHz/6GHz modes: 1f2f97f9001
+[   98.735474] 
+[   98.740612] wlan: [13475:I:MLO_MGR] wlan_cfg80211_start_ap: Start ath0 psoc:0 vdev:0 Links from user space:1  Max:4
+[   98.740642] wlan: [13475:I:ANY] DES SSID SET=CXNK01D1CCE5
+[   98.740651] wlan: [13475:I:ANY] desired hw mode: 41
+[   98.740772] wlan: [13475:I:ANY] wlan_cfg80211_chan_to_phymode: band:1 width: 3 channel_cfreq: 5500 center_freq1: 5530 chandef.center_freq2: 0 flags: 32
+[   98.740827] wlan: [13475:I:ANY] HT Support:e7ad9efb VHT Support:a706570b HE Support:31d38e99
+[   98.740835] wlan: [13475:I:ANY] Max supported wireless mode: 4
+[   98.740845] wlan: [13475:I:ANY] Phymode: 41 
+[   98.740845] 
+[   98.740872] wlan: [13475:I:ANY] ieee80211_ucfg_set_freq_internal: 
+[   98.740872]  Channel is configured already!!
+[   98.740958] wlan: [0:E:ANY] wlan_mlme_parse_appie: ath0 Beacon Protection is enabled
+[   98.740958] 
+[   98.741009] wlan: [13475:I:MBSSIE] wlan_cfg80211_start_ap: Set tx-vap ath0: vdev_id:0
+[   98.741400] wlan: [13475:I:MLO_MGR] mlme_mlo_validate_partnerinfo: Num MLO Links: 1
+[   98.741415] wlan: [13475:I:MLO_MGR] mlme_mlo_validate_partnerinfo: LinkID: 0 LinkMAC: 10:74:c5:b7:93:c5
+[   98.741589] wlan: [0:I:ANY] ol_ath_pdev_is_multi_band_supported: 2 GHz modes: 0, 5GHz/6GHz modes: 1f2f97f9001
+[   98.741589] 
+[   98.742743] [LIONIC] [INFO] [HOTPLUG] NETDEV_CHANGE dev=ath0 iif=30 up=1 carrier=1
+[   98.757410] wlan: [0:E:ANY] mlme_vdev_start_continue_cb: DEBUG: iv_cur_mode 41
+[   98.757410] 
+[   98.757440] wlan: [0:I:ANY] ieee80211_mlme_create_infra_continue: Skipping CAC for smart monitor Vap
+[   98.774820] wlan: [13475:I:MLO_MGR] wlan_cfg80211_start_ap: Start ath08 psoc:0 vdev:1 Links from user space:1  Max:4
+[   98.774848] wlan: [13475:I:ANY] DES SSID SET=Calix-5G-backhaulD1CCE5
+[   98.774857] wlan: [13475:I:ANY] desired hw mode: 41
+[   98.775050] wlan: [13475:I:ANY] wlan_cfg80211_chan_to_phymode: band:1 width: 3 channel_cfreq: 5500 center_freq1: 5530 chandef.center_freq2: 0 flags: 32
+[   98.775064] wlan: [13475:I:ANY] HT Support:fb31ad95 VHT Support:c0a984e7 HE Support:a6e3e413
+[   98.775071] wlan: [13475:I:ANY] Max supported wireless mode: 4
+[   98.775078] wlan: [13475:I:ANY] Phymode: 41 
+[   98.775078] 
+[   98.775096] wlan: [13475:I:ANY] ieee80211_ucfg_set_freq_internal: 
+[   98.775096]  Channel is configured already!!
+[   98.775186] wlan: [13475:I:MBSSIE] wlan_cfg80211_start_ap: Set tx-vap ath08: vdev_id:1
+[   98.775836] wlan: [13475:I:MLO_MGR] mlme_mlo_validate_partnerinfo: Num MLO Links: 1
+[   98.775854] wlan: [13475:I:MLO_MGR] mlme_mlo_validate_partnerinfo: LinkID: 0 LinkMAC: 32:74:c5:b7:93:c5
+[   98.776012] wlan: [0:I:ANY] ol_ath_pdev_is_multi_band_supported: 2 GHz modes: 0, 5GHz/6GHz modes: 1f2f97f9001
+[   98.776012] 
+[   98.776917] [LIONIC] [INFO] [HOTPLUG] NETDEV_CHANGE dev=ath08 iif=32 up=1 carrier=1
+[   99.768111]  p2-msg : 2025/09/25 11:40:59 : rgcommon-copy-uci : ==== uci(firewall) change ====
+[  100.328766] br-lan: port 7(ath1) entered learning state
+[  100.551312]  p2-msg : 2025/09/25 11:41:00 : rgcommon-copy-uci : ==== getting lock ====
+[  100.557777]  p2-msg : 2025/09/25 11:41:00 : rgcommon-copy-uci : ==== got lock ====
+[  100.647763]  p2-msg : 2025/09/25 11:41:00 : rgcommon-copy-uci : ==== released lock ====
+[  102.085389] Thu Sep 25 11:41:01 CDT 2025
+[  102.095790] BUILD_VERSION=25.3.2.0.54
+[  102.325475]  p2-msg : 2025/09/25 11:41:01 : p2-export-running-config : ==== getting lock ====
+[  102.332357]  p2-msg : 2025/09/25 11:41:01 : p2-export-running-config : ==== got lock ====
+[  102.343211]  p2-msg : 2025/09/25 11:41:01 : p2-export-running-config : ==== released lock ====

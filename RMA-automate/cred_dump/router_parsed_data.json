@@ -1,0 +1,71 @@
+{
+  "Home": {
+    "Client Efficiency": {
+      "Good": "0",
+      "Fair": "0",
+      "Poor": "0",
+      "Total": "0"
+    }
+  },
+  "Connection": {
+    "WAN MAC": "4c:43:41:35:33:91",
+    "ISP Protocol": "Routed",
+    "WiFi Radios": "Radio1_5G ON, Radio2_2.4G ON"
+  },
+  "Devices": [
+    {
+      "Name": "Host_PC",
+      "MAC": "10:65:30:36:64:64",
+      "IP": "192.168.1.182",
+      "MAC_Repeat": "10:65:30:36:64:64",
+      "Status": "Active"
+    }
+  ],
+  "Internet": {
+    "IPv4 Protocol": "dhcp",
+    "IPv6 Protocol": "dhcpv6",
+    "IPv4 Connection": "Disconnected",
+    "IPv6 Connection": "Disconnected"
+  },
+  "Ethernet": [
+    {
+      "Port": "1",
+      "Speed": "1000M",
+      "Packets Sent": "45211",
+      "Packets Received": "257013"
+    },
+    {
+      "Port": "2",
+      "Speed": "Disconnected",
+      "Packets Sent": "0",
+      "Packets Received": "0"
+    },
+    {
+      "Port": "3",
+      "Speed": "Disconnected",
+      "Packets Sent": "0",
+      "Packets Received": "0"
+    },
+    {
+      "Port": "4",
+      "Speed": "Disconnected",
+      "Packets Sent": "0",
+      "Packets Received": "0"
+    },
+    {
+      "Port": "5",
+      "Speed": "Disconnected",
+      "Packets Sent": "0",
+      "Packets Received": "0"
+    }
+  ],
+  "Wi-Fi": {
+    "SSID": "CXNK0187C260",
+    "SSID State": "Enabled",
+    "Visibility": "Enabled",
+    "Security": "WPA-WPA2-Personal",
+    "Mode": "11ax",
+    "Frequency": "5GHz",
+    "Channel": "36"
+  }
+}

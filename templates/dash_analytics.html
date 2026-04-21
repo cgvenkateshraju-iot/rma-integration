@@ -1,0 +1,389 @@
+<!-- 📊 Analytics Dashboard Section -->
+<div class="container mt-4">
+  <div class="d-flex align-items-center gap-3 flex-wrap mb-3">
+    <!-- Analytics toggle -->
+    <div class="form-check form-switch">
+      <input class="form-check-input" type="checkbox" id="toggleAnalytics">
+      <label class="form-check-label fw-semibold" for="toggleAnalytics">📈 Show Analytics Dashboard</label>
+    </div>
+  </div>
+
+  <!-- Analytics Panel -->
+  <div id="analyticsPanel" class="d-none fade-in">
+
+    <!-- 🔍 Filter Panel -->
+    <div class="filter-panel d-flex flex-wrap gap-3 justify-content-center shadow-sm">
+      <div>
+        <label class="form-label">Status</label>
+        <select id="statusFilter" class="form-select form-select-sm">
+          <option value="all">All</option>
+          <option value="✅">PASS</option>
+          <option value="❌">FAIL</option>
+        </select>
+      </div>
+
+      <div>
+        <label class="form-label">Product</label>
+        <input id="productFilter" class="form-control form-control-sm" placeholder="e.g. GS5229E" />
+      </div>
+
+      <div>
+        <label class="form-label">From</label>
+        <input type="date" id="fromDate" class="form-control form-control-sm" />
+      </div>
+      <div>
+        <label class="form-label">To</label>
+        <input type="date" id="toDate" class="form-control form-control-sm" />
+      </div>
+
+      <button id="applyFilters" class="btn btn-primary btn-sm align-self-end shadow-sm">🎯 Apply Filters</button>
+    </div>
+
+    <!-- KPI Cards -->
+    <div class="row text-center mb-4 mt-4">
+      <div class="col-md-4 mb-3">
+        <div class="card kpi-card p-3">
+          <h6>Total Reports</h6>
+          <h2 id="totalReports" class="text-primary fw-bold">0</h2>
+        </div>
+      </div>
+      <div class="col-md-4 mb-3">
+        <div class="card kpi-card p-3">
+          <h6>PASS Rate</h6>
+          <h2 id="passRate" class="text-success fw-bold">0%</h2>
+        </div>
+      </div>
+      <div class="col-md-4 mb-3">
+        <div class="card kpi-card p-3">
+          <h6>FAIL Count</h6>
+          <h2 id="failCount" class="text-danger fw-bold">0</h2>
+        </div>
+      </div>
+    </div>
+
+    <!-- 📊 Charts Section -->
+    <div class="row g-4 mb-4">
+      <div class="col-md-6">
+        <div class="chart-container shadow-sm rounded">
+          <h6 class="chart-title">📅 Reports per Day</h6>
+          <canvas id="dailyTrend"></canvas>
+        </div>
+      </div>
+      <div class="col-md-6">
+        <div class="chart-container shadow-sm rounded">
+          <h6 class="chart-title">✅ PASS vs ❌ FAIL Ratio</h6>
+          <canvas id="passFailRatio"></canvas>
+        </div>
+      </div>
+    </div>
+
+    <div class="row g-4 mb-4">
+      <div class="col-md-6">
+        <div class="chart-container shadow-sm rounded">
+          <h6 class="chart-title">📦 Logs per Product</h6>
+          <canvas id="productDistribution"></canvas>
+        </div>
+      </div>
+      <div class="col-md-6">
+        <div class="chart-container shadow-sm rounded">
+          <h6 class="chart-title">📈 Daily PASS vs FAIL Trend</h6>
+          <canvas id="dailyPassFail"></canvas>
+        </div>
+      </div>
+    </div>
+
+    <div class="chart-container shadow-sm rounded mb-5">
+      <h6 class="chart-title">⚠️ Top Failure Reasons</h6>
+      <canvas id="failureReasons"></canvas>
+    </div>
+  </div>
+</div>
+
+<!-- Chart.js -->
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+<!-- 🌈 Styles -->
+<style>
+  .filter-panel {
+    background-color: #f8f9fa;
+    padding: 15px 20px;
+    border-radius: 12px;
+    border: 1px solid #e2e6ea;
+  }
+
+  .kpi-card {
+    background: linear-gradient(145deg, #ffffff, #f2f2f2);
+    border: none;
+    border-radius: 12px;
+    transition: all 0.2s ease;
+  }
+
+  .kpi-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 12px rgba(0,0,0,0.1);
+  }
+
+  .chart-container {
+    background: #ffffff;
+    padding: 15px;
+    border-radius: 12px;
+    transition: all 0.3s ease;
+  }
+
+  .chart-container:hover {
+    box-shadow: 0 6px 12px rgba(0,0,0,0.1);
+  }
+
+  .chart-title {
+    font-weight: 600;
+    text-align: center;
+    margin-bottom: 10px;
+    color: #495057;
+  }
+
+  .fade-in {
+    animation: fadeIn 0.5s ease-in-out;
+  }
+
+  @keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to   { opacity: 1; transform: translateY(0); }
+  }
+
+  .chart-container canvas {
+    height: 400px !important;
+  }
+</style>
+
+<!-- ⚙️ Analytics Script -->
+<script>
+(function(){
+  let rawData = [];
+  let trendChart, productChart, ratioChart, dailyChart, reasonChart;
+
+  document.addEventListener("DOMContentLoaded", async () => {
+    const toggleAnalytics = document.getElementById("toggleAnalytics");
+    const analyticsPanel = document.getElementById("analyticsPanel");
+
+    if (toggleAnalytics) {
+      toggleAnalytics.addEventListener("change", async () => {
+        const enabled = toggleAnalytics.checked;
+        analyticsPanel.classList.toggle("d-none", !enabled);
+        if (enabled && !rawData.length) {
+          await fetchAnalytics();
+        }
+      });
+    }
+
+    document.getElementById("applyFilters")?.addEventListener("click", applyFilters);
+  });
+
+  async function fetchAnalytics() {
+    try {
+      const resp = await fetch("/api/report-history/list-all?limit=1000&sort=desc");
+      const json = await resp.json();
+      rawData = json.items || [];
+      renderCharts(rawData);
+    } catch (err) {
+      console.error("Analytics fetch error:", err);
+    }
+  }
+
+  function applyFilters() {
+    let filtered = [...rawData];
+    const status = document.getElementById("statusFilter").value;
+    const product = document.getElementById("productFilter").value.trim().toLowerCase();
+    const from = new Date(document.getElementById("fromDate").value);
+    const to = new Date(document.getElementById("toDate").value);
+
+    filtered = filtered.filter(it => {
+      if (status !== "all" && it.status_icon !== status) return false;
+      if (product && !(it.product || "").toLowerCase().includes(product)) return false;
+      if (from && it.sys_timestamp && new Date(it.sys_timestamp) < from) return false;
+      if (to && it.sys_timestamp && new Date(it.sys_timestamp) > to) return false;
+      return true;
+    });
+
+    renderCharts(filtered);
+  }
+
+  function renderCharts(data) {
+    const total = data.length;
+    const passCount = data.filter(d => d.status_icon === "✅").length;
+    const failCount = data.filter(d => d.status_icon === "❌").length;
+    const passRate = total ? ((passCount / total) * 100).toFixed(1) : 0;
+
+    document.getElementById("totalReports").textContent = total;
+    document.getElementById("passRate").textContent = passRate + "%";
+    document.getElementById("failCount").textContent = failCount;
+
+    // Chart helper
+    const intScale = { beginAtZero: true, ticks: { stepSize: 1, precision: 0 } };
+
+    // 📅 Reports per Day
+    const byDate = {};
+    data.forEach(d => {
+      const date = (d.sys_timestamp || "").split(" ")[0];
+      if (!date) return;
+      byDate[date] = (byDate[date] || 0) + 1;
+    });
+    const dates = Object.keys(byDate).sort();
+    const values = dates.map(d => byDate[d]);
+
+    if (trendChart) trendChart.destroy();
+    trendChart = new Chart(document.getElementById("dailyTrend"), {
+    type: "line",
+    data: {
+        labels: dates,
+        datasets: [{
+        label: "Reports per Day",
+        data: values,
+        borderColor: "#007bff",
+        backgroundColor: "rgba(0,123,255,0.25)",
+        tension: 0.3,
+        fill: true,
+        pointRadius: 6,
+        pointHoverRadius: 10,
+        pointHitRadius: 20, // enlarge hover area
+        pointBorderWidth: 2,
+        pointBackgroundColor: "#007bff",
+        pointBorderColor: "#ffffff"
+        }]
+    },
+    options: {
+        responsive: true,
+        plugins: {
+        legend: { display: false },
+        tooltip: {
+            enabled: true,
+            mode: "nearest",
+            intersect: false,
+            backgroundColor: "rgba(0, 0, 0, 0.8)",
+            titleFont: { size: 13, weight: "bold" },
+            bodyFont: { size: 12 },
+            padding: 10,
+            cornerRadius: 6,
+            callbacks: {
+            label: function(ctx) {
+                return `Reports: ${ctx.parsed.y}`;
+            }
+            }
+        }
+        },
+        hover: {
+        mode: "nearest",
+        intersect: false
+        },
+        animation: { duration: 1200, easing: "easeOutQuart" },
+        scales: { y: intScale }
+    }
+    });
+
+
+    // ✅ PASS vs FAIL
+    if (ratioChart) ratioChart.destroy();
+    ratioChart = new Chart(document.getElementById("passFailRatio"), {
+      type: "doughnut",
+      data: {
+        labels: ["PASS", "FAIL"],
+        datasets: [{
+          data: [passCount, failCount],
+          backgroundColor: ["#28a745", "#dc3545"],
+          hoverOffset: 10
+        }]
+      },
+      options: {
+        animation: { duration: 1000, easing: "easeOutBounce" },
+        plugins: { legend: { position: "bottom" } }
+      }
+    });
+
+    // 📦 Product Distribution
+    const byProduct = {};
+    data.forEach(d => {
+      const p = d.product || "Unknown";
+      byProduct[p] = (byProduct[p] || 0) + 1;
+    });
+    const prodLabels = Object.keys(byProduct);
+    const prodValues = Object.values(byProduct);
+
+    if (productChart) productChart.destroy();
+    productChart = new Chart(document.getElementById("productDistribution"), {
+      type: "bar",
+      data: {
+        labels: prodLabels,
+        datasets: [{
+          label: "Logs per Product",
+          data: prodValues,
+          backgroundColor: "#17a2b8"
+        }]
+      },
+      options: {
+        responsive: true,
+        animation: { duration: 1200, easing: "easeOutExpo" },
+        plugins: { legend: { display: false } },
+        scales: { y: intScale }
+      }
+    });
+
+    // 📈 Daily PASS vs FAIL stacked
+    const passByDate = {}, failByDate = {};
+    data.forEach(d => {
+      const date = (d.sys_timestamp || "").split(" ")[0];
+      if (!date) return;
+      if (d.status_icon === "✅") passByDate[date] = (passByDate[date] || 0) + 1;
+      if (d.status_icon === "❌") failByDate[date] = (failByDate[date] || 0) + 1;
+    });
+
+    const allDates = Array.from(new Set([...Object.keys(passByDate), ...Object.keys(failByDate)])).sort();
+    const passVals = allDates.map(d => passByDate[d] || 0);
+    const failVals = allDates.map(d => failByDate[d] || 0);
+
+    if (dailyChart) dailyChart.destroy();
+    dailyChart = new Chart(document.getElementById("dailyPassFail"), {
+      type: "bar",
+      data: {
+        labels: allDates,
+        datasets: [
+          { label: "PASS", data: passVals, backgroundColor: "#28a745" },
+          { label: "FAIL", data: failVals, backgroundColor: "#dc3545" }
+        ]
+      },
+      options: {
+        responsive: true,
+        animation: { duration: 1300, easing: "easeInOutQuart" },
+        scales: { x: { stacked: true }, y: { ...intScale, stacked: true } },
+        plugins: { legend: { position: "bottom" } }
+      }
+    });
+
+    // ⚠️ Top Failure Reasons
+    const byReason = {};
+    data.filter(d => d.reason && d.status_icon === "❌").forEach(d => {
+      byReason[d.reason] = (byReason[d.reason] || 0) + 1;
+    });
+    const reasonEntries = Object.entries(byReason).sort((a,b)=>b[1]-a[1]).slice(0,5);
+    const reasonLabels = reasonEntries.map(e=>e[0]);
+    const reasonValues = reasonEntries.map(e=>e[1]);
+
+    if (reasonChart) reasonChart.destroy();
+    reasonChart = new Chart(document.getElementById("failureReasons"), {
+      type: "bar",
+      data: {
+        labels: reasonLabels.length ? reasonLabels : ["No failure data"],
+        datasets: [{
+          label: "Failure Frequency",
+          data: reasonValues.length ? reasonValues : [0],
+          backgroundColor: "#ffc107"
+        }]
+      },
+      options: {
+        responsive: true,
+        animation: { duration: 1200, easing: "easeOutElastic" },
+        plugins: { legend: { display: false } },
+        scales: { y: intScale }
+      }
+    });
+  }
+})();
+</script>

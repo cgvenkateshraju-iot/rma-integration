@@ -1,0 +1,51 @@
+<div class="row">
+    <!-- Product Type -->
+    <div class="col-md-6 mb-3">
+        <div class="card bg-primary text-white">
+            <div class="card-body">
+                <strong>PRODUCT TYPE:</strong>
+                <span class="float-end">{{ sysinfo.get('Product Type', 'N/A') }}</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Manufacturing Serial Number -->
+    <div class="col-md-6 mb-3">
+        <div class="card bg-secondary text-white">
+            <div class="card-body">
+                <strong>MANUFACTURER SERIAL NUMBER:</strong>
+                <span class="float-end">{{ sysinfo.get('MFG S/N', 'N/A') }}</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- FSAN Serial Number -->
+    <div class="col-md-6 mb-3">
+        <div class="card bg-success text-white">
+            <div class="card-body">
+                <strong>SERIAL NUMBER:</strong>
+                <span class="float-end">{{ sysinfo.get('FSAN S/N', 'N/A') }}</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Software Release Version -->
+    <div class="col-md-6 mb-3">
+        <div class="card bg-warning text-dark">
+            <div class="card-body">
+                <strong>SOFTWARE RELEASE VERSION:</strong>
+                <span class="float-end">{{ sysinfo.get('SW Release Ver', 'N/A') }}</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Kernel Version -->
+    <div class="col-md-12 mb-3">
+        <div class="card bg-info text-white">
+            <div class="card-body">
+                <strong>KERNEL VERSION:</strong>
+                <span class="float-end text-dark fw-bold">{{ sysinfo.get('Kernel Version', 'N/A') }}</span>
+            </div>
+        </div>
+    </div>
+</div>

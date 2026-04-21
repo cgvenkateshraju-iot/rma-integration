@@ -1,0 +1,27 @@
+(venv) cvgai@RMA-BOX1:~/Desktop/Project/RMA-TEST-REPORT-AUTOMATION/TestCases$ python3 rma_load_test.py
+✅ Reached Home Page.
+🔁 Reloading (1/3) → http://localhost:5173/auth/login
+🔁 Reloading (2/3) → http://localhost:5173/auth/login
+🔁 Reloading (3/3) → http://localhost:5173/auth/login
+🔐 Attempting Login...
+✅ Login successful. Now on Dashboard: http://localhost:5173/dashboard
+🔁 Reloading (1/3) → http://localhost:5173/dashboard
+🔁 Reloading (2/3) → http://localhost:5173/dashboard
+🔁 Reloading (3/3) → http://localhost:5173/dashboard
+🔍 Opening report...
+✅ Report page opened: http://localhost:5173/report/662408073590
+🔁 Reloading (1/3) → http://localhost:5173/report/662408073590
+🔁 Reloading (2/3) → http://localhost:5173/report/662408073590
+🔁 Reloading (3/3) → http://localhost:5173/report/662408073590
+⬅️ Returning to Dashboard...
+✅ Back to Dashboard: http://localhost:5173/dashboard
+🔁 Reloading (1/3) → http://localhost:5173/dashboard
+🔁 Reloading (2/3) → http://localhost:5173/dashboard
+🔁 Reloading (3/3) → http://localhost:5173/dashboard
+🚪 Logging out...
+✅ Logged out successfully. Now at: http://localhost:5173/auth/login
+🔁 Reloading (1/3) → http://localhost:5173/auth/login
+🔁 Reloading (2/3) → http://localhost:5173/auth/login
+🔁 Reloading (3/3) → http://localhost:5173/auth/login
+
+🎉 TEST COMPLETED SUCCESSFULLY!

@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>RMA Dashboard</title>
+  <!-- Bootstrap & Tailwind -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.datatables.net/1.13.6/css/jquery.dataTables.min.css" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="/static/js/workflow.js"></script>
+
+  <style>
+    .status-pass { color: green; font-weight: bold; }
+    .status-fail { color: red; font-weight: bold; }
+    .btn-group-custom { display: flex; gap: 0.5rem; }
+    th, td { vertical-align: middle; }
+    .section-divider { height: 3px; background-color: #dee2e6; margin: 2rem 0; }
+    #workflow-container {
+      display: none;
+      background-color: #ffffff;
+      border: 2px dashed #ccc;
+      padding: 30px; margin-bottom: 30px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      border-radius: 10px;
+    }
+    #workflow-container.visible { display: block; }
+    .usb-port { width: 48px; height: 48px; }
+    .gif-flank { width: 32px; height: 32px; object-fit: contain; }
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace; }
+  </style>
+</head>
+
+<body class="bg-light">
+
+  <div class="section-divider"></div>
+
+  <!-- Logout -->
+  <div class="container">
+    <form method="post" action="/auth/logout" class="m-0">
+      <input type="hidden" name="csrf_token" value="{{ request.session.get('csrf') }}">
+      <button class="btn btn-outline-secondary btn-sm">Logout ({{ user or '' }})</button>
+    </form>
+  </div>
+
+
+  {% include 'dash_analytics.html' %}
+
+  <!-- ✅ History toggle + history table (partial includes its own JS) -->
+  {% include 'dash_history.html' %}
+
+ 
+
+  <div class="section-divider"></div>
+
+  <!-- 📋 USB grid -->
+  <div class="my-3 text-center">
+    <div id="usbPanel"
+        class="grid grid-cols-5 grid-rows-2 gap-2 justify-center mx-auto"
+        data-initial="{{ usb_state or '0000000000' }}">
+      {% for i in range(10) %}
+      <div class="flex flex-col items-center">
+        <div class="flex items-center gap-1">
+          <!-- left marker -->
+          <img id="port-{{ i+1 }}-gif-left"  class="gif-flank" src="/static/gif/log-doc.gif" alt="LOG left" />
+
+          <!-- usb icon -->
+          <img id="port-{{ i+1 }}" class="usb-port transition-transform duration-200 hover:scale-110"
+              src="/static/combination/0.png" alt="P{{ i+1 }}" />
+
+          <!-- right marker -->
+          <img id="port-{{ i+1 }}-gif-right" class="gif-flank" src="/static/gif/log-folder.gif" alt="LOG right" />
+        </div>
+        <div class="text-xs mt-1 text-secondary" id="label-{{ i+1 }}">P{{ i+1 }}</div>
+      </div>
+      {% endfor %}
+    </div>
+    <div id="usbSummary" class="mt-2 text-sm text-secondary text-center">0 / 10 connected</div>
+  </div>
+
+
+    <h2 class="text-primary mb-4 text-center">Available LIVE Reports Summary</h2>
+
+    {% if reports %}
+      <!-- Live reports table (default visible) -->
+      <div id="reportTableWrapper" class="table-responsive">
+        <table id="reportTable" class="table table-bordered table-hover align-middle">
+          <thead class="table-light text-center">
+            <tr>
+              <th>LOG ID</th>
+              <th>Product Info</th>
+              <th>Serial Number</th>
+              <th>Timestamp</th>
+              <th>Status</th>
+              <th>Reason</th>
+              <th>Factory RESET</th>
+              <th>Actions</th>
+            </tr>
+          </thead>
+          <tbody>
+            {% for report in reports %}
+            <tr>
+              <td>
+                <a href="#" class="text-indigo-700 fw-bold zip-link" data-zip="{{ report.zip_id }}">
+                  {{ report.zip_id }}
+                </a>
+              </td>
+              <td>{{ report.product }}</td>
+              <td>{{ report.serial_number or '—' }}</td>
+              <td>{{ report.timestamp }}</td>
+              <td>
+                {% if report.status_icon == "✅" %}
+                  <span class="status-pass">✅ PASS</span>
+                {% else %}
+                  <span class="status-fail">❌ FAIL</span>
+                {% endif %}
+              </td>
+              <td>{{ report.reason }}</td>
+              <td>{{ report.reset_note }}</td>
+              <td class="text-center">
+                <div class="btn-group-custom">
+                  <a href="/report/{{ report.zip_id }}" class="btn btn-sm btn-primary" target="_blank">View</a>
+                  <button class="btn btn-sm btn-danger" onclick="downloadPDF('{{ report.zip_id }}')">PDF</button>
+                </div>
+              </td>
+            </tr>
+            {% endfor %}
+          </tbody>
+        </table>
+      </div>
+    {% else %}
+      <p class="text-muted text-center">No reports available.</p>
+      <!-- Keep an empty wrapper so the history toggle can still hide/show consistently -->
+      <div id="reportTableWrapper" style="display:none;"></div>
+    {% endif %}
+  </div>
+
+  <!-- Scripts -->
+  <script src="https://code.jquery.com/jquery-3.7.0.min.js"></script>
+  <script src="https://cdn.datatables.net/1.13.6/js/jquery.dataTables.min.js"></script>
+
+  <!-- Live table init -->
+  <script>
+    let dtLive;
+    $(document).ready(function () {
+      if ($('#reportTable').length) {
+        dtLive = $('#reportTable').DataTable({
+          order: [[3, 'desc']],
+          pageLength: 10
+        });
+      }
+    });
+
+    function downloadPDF(zipId) {
+      const win = window.open(`/report/${zipId}`, '_blank');
+      const interval = setInterval(() => {
+        if (win && win.document && win.document.getElementById('download-pdf')) {
+          win.document.getElementById('download-pdf').click();
+          clearInterval(interval);
+        }
+      }, 800);
+      setTimeout(() => clearInterval(interval), 5000);
+    }
+  </script>
+
+  <!-- Workflow loader: click a LOG ID to toggle workflow panel -->
+  <script>
+    document.addEventListener("DOMContentLoaded", () => {
+      let currentZipId = null;
+      const workflowContainer = document.getElementById("workflow-container");
+
+      document.body.addEventListener("click", async (e) => {
+        const link = e.target.closest(".zip-link");
+        if (!link) return;
+
+        e.preventDefault();
+        const zipId = link.getAttribute("data-zip");
+
+        if (currentZipId === zipId) {
+          // toggle off
+          workflowContainer.innerHTML = "";
+          workflowContainer.classList.remove("visible");
+          currentZipId = null;
+          return;
+        }
+
+        try {
+          const response = await fetch(`/workflow/${zipId}`);
+          if (!response.ok) throw new Error("Workflow not found");
+
+          const html = await response.text();
+          workflowContainer.innerHTML = html;
+          workflowContainer.classList.add("visible");
+          currentZipId = zipId;
+          workflowContainer.scrollIntoView({ behavior: "smooth" });
+
+          // re-execute inline scripts in the loaded HTML
+          const scripts = workflowContainer.querySelectorAll("script");
+          scripts.forEach(oldScript => {
+            const newScript = document.createElement("script");
+            if (oldScript.src) newScript.src = oldScript.src;
+            else newScript.textContent = oldScript.textContent;
+            document.body.appendChild(newScript);
+          });
+
+        } catch (err) {
+          workflowContainer.innerHTML = `<div class="alert alert-danger">⚠️ Unable to load workflow for ZIP ID ${zipId}</div>`;
+          workflowContainer.classList.add("visible");
+          currentZipId = null;
+        }
+      });
+    });
+
+    // Auto-load via ?zip_id=...
+    document.addEventListener("DOMContentLoaded", async () => {
+      const urlParams = new URLSearchParams(window.location.search);
+      const zipId = urlParams.get("zip_id");
+      if (!zipId) return;
+
+      const workflowContainer = document.getElementById("workflow-container");
+      workflowContainer.innerHTML = "⏳ Loading workflow component...";
+
+      try {
+        const response = await fetch(`/workflow/${zipId}`);
+        if (!response.ok) throw new Error("Workflow HTML not found");
+        const html = await response.text();
+        workflowContainer.innerHTML = html;
+        workflowContainer.classList.add("visible");
+
+        // re-execute inline scripts
+        const scripts = workflowContainer.querySelectorAll("script");
+        scripts.forEach(oldScript => {
+          const newScript = document.createElement("script");
+          if (oldScript.src) newScript.src = oldScript.src;
+          else newScript.textContent = oldScript.textContent;
+          document.body.appendChild(newScript);
+        });
+      } catch (error) {
+        workflowContainer.innerHTML = `<div class="text-danger fw-semibold">❌ Failed to load workflow: ${error.message}</div>`;
+      }
+    });
+  </script>
+
+  <!-- USB grid driver (2×5) over WebSocket -->
+  <script>
+  const PORTS = 10;
+  let wsOpen = false;
+
+  /**
+   * Update USB panel with folder mapping.
+   * @param {Array} usb_state  – Array of objects {folder, mac, ip}
+   */
+  function updateUsbPanelWithFolders(usb_state = []) {
+    let connected = 0;
+
+    for (let i = 0; i < PORTS; i++) {
+      const portId = i + 1;
+      const usbImg = document.getElementById(`port-${portId}`);
+      const gifLeft = document.getElementById(`port-${portId}-gif-left`);
+      const gifRight = document.getElementById(`port-${portId}-gif-right`);
+      const label = document.querySelector(`#port-${portId}`).parentElement.nextElementSibling;
+      if (!usbImg) continue;
+
+      const entry = usb_state[i];
+      const on = !!entry;
+      const folder = entry ? entry.folder : "";
+      const mac = entry ? entry.mac : "";
+      const ip = entry ? entry.ip : "";
+
+      usbImg.src = `/static/combination/${on ? "1" : "0"}.png`;
+      usbImg.alt = `P${portId} ${on ? "Active" : "Empty"}`;
+      usbImg.title = on ? `Folder: ${folder}\nMAC: ${mac}\nIP: ${ip}` : `P${portId} empty`;
+
+      // label under USB icon
+      if (label) {
+        label.textContent = on ? folder : `P${portId}`;
+        label.classList.toggle("text-green-600", on);
+        label.classList.toggle("text-secondary", !on);
+        label.style.fontWeight = on ? "600" : "400";
+      }
+
+      const cell = usbImg.closest(".flex");
+      if (cell) {
+        cell.classList.toggle("ring-2", on);
+        cell.classList.toggle("ring-green-500", on);
+        cell.classList.toggle("rounded-xl", on);
+      }
+
+      if (gifLeft && gifRight) {
+        gifLeft.style.display = on ? "block" : "none";
+        gifRight.style.display = on ? "block" : "none";
+      }
+
+      if (on) connected++;
+    }
+
+    const summary = document.getElementById("usbSummary");
+    if (summary) summary.textContent = `${connected} / ${PORTS} active logs`;
+  }
+
+
+  document.addEventListener("DOMContentLoaded", () => {
+    const url = (location.protocol === "https:" ? "wss://" : "ws://") + location.host + "/ws/live";
+    connectUsbWS(url);
+  });
+
+
+  function connectUsbWS(url) {
+    let retry = 0;
+
+    (function connect() {
+      const ws = new WebSocket(url);
+      ws.onopen = () => {
+        wsOpen = true;
+        retry = 0;
+        console.log("✅ Connected to live WS (USB grid)");
+      };
+
+      ws.onmessage = (ev) => {
+        try {
+          const data = JSON.parse(ev.data);
+          if (data.usb_state) {
+            updateUsbPanelWithFolders(data.usb_state);
+          }
+        } catch (err) {
+          console.warn("WS parse error:", err);
+        }
+      };
+
+      ws.onclose = () => {
+        wsOpen = false;
+        const delay = Math.min(1000 * Math.pow(2, retry++), 15000);
+        console.warn(`⚠️ WS closed. Reconnecting in ${delay}ms…`);
+        setTimeout(connect, delay);
+      };
+    })();
+  }
+  </script>
+
+
+</body>
+</html>

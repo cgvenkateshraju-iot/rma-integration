@@ -1,0 +1,16 @@
+<div class="row">
+    {% for file, status in file_status.items() %}
+    <div class="col-md-4 mb-3">
+        <div class="card shadow-sm border {% if status %}border-success{% else %}border-danger{% endif %}">
+            <div class="card-body d-flex justify-content-between align-items-center">
+                <strong class="text-truncate" style="max-width: 70%;">{{ file }}</strong>
+                {% if status %}
+                    <span class="badge bg-success fs-5" title="PASS">✅</span>
+                {% else %}
+                    <span class="badge bg-danger fs-5" title="FAIL">❌</span>
+                {% endif %}
+            </div>
+        </div>
+    </div>
+    {% endfor %}
+</div>

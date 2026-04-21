@@ -1,0 +1,8 @@
+sudo setcap cap_net_raw,cap_net_admin=eip /usr/sbin/arp-scan
+
+getcap /usr/sbin/arp-scan
+
+
+sudo systemctl daemon-reexec
+sudo systemctl restart central_sync.service
+journalctl -u central_sync.service -f

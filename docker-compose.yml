@@ -1,0 +1,62 @@
+
+services:
+  logserver:
+    build: .
+    container_name: log_server_app_mini
+
+    # Web UI
+    ports:
+      - "8043:8043"
+
+    # Mounts
+    volumes:
+      # Full project code → /app
+      - .:/app
+      # USB Target directory mapped explicitly
+      - /home/cvgai/Desktop/Project/RMA-TEST-REPORT-AUTOMATION/Target:/app/Target
+      # Host media (if you still need raw USB access)
+      - /media/cvgai:/media/cvgai
+      # Docker socket for controlling containers
+      - ${DOCKER_SOCK:-/var/run/docker.sock}:/var/run/docker.sock
+
+    environment:
+      # Flag so log_server.py knows we’re inside Docker
+      RUNNING_IN_DOCKER: "1"
+
+      # Owner of /media/cvgai on the host (used by your app logic)
+      DOCKER_USER: "${DOCKER_USER:-cvgai}"
+
+      # Docker SDK inside the container talks to this socket
+      DOCKER_HOST: "unix:///var/run/docker.sock"
+
+      # UI can control only these containers (comma-separated)
+      ALLOWED_DOCKER_CONTAINERS: "${ALLOWED_DOCKER_CONTAINERS:-log_server_app_mini}"
+
+      # This container’s name (so the app knows it’s “self”)
+      THIS_CONTAINER: "log_server_app_mini"
+
+    restart: unless-stopped
+    stop_signal: SIGINT
+    stop_grace_period: 60s
+
+    # Optional: map user/group if you hit socket permission issues
+    # user: "0:0"
+    # group_add:
+    #   - "${DOCKER_GID:-998}"
+
+    healthcheck:
+      test:
+        - CMD
+        - python
+        - -c
+        - |
+          import urllib.request, sys
+          try:
+              urllib.request.urlopen("http://localhost:8043/auth/login", timeout=3)
+              sys.exit(0)
+          except Exception:
+              sys.exit(1)
+      interval: 15s
+      timeout: 5s
+      retries: 5
+      start_period: 20s

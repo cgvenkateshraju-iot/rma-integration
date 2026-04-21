@@ -1,0 +1,29 @@
+<div class="card shadow mb-4">
+    <div class="card-header bg-dark text-white">
+        <h6 class="m-0 fw-bold">UBI Info Decode</h6>
+    </div>
+    <div class="card-body p-0">
+        <table class="table table-bordered mb-0">
+            <thead class="table-secondary">
+                <tr>
+                    <th>FIELD</th>
+                    <th>Decode / Meaning</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>UBI Version</td>
+                    <td>Running UBI version: <strong>{{ ubi_info.get('UBI version', 'N/A') }}</strong></td>
+                </tr>
+                <tr>
+                    <td>Count of UBI Devices</td>
+                    <td><strong>{{ ubi_info.get('Count of UBI devices', '0') }}</strong> — No UBI devices currently mounted</td>
+                </tr>
+                <tr>
+                    <td>UBI Control Device Major/Minor</td>
+                    <td>Major: <strong>{{ ubi_info.get('UBI control device major', 'N/A') }}</strong>, Minor: <strong>{{ ubi_info.get('UBI control device minor', 'N/A') }}</strong> — identifies the control device among misc devices</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+</div>

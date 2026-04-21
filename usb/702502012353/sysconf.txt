@@ -1,0 +1,3876 @@
+
+============ /config/device ============
+
+
+<config>
+    <device>
+        <mode>rg</mode>
+        <role>unknown</role>
+        <backhaul>unknown</backhaul>
+    </device>
+</config>
+============ /config ============
+
+
+<config>
+    <rg>
+        <system>
+            <hostname>router</hostname>
+            <timezone>CST6CDT,M3.2.0,M11.1.0</timezone>
+            <zonename>America/Chicago</zonename>
+            <ntp-admin>1</ntp-admin>
+            <conloglevel>4</conloglevel>
+            <cronloglevel>5</cronloglevel>
+            <klogconloglevel>4</klogconloglevel>
+            <log-file>/var/log/messages</log-file>
+            <log-size>4000</log-size>
+            <regid
+            />
+            <mode>residential</mode>
+            <mode-data
+            />
+            <base-mac>e4:6c:d1:c6:e3:59</base-mac>
+            <model>GS2029E</model>
+            <module-id>115</module-id>
+            <dtm-module-id>0</dtm-module-id>
+            <manufacturer>Calix</manufacturer>
+            <serial-number>CXNK01BCA8D2</serial-number>
+            <part-number>3000306910</part-number>
+            <mfg-serial-number>702502012353</mfg-serial-number>
+            <mfg-date>20250213</mfg-date>
+            <clei>BVMNK10ARA</clei>
+            <vendor-product-code>EE</vendor-product-code>
+            <wan-type>copper-ethernet</wan-type>
+            <mesh-only>0</mesh-only>
+            <device-type>rg</device-type>
+            <speedtest-pppoe-download-threshold>1000</speedtest-pppoe-download-threshold>
+            <speedtest-pppoe-upload-threshold>1000</speedtest-pppoe-upload-threshold>
+            <speedtest-dhcp-download-threshold>2500</speedtest-dhcp-download-threshold>
+            <speedtest-dhcp-upload-threshold>2500</speedtest-dhcp-upload-threshold>
+            <ntp-server>
+                <id>1</id>
+                <server>0.openwrt.pool.ntp.org</server>
+            </ntp-server>
+            <ntp-server>
+                <id>2</id>
+                <server>1.openwrt.pool.ntp.org</server>
+            </ntp-server>
+            <ntp-server>
+                <id>3</id>
+                <server>2.openwrt.pool.ntp.org</server>
+            </ntp-server>
+            <ntp-server>
+                <id>4</id>
+                <server>3.openwrt.pool.ntp.org</server>
+            </ntp-server>
+            <hosts>
+                <ipaddr>127.0.0.1</ipaddr>
+                <name>localhost</name>
+            </hosts>
+        </system>
+        <lan>
+            <eth>
+                <port>1</port>
+                <admin>1</admin>
+                <devname>eth0</devname>
+                <mode>default</mode>
+                <display-port>1</display-port>
+                <bandwidth
+                />
+            </eth>
+        </lan>
+        <wan>
+            <eth>
+                <port>1</port>
+                <admin>1</admin>
+                <devname>eth1</devname>
+                <mode>default</mode>
+                <display-port>2</display-port>
+            </eth>
+        </wan>
+        <wifi>
+            <country>US</country>
+            <supported-country>US,CA,GB,AT,BE,BG,HR,CY,CZ,DK,EE,FI,FR,DE,GR,HU,IE,IT,LV,LT,LU,MT,NL,PL,PT,RO,SK,SI,ES,SE,AU,NZ,CH,ZA,NA,KY,BM,BS,AG</supported-country>
+            <unified-connection>1</unified-connection>
+            <virtual6>1</virtual6>
+            <is-6-supported>0</is-6-supported>
+            <rf-mode>0</rf-mode>
+            <device>
+                <radio>1</radio>
+                <admin>1</admin>
+                <freq-band>5</freq-band>
+                <supported-freq-band>5</supported-freq-band>
+                <channel>auto</channel>
+                <supported-channel>auto,36,40,44,48,52,56,60,64,100,104,108,112,116,120,124,128,132,136,140,144,149,153,157,161,165</supported-channel>
+                <supported-dfs-channels>52,56,60,64,100,104,108,112,116,120,124,128,132,136,140,144</supported-dfs-channels>
+                <supported-channel-non-blocked>36,40,44,48,52,56,60,64,100,104,108,112,132,136,149,153,157,161</supported-channel-non-blocked>
+                <channel-width>HT80</channel-width>
+                <supported-channel-width>HT20,HT40,HT80</supported-channel-width>
+                <transmit-power>29</transmit-power>
+                <supported-transmit-power>17,20,22,23,24,25,26,27,28,29</supported-transmit-power>
+                <standard>11ax</standard>
+                <supported-standard>11a,11n,11ac,11ax</supported-standard>
+                <channel-bandwidth
+                />
+                <supported-channel-bandwidth
+                />
+                <devname>wifi0</devname>
+                <mac>e4:6c:d1:c6:e3:5d</mac>
+                <airtime-fairness>0</airtime-fairness>
+                <frame-burst>1</frame-burst>
+                <support-mu-mimo>1</support-mu-mimo>
+                <mu-mimo>0</mu-mimo>
+                <dcs>1</dcs>
+                <support-dfs>0</support-dfs>
+                <dfs>0</dfs>
+                <dfs-oper>1</dfs-oper>
+                <suppress-dfs>0</suppress-dfs>
+                <admin-chast>0</admin-chast>
+                <iface>
+                    <num>1</num>
+                    <admin>1</admin>
+                    <mode>ap</mode>
+                    <ssid>CXNK01BCA8D2</ssid>
+                    <hidden>0</hidden>
+                    <isolate>0</isolate>
+                    <encryption>psk2+aes</encryption>
+                    <password-mode>single</password-mode>
+                    <password-cfg-file
+                    />
+                    <key>M2UxZjgyMjNlMGNmY2RiNmNlMmJjODllNWNhMTUwZDZiMTQyMmIwNWM5OWViMzE5</key>
+                    <mac-filter-policy>disable</mac-filter-policy>
+                    <mac>e4:6c:d1:c6:e3:5d</mac>
+                    <mcast-forwarding>0</mcast-forwarding>
+                    <pmf>0</pmf>
+                    <wps-config>push_button,virtual_push_button,physical_push_button</wps-config>
+                    <wps-state>2</wps-state>
+                    <devname>ath0</devname>
+                    <usage>primary</usage>
+                    <rrm>1</rrm>
+                    <priority>0</priority>
+                    <max-clients>0</max-clients>
+                    <suspend-policy>sat-lost-ip</suspend-policy>
+                    <ft-enable>0</ft-enable>
+                    <mobility-domain>d2cf</mobility-domain>
+                    <kh-key-hex>OWEwMzc5ZDk2YWVjZGIwMDU1YzY1OGZmOTZlNGFhNGQyMmU1ZjE0MWVmNDg4Zjc4MGU5YWQ5ZDQ3OTllMDBkNzg5ZWQxZDVkNDg1NDM2ZDA=</kh-key-hex>
+                    <radius>
+                        <nas-id>E46CD1C6E35D</nas-id>
+                    </radius>
+                    <hotspot>
+                        <admin>0</admin>
+                        <release>3</release>
+                        <access-type>15</access-type>
+                        <hessid>FF:FF:FF:FF:FF:FF</hessid>
+                        <auth-type>4</auth-type>
+                        <ipv4-type>0</ipv4-type>
+                        <ipv6-type>0</ipv6-type>
+                        <internet>1</internet>
+                        <friendly-name
+                        />
+                    </hotspot>
+                </iface>
+                <iface>
+                    <num>2</num>
+                    <admin>0</admin>
+                    <mode>ap</mode>
+                    <ssid
+                    />
+                    <hidden>0</hidden>
+                    <isolate>0</isolate>
+                    <encryption>none</encryption>
+                    <password-mode>single</password-mode>
+                    <password-cfg-file
+                    />
+                    <key
+                    />
+                    <mac-filter-policy>disable</mac-filter-policy>
+                    <mac>ea:6c:d1:c6:e3:5d</mac>
+                    <mcast-forwarding>0</mcast-forwarding>
+                    <pmf>0</pmf>
+                    <devname>ath01</devname>
+                    <usage>non-primary</usage>
+                    <rrm>1</rrm>
+                    <priority>0</priority>
+                    <max-clients>0</max-clients>
+                    <suspend-policy>sat-lost-ip</suspend-policy>
+                    <ft-enable>0</ft-enable>
+                    <mobility-domain>e757</mobility-domain>
+                    <kh-key-hex>ZWZkYTk5NGI2NWExMTc2N2U3MDgwNmQwYWIyNDQ4YmIwNDA0MDc3NGE1NWNiM2M5YjcyNGIyMTE2ZGU3NTcxYzg5YzI3NjllMTI5Y2I4Njg=</kh-key-hex>
+                    <radius>
+                        <nas-id>EA6CD1C6E35D</nas-id>
+                    </radius>
+                    <hotspot>
+                        <admin>0</admin>
+                        <release>3</release>
+                        <access-type>15</access-type>
+                        <hessid>FF:FF:FF:FF:FF:FF</hessid>
+                        <auth-type>4</auth-type>
+                        <ipv4-type>0</ipv4-type>
+                        <ipv6-type>0</ipv6-type>
+                        <internet>1</internet>
+                        <friendly-name
+                        />
+                    </hotspot>
+                </iface>
+                <iface>
+                    <num>3</num>
+                    <admin>0</admin>
+                    <mode>ap</mode>
+                    <ssid
+                    />
+                    <hidden>0</hidden>
+                    <isolate>0</isolate>
+                    <encryption>none</encryption>
+                    <password-mode>single</password-mode>
+                    <password-cfg-file
+                    />
+                    <key
+                    />
+                    <mac-filter-policy>disable</mac-filter-policy>
+                    <mac>ee:6c:d1:c6:e3:5d</mac>
+                    <mcast-forwarding>0</mcast-forwarding>
+                    <pmf>0</pmf>
+                    <devname>ath02</devname>
+                    <usage>non-primary</usage>
+                    <rrm>1</rrm>
+                    <priority>0</priority>
+                    <max-clients>0</max-clients>
+                    <suspend-policy>sat-lost-ip</suspend-policy>
+                    <ft-enable>0</ft-enable>
+                    <mobility-domain>22e8</mobility-domain>
+                    <kh-key-hex>ZWYzMjM2YWFmOGY3N2UxM2UxNWNkNTNjMjc1ZWQxYjQ1OGI5ZmU4YWQxOTkyNGM5MmQxMzdhNjM4ZTdiM2NkZGI2ZDUyYTJlYzBjOTU4MWQ=</kh-key-hex>
+                    <radius>
+                        <nas-id>EE6CD1C6E35D</nas-id>
+                    </radius>
+                    <hotspot>
+                        <admin>0</admin>
+                        <release>3</release>
+                        <access-type>15</access-type>
+                        <hessid>FF:FF:FF:FF:FF:FF</hessid>
+                        <auth-type>4</auth-type>
+                        <ipv4-type>0</ipv4-type>
+                        <ipv6-type>0</ipv6-type>
+                        <internet>1</internet>
+                        <friendly-name
+                        />
+                    </hotspot>
+                </iface>
+                <iface>
+                    <num>4</num>
+                    <admin>0</admin>
+                    <mode>ap</mode>
+                    <ssid
+                    />
+                    <hidden>0</hidden>
+                    <isolate>0</isolate>
+                    <encryption>none</encryption>
+                    <password-mode>single</password-mode>
+                    <password-cfg-file
+                    />
+                    <key
+                    />
+                    <mac-filter-policy>disable</mac-filter-policy>
+                    <mac>f2:6c:d1:c6:e3:5d</mac>
+                    <mcast-forwarding>0</mcast-forwarding>
+                    <pmf>0</pmf>
+                    <devname>ath03</devname>
+                    <usage>non-primary</usage>
+                    <rrm>1</rrm>
+                    <priority>0</priority>
+                    <max-clients>0</max-clients>
+                    <suspend-policy>sat-lost-ip</suspend-policy>
+                    <ft-enable>0</ft-enable>
+                    <mobility-domain>5a1f</mobility-domain>
+                    <kh-key-hex>OWQwMzkzZmMxYmY2ZGQxMDBjYTc1ODgwNTY3YWRmYjMwODY5OWEwYjkwNjc0YzM1NWNjNjZhYTg4YTQyMjExNTZmZTI4NzI0ZDUzYzJmMTA=</kh-key-hex>
+                    <radius>
+                        <nas-id>F26CD1C6E35D</nas-id>
+                    </radius>
+                    <hotspot>
+                        <admin>0</admin>
+                        <release>3</release>
+                        <access-type>15</access-type>
+                        <hessid>FF:FF:FF:FF:FF:FF</hessid>
+                        <auth-type>4</auth-type>
+                        <ipv4-type>0</ipv4-type>
+                        <ipv6-type>0</ipv6-type>
+                        <internet>1</internet>
+                        <friendly-name
+                        />
+                    </hotspot>
+                </iface>
+                <iface>
+                    <num>5</num>
+                    <admin>0</admin>
+                    <mode>ap</mode>
+                    <ssid
+                    />
+                    <hidden>0</hidden>
+                    <isolate>0</isolate>
+                    <encryption>none</encryption>
+                    <password-mode>single</password-mode>
+                    <password-cfg-file
+                    />
+                    <key
+                    />
+                    <mac-filter-policy>disable</mac-filter-policy>
+                    <mac>f6:6c:d1:c6:e3:5d</mac>
+                    <mcast-forwarding>0</mcast-forwarding>
+                    <pmf>0</pmf>
+                    <devname>ath04</devname>
+                    <usage>non-primary</usage>
+                    <rrm>1</rrm>
+                    <priority>0</priority>
+                    <max-clients>0</max-clients>
+                    <suspend-policy>sat-lost-ip</suspend-policy>
+                    <ft-enable>0</ft-enable>
+                    <mobility-domain>1da4</mobility-domain>
+                    <kh-key-hex>ZTMyZWQ3MzljOTI5ZjM1ZDU1NzcyNzEyZGFhZDRkY2ZjODI1NmRkYzc4MDliNWRiN2U5OWNjY2I3ZDQwMjllMzZmNjAyODgzY2I5NDljNDc=</kh-key-hex>
+                    <radius>
+                        <nas-id>F66CD1C6E35D</nas-id>
+                    </radius>
+                    <hotspot>
+                        <admin>0</admin>
+                        <release>3</release>
+                        <access-type>15</access-type>
+                        <hessid>FF:FF:FF:FF:FF:FF</hessid>
+                        <auth-type>4</auth-type>
+                        <ipv4-type>0</ipv4-type>
+                        <ipv6-type>0</ipv6-type>
+                        <internet>1</internet>
+                        <friendly-name
+                        />
+                    </hotspot>
+                </iface>
+                <iface>
+                    <num>6</num>
+                    <admin>0</admin>
+                    <mode>ap</mode>
+                    <ssid>5GHz_IPTV_SSIDBCA8D2</ssid>
+                    <hidden>1</hidden>
+                    <isolate>0</isolate>
+                    <encryption>psk2+aes</encryption>
+                    <password-mode>single</password-mode>
+                    <password-cfg-file
+                    />
+                    <key>M2UxZjgyMjNlMGNmY2RiNmNlMmJjODllNWNhMTUwZDYzMzA4YmIzNDU4ODI5YTgx</key>
+                    <mac-filter-policy>disable</mac-filter-policy>
+                    <mac>fa:6c:d1:c6:e3:5d</mac>
+                    <mcast-forwarding>5</mcast-forwarding>
+                    <pmf>0</pmf>
+                    <wps-config>push_button,virtual_push_button,physical_push_button</wps-config>
+                    <wps-state>2</wps-state>
+                    <devname>ath05</devname>
+                    <usage>iptv</usage>
+                    <rrm>1</rrm>
+                    <priority>2</priority>
+                    <max-clients>0</max-clients>
+                    <suspend-policy>sat-lost-ip</suspend-policy>
+                    <ft-enable>0</ft-enable>
+                    <mobility-domain>267f</mobility-domain>
+                    <kh-key-hex>YmNmNGMxNzQ3OTc2NmM5N2Q3Zjc0YzY1M2ExMTgyZTUxN2NkMWExMzk4ZjE1ZWQ0ODIxODg1NTI1NzMwMWJlZWE0MTI5MzRhMDlkZmFjZmY=</kh-key-hex>
+                    <radius>
+                        <nas-id>FA6CD1C6E35D</nas-id>
+                    </radius>
+                    <hotspot>
+                        <admin>0</admin>
+                        <release>3</release>
+                        <access-type>15</access-type>
+                        <hessid>FF:FF:FF:FF:FF:FF</hessid>
+                        <auth-type>4</auth-type>
+                        <ipv4-type>0</ipv4-type>
+                        <ipv6-type>0</ipv6-type>
+                        <internet>1</internet>
+                        <friendly-name
+                        />
+                    </hotspot>
+                </iface>
+                <iface>
+                    <num>7</num>
+                    <admin>0</admin>
+                    <mode>ap</mode>
+                    <ssid
+                    />
+                    <hidden>0</hidden>
+                    <isolate>0</isolate>
+                    <encryption>none</encryption>
+                    <password-mode>single</password-mode>
+                    <password-cfg-file
+                    />
+                    <key
+                    />
+                    <mac-filter-policy>disable</mac-filter-policy>
+                    <mac>fe:6c:d1:c6:e3:5d</mac>
+                    <mcast-forwarding>0</mcast-forwarding>
+                    <pmf>0</pmf>
+                    <devname>ath06</devname>
+                    <usage>operator</usage>
+                    <priority>0</priority>
+                    <max-clients>0</max-clients>
+                    <suspend-policy>sat-lost-ip</suspend-policy>
+                    <ft-enable>0</ft-enable>
+                    <mobility-domain>65e3</mobility-domain>
+                    <kh-key-hex>MGQ0ZmIwMWY2YTY1MDBkYWZhMDhlNmUyNTM2OThhMTllNmUyYmY4ZThmNGM4YjZjNGVkM2E3YWY2MTU1MTc0YmVkY2E2ODBlYmZlMzRhMzE=</kh-key-hex>
+                    <radius>
+                        <nas-id>FE6CD1C6E35D</nas-id>
+                    </radius>
+                    <hotspot>
+                        <admin>0</admin>
+                        <release>3</release>
+                        <access-type>15</access-type>
+                        <hessid>FF:FF:FF:FF:FF:FF</hessid>
+                        <auth-type>4</auth-type>
+                        <ipv4-type>0</ipv4-type>
+                        <ipv6-type>0</ipv6-type>
+                        <internet>1</internet>
+                        <friendly-name
+                        />
+                    </hotspot>
+                </iface>
+                <iface>
+                    <num>8</num>
+                    <admin>0</admin>
+                    <mode>ap</mode>
+                    <ssid
+                    />
+                    <hidden>0</hidden>
+                    <isolate>0</isolate>
+                    <encryption>none</encryption>
+                    <password-mode>single</password-mode>
+                    <password-cfg-file
+                    />
+                    <key
+                    />
+                    <mac-filter-policy>disable</mac-filter-policy>
+                    <mac>02:6c:d1:c6:e3:5d</mac>
+                    <mcast-forwarding>0</mcast-forwarding>
+                    <pmf>0</pmf>
+                    <devname>ath07</devname>
+                    <usage>operator</usage>
+                    <priority>0</priority>
+                    <max-clients>0</max-clients>
+                    <suspend-policy>sat-lost-ip</suspend-policy>
+                    <ft-enable>0</ft-enable>
+                    <mobility-domain>7205</mobility-domain>
+                    <kh-key-hex>NmU2ZDllZmU2M2ZkMGNkNmQzMGU1NTRjYmNjY2U5YzY2OTZjZjk1YjM4MzIyNTkwZjZhYjYzOGUyNGRkYzUzMjhlZWQ0OWZjOWViNTA1ODM=</kh-key-hex>
+                    <radius>
+                        <nas-id>026CD1C6E35D</nas-id>
+                    </radius>
+                    <hotspot>
+                        <admin>0</admin>
+                        <release>3</release>
+                        <access-type>15</access-type>
+                        <hessid>FF:FF:FF:FF:FF:FF</hessid>
+                        <auth-type>4</auth-type>
+                        <ipv4-type>0</ipv4-type>
+                        <ipv6-type>0</ipv6-type>
+                        <internet>1</internet>
+                        <friendly-name
+                        />
+                    </hotspot>
+                </iface>
+                <iface>
+                    <num>9</num>
+                    <admin>1</admin>
+                    <mode>ap</mode>
+                    <ssid>Calix-5G-backhaulBCA8D2</ssid>
+                    <hidden>1</hidden>
+                    <isolate>0</isolate>
+                    <encryption>psk2+ccmp</encryption>
+                    <password-mode>single</password-mode>
+                    <password-cfg-file
+                    />
+                    <key>M2UxZjgyMjNlMGNmY2RiNmNlMmJjODllNWNhMTUwZDZiMTQyMmIwNWM5OWViMzE5</key>
+                    <mac-filter-policy>disable</mac-filter-policy>
+                    <mac>06:6c:d1:c6:e3:5d</mac>
+                    <mcast-forwarding>6</mcast-forwarding>
+                    <pmf>0</pmf>
+                    <wps-config>push_button,virtual_push_button,physical_push_button</wps-config>
+                    <wps-state>2</wps-state>
+                    <devname>ath08</devname>
+                    <usage>backhaul</usage>
+                    <wds>1</wds>
+                    <rrm>1</rrm>
+                    <priority>0</priority>
+                    <max-clients>0</max-clients>
+                    <suspend-policy>lost-multi-ap</suspend-policy>
+                    <ft-enable>0</ft-enable>
+                    <mobility-domain>b8a4</mobility-domain>
+                    <kh-key-hex>ZDE4ZjU2MzIwYjgxZDk5M2EwYWZhNWY2ZGViZTVkMTJiMmQ1MmJmZTY3OTgxMWI0NTA3OTA4MTBkZmFiZjA5ZGJiN2Y5MTBhODU0YTg5MzE=</kh-key-hex>
+                    <radius>
+                        <nas-id>066CD1C6E35D</nas-id>
+                    </radius>
+                    <hotspot>
+                        <admin>0</admin>
+                        <release>3</release>
+                        <access-type>15</access-type>
+                        <hessid>FF:FF:FF:FF:FF:FF</hessid>
+                        <auth-type>4</auth-type>
+                        <ipv4-type>0</ipv4-type>
+                        <ipv6-type>0</ipv6-type>
+                        <internet>1</internet>
+                        <friendly-name
+                        />
+                    </hotspot>
+                </iface>
+                <iface>
+                    <num>10</num>
+                    <admin>0</admin>
+                    <mode>sta</mode>
+                    <ssid>Calix-5G-backhaul-staBCA8D2</ssid>
+                    <hidden>0</hidden>
+                    <isolate>0</isolate>
+                    <encryption>psk2+ccmp</encryption>
+                    <password-mode>single</password-mode>
+                    <password-cfg-file
+                    />
+                    <key>M2UxZjgyMjNlMGNmY2RiNmNlMmJjODllNWNhMTUwZDZiMTQyMmIwNWM5OWViMzE5</key>
+                    <mac-filter-policy>disable</mac-filter-policy>
+                    <mac>0a:6c:d1:c6:e3:5d</mac>
+                    <mcast-forwarding>0</mcast-forwarding>
+                    <pmf>0</pmf>
+                    <wps-config>push_button,virtual_push_button,physical_push_button</wps-config>
+                    <wps-state>2</wps-state>
+                    <devname>ath09</devname>
+                    <usage>backhaul-sta</usage>
+                    <wds>1</wds>
+                    <rrm>1</rrm>
+                    <priority>0</priority>
+                    <max-clients>0</max-clients>
+                    <ft-enable>0</ft-enable>
+                    <mobility-domain>9f6f</mobility-domain>
+                    <kh-key-hex>OWVjNGQ5MTZmZjJlYTYwMjU4MzEwODdjOGUwMGZmZjJkMGNlZDZkY2E1ZTkwMmVkMmI4NDRjYmU2M2YwZjgxMmE5MTM2YzE2ODhlNDcxZWI=</kh-key-hex>
+                    <radius>
+                        <nas-id>0A6CD1C6E35D</nas-id>
+                    </radius>
+                    <hotspot>
+                        <admin>0</admin>
+                        <release>3</release>
+                        <access-type>15</access-type>
+                        <hessid>FF:FF:FF:FF:FF:FF</hessid>
+                        <auth-type>4</auth-type>
+                        <ipv4-type>0</ipv4-type>
+                        <ipv6-type>0</ipv6-type>
+                        <internet>1</internet>
+                        <friendly-name
+                        />
+                    </hotspot>
+                </iface>
+                <iface>
+                    <num>11</num>
+                    <admin>1</admin>
+                    <mode>ap_smart_monitor</mode>
+                    <ssid>Mon-ApBCA8D2</ssid>
+                    <hidden>0</hidden>
+                    <isolate>0</isolate>
+                    <encryption>none</encryption>
+                    <password-mode>single</password-mode>
+                    <password-cfg-file
+                    />
+                    <key
+                    />
+                    <mac-filter-policy>disable</mac-filter-policy>
+                    <mac>0e:6c:d1:c6:e3:5d</mac>
+                    <mcast-forwarding>0</mcast-forwarding>
+                    <pmf>0</pmf>
+                    <devname>ath010</devname>
+                    <usage>pro-mon</usage>
+                    <wds>0</wds>
+                    <priority>0</priority>
+                    <max-clients>0</max-clients>
+                    <ft-enable>0</ft-enable>
+                    <mobility-domain>f875</mobility-domain>
+                    <kh-key-hex>OTJlMjRhOTJhYThkNTQ1NGRkM2RiMmJkNTQwZmFiZGQ0NzZhMzY5NzMwYWQ3YzM4ZjA3NWE0ZWQ0NDIyYjk1NzRhZGFmNDU2ODg3OTE0ZTM=</kh-key-hex>
+                    <radius>
+                        <nas-id>0E6CD1C6E35D</nas-id>
+                    </radius>
+                    <hotspot>
+                        <admin>0</admin>
+                        <release>3</release>
+                        <access-type>15</access-type>
+                        <hessid>FF:FF:FF:FF:FF:FF</hessid>
+                        <auth-type>4</auth-type>
+                        <ipv4-type>0</ipv4-type>
+                        <ipv6-type>0</ipv6-type>
+                        <internet>1</internet>
+                        <friendly-name
+                        />
+                    </hotspot>
+                </iface>
+                <iface>
+                    <num>12</num>
+                    <admin>0</admin>
+                    <mode>ap</mode>
+                    <ssid
+                    />
+                    <hidden>0</hidden>
+                    <isolate>0</isolate>
+                    <encryption>none</encryption>
+                    <password-mode>single</password-mode>
+                    <password-cfg-file
+                    />
+                    <key
+                    />
+                    <mac-filter-policy>disable</mac-filter-policy>
+                    <mac>12:6c:d1:c6:e3:5d</mac>
+                    <mcast-forwarding>0</mcast-forwarding>
+                    <pmf>0</pmf>
+                    <devname>ath011</devname>
+                    <usage>reserved</usage>
+                    <priority>0</priority>
+                    <max-clients>0</max-clients>
+                    <ft-enable>0</ft-enable>
+                    <mobility-domain>04d3</mobility-domain>
+                    <kh-key-hex>NWViYWY2M2JiMjQxMWU3ZWIwY2Y2YjE5MjAwYTNjNDY1NzliZmI2ODdhZDNiZjVmZTM0ZGY1MWM0Y2FkYzk3ZWZkYTliNGFkMDlhZGJkZmE=</kh-key-hex>
+                    <radius>
+                        <nas-id>126CD1C6E35D</nas-id>
+                    </radius>
+                    <hotspot>
+                        <admin>0</admin>
+                        <release>3</release>
+                        <access-type>15</access-type>
+                        <hessid>FF:FF:FF:FF:FF:FF</hessid>
+                        <auth-type>4</auth-type>
+                        <ipv4-type>0</ipv4-type>
+                        <ipv6-type>0</ipv6-type>
+                        <internet>1</internet>
+                        <friendly-name
+                        />
+                    </hotspot>
+                </iface>
+                <iface>
+                    <num>13</num>
+                    <admin>0</admin>
+                    <mode>ap</mode>
+                    <ssid
+                    />
+                    <hidden>0</hidden>
+                    <isolate>0</isolate>
+                    <encryption>none</encryption>
+                    <password-mode>single</password-mode>
+                    <password-cfg-file
+                    />
+                    <key
+                    />
+                    <mac-filter-policy>disable</mac-filter-policy>
+                    <mac>16:6c:d1:c6:e3:5d</mac>
+                    <mcast-forwarding>0</mcast-forwarding>
+                    <pmf>0</pmf>
+                    <devname>ath012</devname>
+                    <usage>hotspot</usage>
+                    <priority>0</priority>
+                    <max-clients>0</max-clients>
+                    <suspend-policy>nhqp-5</suspend-policy>
+                    <suspend-policy>sat-lost-ip</suspend-policy>
+                    <suspend-policy>wan-down</suspend-policy>
+                    <ft-enable>0</ft-enable>
+                    <mobility-domain>25b1</mobility-domain>
+                    <kh-key-hex>ZWZiYzNkYjAxNTgxODcwMDFiNWFlMDFjNGZiOWY4YTlhZDc1NzRjZTdlNWU0NmU1OGY2ZTY1ZTBlZGJmMmQ5NTYxYWJjYmViNDk1YjU2NDg=</kh-key-hex>
+                    <radius>
+                        <nas-id>166CD1C6E35D</nas-id>
+                    </radius>
+                    <hotspot>
+                        <admin>0</admin>
+                        <release>3</release>
+                        <access-type>15</access-type>
+                        <hessid>FF:FF:FF:FF:FF:FF</hessid>
+                        <auth-type>4</auth-type>
+                        <ipv4-type>0</ipv4-type>
+                        <ipv6-type>0</ipv6-type>
+                        <internet>1</internet>
+                        <friendly-name
+                        />
+                    </hotspot>
+                </iface>
+                <iface>
+                    <num>14</num>
+                    <admin>0</admin>
+                    <mode>ap</mode>
+                    <ssid
+                    />
+                    <hidden>0</hidden>
+                    <isolate>0</isolate>
+                    <encryption>none</encryption>
+                    <password-mode>single</password-mode>
+                    <password-cfg-file
+                    />
+                    <key
+                    />
+                    <mac-filter-policy>disable</mac-filter-policy>
+                    <mac>1a:6c:d1:c6:e3:5d</mac>
+                    <mcast-forwarding>0</mcast-forwarding>
+                    <pmf>0</pmf>
+                    <devname>ath013</devname>
+                    <usage>hotspot</usage>
+                    <priority>0</priority>
+                    <max-clients>0</max-clients>
+                    <suspend-policy>nhqp-5</suspend-policy>
+                    <suspend-policy>sat-lost-ip</suspend-policy>
+                    <suspend-policy>wan-down</suspend-policy>
+                    <ft-enable>0</ft-enable>
+                    <mobility-domain>bf2e</mobility-domain>
+                    <kh-key-hex>MGQ0ZmIwMWY2YTY1MDBkYTMxNGMzMzExNzU0NTlhMWZhZGNmMzRlMTI1ZWVkMWJlOWMzZWE3MDc0M2I1ZGMwMzRhYWFmNjZkOTk1OTBjNjQ=</kh-key-hex>
+                    <radius>
+                        <nas-id>1A6CD1C6E35D</nas-id>
+                    </radius>
+                    <hotspot>
+                        <admin>0</admin>
+                        <release>3</release>
+                        <access-type>15</access-type>
+                        <hessid>FF:FF:FF:FF:FF:FF</hessid>
+                        <auth-type>4</auth-type>
+                        <ipv4-type>0</ipv4-type>
+                        <ipv6-type>0</ipv6-type>
+                        <internet>1</internet>
+                        <friendly-name
+                        />
+                    </hotspot>
+                </iface>
+                <iface>
+                    <num>15</num>
+                    <admin>0</admin>
+                    <mode>ap</mode>
+                    <ssid
+                    />
+                    <hidden>0</hidden>
+                    <isolate>0</isolate>
+                    <encryption>none</encryption>
+                    <password-mode>single</password-mode>
+                    <password-cfg-file
+                    />
+                    <key
+                    />
+                    <mac-filter-policy>disable</mac-filter-policy>
+                    <mac>1e:6c:d1:c6:e3:5d</mac>
+                    <mcast-forwarding>0</mcast-forwarding>
+                    <pmf>0</pmf>
+                    <devname>ath014</devname>
+                    <usage>hotspot</usage>
+                    <priority>0</priority>
+                    <max-clients>0</max-clients>
+                    <suspend-policy>nhqp-5</suspend-policy>
+                    <suspend-policy>sat-lost-ip</suspend-policy>
+                    <suspend-policy>wan-down</suspend-policy>
+                    <ft-enable>0</ft-enable>
+                    <mobility-domain>845e</mobility-domain>
+                    <kh-key-hex>MWMxYjAzMmU0NTBkMTNlZDllY2E1ZDQ5OGRiMDYxNGEyOTQ4MzliMWYxY2EyZjc3NDZhZDg0MmFlZmQwNzI4N2E3MzYzMDk5NzMwMzdiMGY=</kh-key-hex>
+                    <radius>
+                        <nas-id>1E6CD1C6E35D</nas-id>
+                    </radius>
+                    <hotspot>
+                        <admin>0</admin>
+                        <release>3</release>
+                        <access-type>15</access-type>
+                        <hessid>FF:FF:FF:FF:FF:FF</hessid>
+                        <auth-type>4</auth-type>
+                        <ipv4-type>0</ipv4-type>
+                        <ipv6-type>0</ipv6-type>
+                        <internet>1</internet>
+                        <friendly-name
+                        />
+                    </hotspot>
+                </iface>
+                <iface>
+                    <num>16</num>
+                    <admin>0</admin>
+                    <mode>ap</mode>
+                    <ssid
+                    />
+                    <hidden>0</hidden>
+                    <isolate>0</isolate>
+                    <encryption>none</encryption>
+                    <password-mode>single</password-mode>
+                    <password-cfg-file
+                    />
+                    <key
+                    />
+                    <mac-filter-policy>disable</mac-filter-policy>
+                    <mac>22:6c:d1:c6:e3:5d</mac>
+                    <mcast-forwarding>0</mcast-forwarding>
+                    <pmf>0</pmf>
+                    <devname>ath015</devname>
+                    <usage>hotspot</usage>
+                    <priority>0</priority>
+                    <max-clients>0</max-clients>
+                    <suspend-policy>nhqp-5</suspend-policy>
+                    <suspend-policy>sat-lost-ip</suspend-policy>
+                    <suspend-policy>wan-down</suspend-policy>
+                    <ft-enable>0</ft-enable>
+                    <mobility-domain>27c2</mobility-domain>
+                    <kh-key-hex>ZDdmZjUwYTIzNDlkMDcxMzUyNzU4MzEzNDVmZmUxM2MyNThlMGFkZjM1ZTZjODk1OWVmMDFkZDUxOWZlYTYxODQ5MGQwMmY3NGQ2NzQ3NzY=</kh-key-hex>
+                    <radius>
+                        <nas-id>226CD1C6E35D</nas-id>
+                    </radius>
+                    <hotspot>
+                        <admin>0</admin>
+                        <release>3</release>
+                        <access-type>15</access-type>
+                        <hessid>FF:FF:FF:FF:FF:FF</hessid>
+                        <auth-type>4</auth-type>
+                        <ipv4-type>0</ipv4-type>
+                        <ipv6-type>0</ipv6-type>
+                        <internet>1</internet>
+                        <friendly-name
+                        />
+                    </hotspot>
+                </iface>
+            </device>
+            <device>
+                <radio>2</radio>
+                <admin>1</admin>
+                <freq-band>2.4</freq-band>
+                <supported-freq-band>2.4</supported-freq-band>
+                <channel>auto</channel>
+                <supported-channel>auto,1,2,3,4,5,6,7,8,9,10,11</supported-channel>
+                <supported-dfs-channels
+                />
+                <supported-channel-non-blocked>1,2,3,4,5,6,7,8,9,10,11</supported-channel-non-blocked>
+                <channel-width>HT20</channel-width>
+                <supported-channel-width>HT20,HT40</supported-channel-width>
+                <transmit-power>29</transmit-power>
+                <supported-transmit-power>17,20,22,23,24,25,26,27,28,29</supported-transmit-power>
+                <standard>11ax</standard>
+                <supported-standard>11n,11ng,11ax</supported-standard>
+                <channel-bandwidth
+                />
+                <supported-channel-bandwidth
+                />
+                <devname>wifi1</devname>
+                <mac>e4:6c:d1:c6:e3:5c</mac>
+                <airtime-fairness>0</airtime-fairness>
+                <frame-burst>1</frame-burst>
+                <support-mu-mimo>1</support-mu-mimo>
+                <mu-mimo>0</mu-mimo>
+                <dcs>1</dcs>
+                <admin-chast>0</admin-chast>
+                <iface>
+                    <num>1</num>
+                    <admin>1</admin>
+                    <mode>ap</mode>
+                    <ssid>CXNK01BCA8D2</ssid>
+                    <hidden>0</hidden>
+                    <isolate>0</isolate>
+                    <encryption>psk2+aes</encryption>
+                    <password-mode>single</password-mode>
+                    <password-cfg-file
+                    />
+                    <key>M2UxZjgyMjNlMGNmY2RiNmNlMmJjODllNWNhMTUwZDZiMTQyMmIwNWM5OWViMzE5</key>
+                    <mac-filter-policy>disable</mac-filter-policy>
+                    <mac>e4:6c:d1:c6:e3:5c</mac>
+                    <mcast-forwarding>0</mcast-forwarding>
+                    <pmf>0</pmf>
+                    <wps-config>push_button,virtual_push_button,physical_push_button</wps-config>
+                    <wps-state>2</wps-state>
+                    <devname>ath1</devname>
+                    <usage>primary</usage>
+                    <rrm>1</rrm>
+                    <priority>0</priority>
+                    <max-clients>0</max-clients>
+                    <suspend-policy>sat-lost-ip</suspend-policy>
+                    <ft-enable>0</ft-enable>
+                    <mobility-domain>d2cf</mobility-domain>
+                    <kh-key-hex>OWEwMzc5ZDk2YWVjZGIwMDU1YzY1OGZmOTZlNGFhNGQyMmU1ZjE0MWVmNDg4Zjc4MGU5YWQ5ZDQ3OTllMDBkNzg5ZWQxZDVkNDg1NDM2ZDA=</kh-key-hex>
+                    <radius>
+                        <nas-id>E46CD1C6E35C</nas-id>
+                    </radius>
+                    <hotspot>
+                        <admin>0</admin>
+                        <release>3</release>
+                        <access-type>15</access-type>
+                        <hessid>FF:FF:FF:FF:FF:FF</hessid>
+                        <auth-type>4</auth-type>
+                        <ipv4-type>0</ipv4-type>
+                        <ipv6-type>0</ipv6-type>
+                        <internet>1</internet>
+                        <friendly-name
+                        />
+                    </hotspot>
+                </iface>
+                <iface>
+                    <num>2</num>
+                    <admin>0</admin>
+                    <mode>ap</mode>
+                    <ssid
+                    />
+                    <hidden>0</hidden>
+                    <isolate>0</isolate>
+                    <encryption>none</encryption>
+                    <password-mode>single</password-mode>
+                    <password-cfg-file
+                    />
+                    <key
+                    />
+                    <mac-filter-policy>disable</mac-filter-policy>
+                    <mac>ea:6c:d1:c6:e3:5c</mac>
+                    <mcast-forwarding>0</mcast-forwarding>
+                    <pmf>0</pmf>
+                    <devname>ath11</devname>
+                    <usage>non-primary</usage>
+                    <rrm>1</rrm>
+                    <priority>0</priority>
+                    <max-clients>0</max-clients>
+                    <suspend-policy>sat-lost-ip</suspend-policy>
+                    <ft-enable>0</ft-enable>
+                    <mobility-domain>e757</mobility-domain>
+                    <kh-key-hex>ZWZkYTk5NGI2NWExMTc2N2U3MDgwNmQwYWIyNDQ4YmIwNDA0MDc3NGE1NWNiM2M5YjcyNGIyMTE2ZGU3NTcxYzg5YzI3NjllMTI5Y2I4Njg=</kh-key-hex>
+                    <radius>
+                        <nas-id>EA6CD1C6E35C</nas-id>
+                    </radius>
+                    <hotspot>
+                        <admin>0</admin>
+                        <release>3</release>
+                        <access-type>15</access-type>
+                        <hessid>FF:FF:FF:FF:FF:FF</hessid>
+                        <auth-type>4</auth-type>
+                        <ipv4-type>0</ipv4-type>
+                        <ipv6-type>0</ipv6-type>
+                        <internet>1</internet>
+                        <friendly-name
+                        />
+                    </hotspot>
+                </iface>
+                <iface>
+                    <num>3</num>
+                    <admin>0</admin>
+                    <mode>ap</mode>
+                    <ssid
+                    />
+                    <hidden>0</hidden>
+                    <isolate>0</isolate>
+                    <encryption>none</encryption>
+                    <password-mode>single</password-mode>
+                    <password-cfg-file
+                    />
+                    <key
+                    />
+                    <mac-filter-policy>disable</mac-filter-policy>
+                    <mac>ee:6c:d1:c6:e3:5c</mac>
+                    <mcast-forwarding>0</mcast-forwarding>
+                    <pmf>0</pmf>
+                    <devname>ath12</devname>
+                    <usage>non-primary</usage>
+                    <rrm>1</rrm>
+                    <priority>0</priority>
+                    <max-clients>0</max-clients>
+                    <suspend-policy>sat-lost-ip</suspend-policy>
+                    <ft-enable>0</ft-enable>
+                    <mobility-domain>22e8</mobility-domain>
+                    <kh-key-hex>ZWYzMjM2YWFmOGY3N2UxM2UxNWNkNTNjMjc1ZWQxYjQ1OGI5ZmU4YWQxOTkyNGM5MmQxMzdhNjM4ZTdiM2NkZGI2ZDUyYTJlYzBjOTU4MWQ=</kh-key-hex>
+                    <radius>
+                        <nas-id>EE6CD1C6E35C</nas-id>
+                    </radius>
+                    <hotspot>
+                        <admin>0</admin>
+                        <release>3</release>
+                        <access-type>15</access-type>
+                        <hessid>FF:FF:FF:FF:FF:FF</hessid>
+                        <auth-type>4</auth-type>
+                        <ipv4-type>0</ipv4-type>
+                        <ipv6-type>0</ipv6-type>
+                        <internet>1</internet>
+                        <friendly-name
+                        />
+                    </hotspot>
+                </iface>
+                <iface>
+                    <num>4</num>
+                    <admin>0</admin>
+                    <mode>ap</mode>
+                    <ssid
+                    />
+                    <hidden>0</hidden>
+                    <isolate>0</isolate>
+                    <encryption>none</encryption>
+                    <password-mode>single</password-mode>
+                    <password-cfg-file
+                    />
+                    <key
+                    />
+                    <mac-filter-policy>disable</mac-filter-policy>
+                    <mac>f2:6c:d1:c6:e3:5c</mac>
+                    <mcast-forwarding>0</mcast-forwarding>
+                    <pmf>0</pmf>
+                    <devname>ath13</devname>
+                    <usage>non-primary</usage>
+                    <rrm>1</rrm>
+                    <priority>0</priority>
+                    <max-clients>0</max-clients>
+                    <suspend-policy>sat-lost-ip</suspend-policy>
+                    <ft-enable>0</ft-enable>
+                    <mobility-domain>5a1f</mobility-domain>
+                    <kh-key-hex>OWQwMzkzZmMxYmY2ZGQxMDBjYTc1ODgwNTY3YWRmYjMwODY5OWEwYjkwNjc0YzM1NWNjNjZhYTg4YTQyMjExNTZmZTI4NzI0ZDUzYzJmMTA=</kh-key-hex>
+                    <radius>
+                        <nas-id>F26CD1C6E35C</nas-id>
+                    </radius>
+                    <hotspot>
+                        <admin>0</admin>
+                        <release>3</release>
+                        <access-type>15</access-type>
+                        <hessid>FF:FF:FF:FF:FF:FF</hessid>
+                        <auth-type>4</auth-type>
+                        <ipv4-type>0</ipv4-type>
+                        <ipv6-type>0</ipv6-type>
+                        <internet>1</internet>
+                        <friendly-name
+                        />
+                    </hotspot>
+                </iface>
+                <iface>
+                    <num>5</num>
+                    <admin>0</admin>
+                    <mode>ap</mode>
+                    <ssid
+                    />
+                    <hidden>0</hidden>
+                    <isolate>0</isolate>
+                    <encryption>none</encryption>
+                    <password-mode>single</password-mode>
+                    <password-cfg-file
+                    />
+                    <key
+                    />
+                    <mac-filter-policy>disable</mac-filter-policy>
+                    <mac>f6:6c:d1:c6:e3:5c</mac>
+                    <mcast-forwarding>0</mcast-forwarding>
+                    <pmf>0</pmf>
+                    <devname>ath14</devname>
+                    <usage>non-primary</usage>
+                    <rrm>1</rrm>
+                    <priority>0</priority>
+                    <max-clients>0</max-clients>
+                    <suspend-policy>sat-lost-ip</suspend-policy>
+                    <ft-enable>0</ft-enable>
+                    <mobility-domain>1da4</mobility-domain>
+                    <kh-key-hex>ZTMyZWQ3MzljOTI5ZjM1ZDU1NzcyNzEyZGFhZDRkY2ZjODI1NmRkYzc4MDliNWRiN2U5OWNjY2I3ZDQwMjllMzZmNjAyODgzY2I5NDljNDc=</kh-key-hex>
+                    <radius>
+                        <nas-id>F66CD1C6E35C</nas-id>
+                    </radius>
+                    <hotspot>
+                        <admin>0</admin>
+                        <release>3</release>
+                        <access-type>15</access-type>
+                        <hessid>FF:FF:FF:FF:FF:FF</hessid>
+                        <auth-type>4</auth-type>
+                        <ipv4-type>0</ipv4-type>
+                        <ipv6-type>0</ipv6-type>
+                        <internet>1</internet>
+                        <friendly-name
+                        />
+                    </hotspot>
+                </iface>
+                <iface>
+                    <num>6</num>
+                    <admin>0</admin>
+                    <mode>ap</mode>
+                    <ssid
+                    />
+                    <hidden>0</hidden>
+                    <isolate>0</isolate>
+                    <encryption>none</encryption>
+                    <password-mode>single</password-mode>
+                    <password-cfg-file
+                    />
+                    <key
+                    />
+                    <mac-filter-policy>disable</mac-filter-policy>
+                    <mac>fa:6c:d1:c6:e3:5c</mac>
+                    <mcast-forwarding>0</mcast-forwarding>
+                    <pmf>0</pmf>
+                    <devname>ath15</devname>
+                    <usage>operator</usage>
+                    <priority>0</priority>
+                    <max-clients>0</max-clients>
+                    <suspend-policy>sat-lost-ip</suspend-policy>
+                    <ft-enable>0</ft-enable>
+                    <mobility-domain>267f</mobility-domain>
+                    <kh-key-hex>YmNmNGMxNzQ3OTc2NmM5N2Q3Zjc0YzY1M2ExMTgyZTUxN2NkMWExMzk4ZjE1ZWQ0ODIxODg1NTI1NzMwMWJlZWE0MTI5MzRhMDlkZmFjZmY=</kh-key-hex>
+                    <radius>
+                        <nas-id>FA6CD1C6E35C</nas-id>
+                    </radius>
+                    <hotspot>
+                        <admin>0</admin>
+                        <release>3</release>
+                        <access-type>15</access-type>
+                        <hessid>FF:FF:FF:FF:FF:FF</hessid>
+                        <auth-type>4</auth-type>
+                        <ipv4-type>0</ipv4-type>
+                        <ipv6-type>0</ipv6-type>
+                        <internet>1</internet>
+                        <friendly-name
+                        />
+                    </hotspot>
+                </iface>
+                <iface>
+                    <num>7</num>
+                    <admin>0</admin>
+                    <mode>ap</mode>
+                    <ssid
+                    />
+                    <hidden>0</hidden>
+                    <isolate>0</isolate>
+                    <encryption>none</encryption>
+                    <password-mode>single</password-mode>
+                    <password-cfg-file
+                    />
+                    <key
+                    />
+                    <mac-filter-policy>disable</mac-filter-policy>
+                    <mac>fe:6c:d1:c6:e3:5c</mac>
+                    <mcast-forwarding>0</mcast-forwarding>
+                    <pmf>0</pmf>
+                    <devname>ath16</devname>
+                    <usage>operator</usage>
+                    <priority>0</priority>
+                    <max-clients>0</max-clients>
+                    <suspend-policy>sat-lost-ip</suspend-policy>
+                    <ft-enable>0</ft-enable>
+                    <mobility-domain>65e3</mobility-domain>
+                    <kh-key-hex>MGQ0ZmIwMWY2YTY1MDBkYWZhMDhlNmUyNTM2OThhMTllNmUyYmY4ZThmNGM4YjZjNGVkM2E3YWY2MTU1MTc0YmVkY2E2ODBlYmZlMzRhMzE=</kh-key-hex>
+                    <radius>
+                        <nas-id>FE6CD1C6E35C</nas-id>
+                    </radius>
+                    <hotspot>
+                        <admin>0</admin>
+                        <release>3</release>
+                        <access-type>15</access-type>
+                        <hessid>FF:FF:FF:FF:FF:FF</hessid>
+                        <auth-type>4</auth-type>
+                        <ipv4-type>0</ipv4-type>
+                        <ipv6-type>0</ipv6-type>
+                        <internet>1</internet>
+                        <friendly-name
+                        />
+                    </hotspot>
+                </iface>
+                <iface>
+                    <num>8</num>
+                    <admin>0</admin>
+                    <mode>ap</mode>
+                    <ssid
+                    />
+                    <hidden>0</hidden>
+                    <isolate>0</isolate>
+                    <encryption>none</encryption>
+                    <password-mode>single</password-mode>
+                    <password-cfg-file
+                    />
+                    <key
+                    />
+                    <mac-filter-policy>disable</mac-filter-policy>
+                    <mac>02:6c:d1:c6:e3:5c</mac>
+                    <mcast-forwarding>0</mcast-forwarding>
+                    <pmf>0</pmf>
+                    <devname>ath17</devname>
+                    <usage>operator</usage>
+                    <priority>0</priority>
+                    <max-clients>0</max-clients>
+                    <suspend-policy>sat-lost-ip</suspend-policy>
+                    <ft-enable>0</ft-enable>
+                    <mobility-domain>7205</mobility-domain>
+                    <kh-key-hex>NmU2ZDllZmU2M2ZkMGNkNmQzMGU1NTRjYmNjY2U5YzY2OTZjZjk1YjM4MzIyNTkwZjZhYjYzOGUyNGRkYzUzMjhlZWQ0OWZjOWViNTA1ODM=</kh-key-hex>
+                    <radius>
+                        <nas-id>026CD1C6E35C</nas-id>
+                    </radius>
+                    <hotspot>
+                        <admin>0</admin>
+                        <release>3</release>
+                        <access-type>15</access-type>
+                        <hessid>FF:FF:FF:FF:FF:FF</hessid>
+                        <auth-type>4</auth-type>
+                        <ipv4-type>0</ipv4-type>
+                        <ipv6-type>0</ipv6-type>
+                        <internet>1</internet>
+                        <friendly-name
+                        />
+                    </hotspot>
+                </iface>
+                <iface>
+                    <num>9</num>
+                    <admin>1</admin>
+                    <mode>ap</mode>
+                    <ssid>Calix-2G-backhaulBCA8D2</ssid>
+                    <hidden>1</hidden>
+                    <isolate>0</isolate>
+                    <encryption>psk2+ccmp</encryption>
+                    <password-mode>single</password-mode>
+                    <password-cfg-file
+                    />
+                    <key>M2UxZjgyMjNlMGNmY2RiNmNlMmJjODllNWNhMTUwZDZiMTQyMmIwNWM5OWViMzE5</key>
+                    <mac-filter-policy>disable</mac-filter-policy>
+                    <mac>06:6c:d1:c6:e3:5c</mac>
+                    <mcast-forwarding>6</mcast-forwarding>
+                    <pmf>0</pmf>
+                    <devname>ath18</devname>
+                    <usage>backhaul</usage>
+                    <wds>1</wds>
+                    <rrm>1</rrm>
+                    <priority>0</priority>
+                    <max-clients>0</max-clients>
+                    <suspend-policy>lost-multi-ap</suspend-policy>
+                    <ft-enable>0</ft-enable>
+                    <mobility-domain>b8a4</mobility-domain>
+                    <kh-key-hex>ZDE4ZjU2MzIwYjgxZDk5M2EwYWZhNWY2ZGViZTVkMTJiMmQ1MmJmZTY3OTgxMWI0NTA3OTA4MTBkZmFiZjA5ZGJiN2Y5MTBhODU0YTg5MzE=</kh-key-hex>
+                    <radius>
+                        <nas-id>066CD1C6E35C</nas-id>
+                    </radius>
+                    <hotspot>
+                        <admin>0</admin>
+                        <release>3</release>
+                        <access-type>15</access-type>
+                        <hessid>FF:FF:FF:FF:FF:FF</hessid>
+                        <auth-type>4</auth-type>
+                        <ipv4-type>0</ipv4-type>
+                        <ipv6-type>0</ipv6-type>
+                        <internet>1</internet>
+                        <friendly-name
+                        />
+                    </hotspot>
+                </iface>
+                <iface>
+                    <num>10</num>
+                    <admin>1</admin>
+                    <mode>sta</mode>
+                    <ssid>forget-this-network</ssid>
+                    <hidden>0</hidden>
+                    <isolate>0</isolate>
+                    <encryption>psk2+ccmp</encryption>
+                    <password-mode>single</password-mode>
+                    <password-cfg-file
+                    />
+                    <key>NDZmZmVjZDM3M2I0NzQ2MGFiNDdhMGE4ZDFiZTY3M2YyZjkzNzc4ZTQzNGJjZjA2NjdhMWE5ODFhODNmZjAyNmQyY2EyYWFlOWFjYmE2ZmE=</key>
+                    <mac-filter-policy>disable</mac-filter-policy>
+                    <mac>0a:6c:d1:c6:e3:5c</mac>
+                    <mcast-forwarding>0</mcast-forwarding>
+                    <pmf>0</pmf>
+                    <devname>ath19</devname>
+                    <usage>backhaul-sta</usage>
+                    <wds>1</wds>
+                    <rrm>1</rrm>
+                    <priority>0</priority>
+                    <max-clients>0</max-clients>
+                    <ft-enable>0</ft-enable>
+                    <mobility-domain>9f6f</mobility-domain>
+                    <kh-key-hex>OWVjNGQ5MTZmZjJlYTYwMjU4MzEwODdjOGUwMGZmZjJkMGNlZDZkY2E1ZTkwMmVkMmI4NDRjYmU2M2YwZjgxMmE5MTM2YzE2ODhlNDcxZWI=</kh-key-hex>
+                    <radius>
+                        <nas-id>0A6CD1C6E35C</nas-id>
+                    </radius>
+                    <hotspot>
+                        <admin>0</admin>
+                        <release>3</release>
+                        <access-type>15</access-type>
+                        <hessid>FF:FF:FF:FF:FF:FF</hessid>
+                        <auth-type>4</auth-type>
+                        <ipv4-type>0</ipv4-type>
+                        <ipv6-type>0</ipv6-type>
+                        <internet>1</internet>
+                        <friendly-name
+                        />
+                    </hotspot>
+                </iface>
+                <iface>
+                    <num>11</num>
+                    <admin>1</admin>
+                    <mode>ap_smart_monitor</mode>
+                    <ssid>Mon-ApBCA8D2</ssid>
+                    <hidden>0</hidden>
+                    <isolate>0</isolate>
+                    <encryption>none</encryption>
+                    <password-mode>single</password-mode>
+                    <password-cfg-file
+                    />
+                    <key
+                    />
+                    <mac-filter-policy>disable</mac-filter-policy>
+                    <mac>0e:6c:d1:c6:e3:5c</mac>
+                    <mcast-forwarding>0</mcast-forwarding>
+                    <pmf>0</pmf>
+                    <devname>ath110</devname>
+                    <usage>pro-mon</usage>
+                    <wds>0</wds>
+                    <priority>0</priority>
+                    <max-clients>0</max-clients>
+                    <ft-enable>0</ft-enable>
+                    <mobility-domain>f875</mobility-domain>
+                    <kh-key-hex>OTJlMjRhOTJhYThkNTQ1NGRkM2RiMmJkNTQwZmFiZGQ0NzZhMzY5NzMwYWQ3YzM4ZjA3NWE0ZWQ0NDIyYjk1NzRhZGFmNDU2ODg3OTE0ZTM=</kh-key-hex>
+                    <radius>
+                        <nas-id>0E6CD1C6E35C</nas-id>
+                    </radius>
+                    <hotspot>
+                        <admin>0</admin>
+                        <release>3</release>
+                        <access-type>15</access-type>
+                        <hessid>FF:FF:FF:FF:FF:FF</hessid>
+                        <auth-type>4</auth-type>
+                        <ipv4-type>0</ipv4-type>
+                        <ipv6-type>0</ipv6-type>
+                        <internet>1</internet>
+                        <friendly-name
+                        />
+                    </hotspot>
+                </iface>
+                <iface>
+                    <num>12</num>
+                    <admin>0</admin>
+                    <mode>ap</mode>
+                    <ssid
+                    />
+                    <hidden>0</hidden>
+                    <isolate>0</isolate>
+                    <encryption>none</encryption>
+                    <password-mode>single</password-mode>
+                    <password-cfg-file
+                    />
+                    <key
+                    />
+                    <mac-filter-policy>disable</mac-filter-policy>
+                    <mac>12:6c:d1:c6:e3:5c</mac>
+                    <mcast-forwarding>0</mcast-forwarding>
+                    <pmf>0</pmf>
+                    <devname>ath111</devname>
+                    <usage>reserved</usage>
+                    <priority>0</priority>
+                    <max-clients>0</max-clients>
+                    <ft-enable>0</ft-enable>
+                    <mobility-domain>04d3</mobility-domain>
+                    <kh-key-hex>NWViYWY2M2JiMjQxMWU3ZWIwY2Y2YjE5MjAwYTNjNDY1NzliZmI2ODdhZDNiZjVmZTM0ZGY1MWM0Y2FkYzk3ZWZkYTliNGFkMDlhZGJkZmE=</kh-key-hex>
+                    <radius>
+                        <nas-id>126CD1C6E35C</nas-id>
+                    </radius>
+                    <hotspot>
+                        <admin>0</admin>
+                        <release>3</release>
+                        <access-type>15</access-type>
+                        <hessid>FF:FF:FF:FF:FF:FF</hessid>
+                        <auth-type>4</auth-type>
+                        <ipv4-type>0</ipv4-type>
+                        <ipv6-type>0</ipv6-type>
+                        <internet>1</internet>
+                        <friendly-name
+                        />
+                    </hotspot>
+                </iface>
+                <iface>
+                    <num>13</num>
+                    <admin>0</admin>
+                    <mode>ap</mode>
+                    <ssid
+                    />
+                    <hidden>0</hidden>
+                    <isolate>0</isolate>
+                    <encryption>none</encryption>
+                    <password-mode>single</password-mode>
+                    <password-cfg-file
+                    />
+                    <key
+                    />
+                    <mac-filter-policy>disable</mac-filter-policy>
+                    <mac>16:6c:d1:c6:e3:5c</mac>
+                    <mcast-forwarding>0</mcast-forwarding>
+                    <pmf>0</pmf>
+                    <devname>ath112</devname>
+                    <usage>hotspot</usage>
+                    <priority>0</priority>
+                    <max-clients>0</max-clients>
+                    <suspend-policy>nhqp-24</suspend-policy>
+                    <suspend-policy>sat-lost-ip</suspend-policy>
+                    <suspend-policy>wan-down</suspend-policy>
+                    <ft-enable>0</ft-enable>
+                    <mobility-domain>25b1</mobility-domain>
+                    <kh-key-hex>ZWZiYzNkYjAxNTgxODcwMDFiNWFlMDFjNGZiOWY4YTlhZDc1NzRjZTdlNWU0NmU1OGY2ZTY1ZTBlZGJmMmQ5NTYxYWJjYmViNDk1YjU2NDg=</kh-key-hex>
+                    <radius>
+                        <nas-id>166CD1C6E35C</nas-id>
+                    </radius>
+                    <hotspot>
+                        <admin>0</admin>
+                        <release>3</release>
+                        <access-type>15</access-type>
+                        <hessid>FF:FF:FF:FF:FF:FF</hessid>
+                        <auth-type>4</auth-type>
+                        <ipv4-type>0</ipv4-type>
+                        <ipv6-type>0</ipv6-type>
+                        <internet>1</internet>
+                        <friendly-name
+                        />
+                    </hotspot>
+                </iface>
+                <iface>
+                    <num>14</num>
+                    <admin>0</admin>
+                    <mode>ap</mode>
+                    <ssid
+                    />
+                    <hidden>0</hidden>
+                    <isolate>0</isolate>
+                    <encryption>none</encryption>
+                    <password-mode>single</password-mode>
+                    <password-cfg-file
+                    />
+                    <key
+                    />
+                    <mac-filter-policy>disable</mac-filter-policy>
+                    <mac>1a:6c:d1:c6:e3:5c</mac>
+                    <mcast-forwarding>0</mcast-forwarding>
+                    <pmf>0</pmf>
+                    <devname>ath113</devname>
+                    <usage>hotspot</usage>
+                    <priority>0</priority>
+                    <max-clients>0</max-clients>
+                    <suspend-policy>nhqp-24</suspend-policy>
+                    <suspend-policy>sat-lost-ip</suspend-policy>
+                    <suspend-policy>wan-down</suspend-policy>
+                    <ft-enable>0</ft-enable>
+                    <mobility-domain>bf2e</mobility-domain>
+                    <kh-key-hex>MGQ0ZmIwMWY2YTY1MDBkYTMxNGMzMzExNzU0NTlhMWZhZGNmMzRlMTI1ZWVkMWJlOWMzZWE3MDc0M2I1ZGMwMzRhYWFmNjZkOTk1OTBjNjQ=</kh-key-hex>
+                    <radius>
+                        <nas-id>1A6CD1C6E35C</nas-id>
+                    </radius>
+                    <hotspot>
+                        <admin>0</admin>
+                        <release>3</release>
+                        <access-type>15</access-type>
+                        <hessid>FF:FF:FF:FF:FF:FF</hessid>
+                        <auth-type>4</auth-type>
+                        <ipv4-type>0</ipv4-type>
+                        <ipv6-type>0</ipv6-type>
+                        <internet>1</internet>
+                        <friendly-name
+                        />
+                    </hotspot>
+                </iface>
+                <iface>
+                    <num>15</num>
+                    <admin>0</admin>
+                    <mode>ap</mode>
+                    <ssid
+                    />
+                    <hidden>0</hidden>
+                    <isolate>0</isolate>
+                    <encryption>none</encryption>
+                    <password-mode>single</password-mode>
+                    <password-cfg-file
+                    />
+                    <key
+                    />
+                    <mac-filter-policy>disable</mac-filter-policy>
+                    <mac>1e:6c:d1:c6:e3:5c</mac>
+                    <mcast-forwarding>0</mcast-forwarding>
+                    <pmf>0</pmf>
+                    <devname>ath114</devname>
+                    <usage>hotspot</usage>
+                    <priority>0</priority>
+                    <max-clients>0</max-clients>
+                    <suspend-policy>nhqp-24</suspend-policy>
+                    <suspend-policy>sat-lost-ip</suspend-policy>
+                    <suspend-policy>wan-down</suspend-policy>
+                    <ft-enable>0</ft-enable>
+                    <mobility-domain>845e</mobility-domain>
+                    <kh-key-hex>MWMxYjAzMmU0NTBkMTNlZDllY2E1ZDQ5OGRiMDYxNGEyOTQ4MzliMWYxY2EyZjc3NDZhZDg0MmFlZmQwNzI4N2E3MzYzMDk5NzMwMzdiMGY=</kh-key-hex>
+                    <radius>
+                        <nas-id>1E6CD1C6E35C</nas-id>
+                    </radius>
+                    <hotspot>
+                        <admin>0</admin>
+                        <release>3</release>
+                        <access-type>15</access-type>
+                        <hessid>FF:FF:FF:FF:FF:FF</hessid>
+                        <auth-type>4</auth-type>
+                        <ipv4-type>0</ipv4-type>
+                        <ipv6-type>0</ipv6-type>
+                        <internet>1</internet>
+                        <friendly-name
+                        />
+                    </hotspot>
+                </iface>
+                <iface>
+                    <num>16</num>
+                    <admin>0</admin>
+                    <mode>ap</mode>
+                    <ssid
+                    />
+                    <hidden>0</hidden>
+                    <isolate>0</isolate>
+                    <encryption>none</encryption>
+                    <password-mode>single</password-mode>
+                    <password-cfg-file
+                    />
+                    <key
+                    />
+                    <mac-filter-policy>disable</mac-filter-policy>
+                    <mac>22:6c:d1:c6:e3:5c</mac>
+                    <mcast-forwarding>0</mcast-forwarding>
+                    <pmf>0</pmf>
+                    <devname>ath115</devname>
+                    <usage>hotspot</usage>
+                    <priority>0</priority>
+                    <max-clients>0</max-clients>
+                    <suspend-policy>nhqp-24</suspend-policy>
+                    <suspend-policy>sat-lost-ip</suspend-policy>
+                    <suspend-policy>wan-down</suspend-policy>
+                    <ft-enable>0</ft-enable>
+                    <mobility-domain>27c2</mobility-domain>
+                    <kh-key-hex>ZDdmZjUwYTIzNDlkMDcxMzUyNzU4MzEzNDVmZmUxM2MyNThlMGFkZjM1ZTZjODk1OWVmMDFkZDUxOWZlYTYxODQ5MGQwMmY3NGQ2NzQ3NzY=</kh-key-hex>
+                    <radius>
+                        <nas-id>226CD1C6E35C</nas-id>
+                    </radius>
+                    <hotspot>
+                        <admin>0</admin>
+                        <release>3</release>
+                        <access-type>15</access-type>
+                        <hessid>FF:FF:FF:FF:FF:FF</hessid>
+                        <auth-type>4</auth-type>
+                        <ipv4-type>0</ipv4-type>
+                        <ipv6-type>0</ipv6-type>
+                        <internet>1</internet>
+                        <friendly-name
+                        />
+                    </hotspot>
+                </iface>
+            </device>
+            <device>
+                <radio>3</radio>
+                <admin>1</admin>
+                <freq-band>6</freq-band>
+                <supported-freq-band>6</supported-freq-band>
+                <channel>auto</channel>
+                <supported-channel>auto,1,5,9,13,17,21,25,29,33,37,41,45,49,53,57,61,65,69,73,77,81,85,89,93,97,101,105,109,113,117,121,125,129,133,137,141,145,149,153,157,161,165,169,173,177,181,185,189,193,197,201,205,209,213,217,221</supported-channel>
+                <supported-dfs-channels
+                />
+                <supported-channel-non-blocked>1,5,9,13,17,21,25,29,33,37,41,45,49,53,57,61,65,69,73,77,81,85,89,93,97,101,105,109,113,117,121,125,129,133,137,141,145,149,153,157,161,165,169,173,177,181,185,189,193,197,201,205,209,213,217,221</supported-channel-non-blocked>
+                <channel-width>HT160</channel-width>
+                <supported-channel-width>HT80,HT160</supported-channel-width>
+                <transmit-power>29</transmit-power>
+                <supported-transmit-power>17,20,22,23,24,25,26,27,28,29</supported-transmit-power>
+                <standard>11ax</standard>
+                <supported-standard>11ax</supported-standard>
+                <channel-bandwidth
+                />
+                <supported-channel-bandwidth
+                />
+                <devname>wifi2</devname>
+                <mac>26:6c:d1:c6:e3:59</mac>
+                <airtime-fairness>0</airtime-fairness>
+                <frame-burst>1</frame-burst>
+                <support-mu-mimo>1</support-mu-mimo>
+                <mu-mimo>0</mu-mimo>
+                <dcs>1</dcs>
+                <psc-only>1</psc-only>
+                <admin-chast>0</admin-chast>
+                <iface>
+                    <num>1</num>
+                    <admin>1</admin>
+                    <mode>ap</mode>
+                    <ssid>RESERVED-6G-BCA8D2</ssid>
+                    <hidden>0</hidden>
+                    <isolate>0</isolate>
+                    <encryption>wpa3</encryption>
+                    <password-mode>single</password-mode>
+                    <password-cfg-file
+                    />
+                    <key>M2UxZjgyMjNlMGNmY2RiNmNlMmJjODllNWNhMTUwZDZiMTQyMmIwNWM5OWViMzE5</key>
+                    <mac-filter-policy>disable</mac-filter-policy>
+                    <mac>26:6c:d1:c6:e3:59</mac>
+                    <mcast-forwarding>0</mcast-forwarding>
+                    <pmf>0</pmf>
+                    <devname
+                    />
+                    <usage>primary</usage>
+                    <rrm>1</rrm>
+                    <priority>0</priority>
+                    <max-clients>0</max-clients>
+                    <suspend-policy>sat-lost-ip</suspend-policy>
+                    <ft-enable>0</ft-enable>
+                    <mobility-domain>d2cf</mobility-domain>
+                    <kh-key-hex>OWEwMzc5ZDk2YWVjZGIwMDU1YzY1OGZmOTZlNGFhNGQyMmU1ZjE0MWVmNDg4Zjc4MGU5YWQ5ZDQ3OTllMDBkNzg5ZWQxZDVkNDg1NDM2ZDA=</kh-key-hex>
+                    <radius>
+                        <nas-id>266CD1C6E359</nas-id>
+                    </radius>
+                    <hotspot>
+                        <admin>0</admin>
+                        <release>3</release>
+                        <access-type>15</access-type>
+                        <hessid>FF:FF:FF:FF:FF:FF</hessid>
+                        <auth-type>4</auth-type>
+                        <ipv4-type>0</ipv4-type>
+                        <ipv6-type>0</ipv6-type>
+                        <internet>1</internet>
+                        <friendly-name
+                        />
+                    </hotspot>
+                </iface>
+                <iface>
+                    <num>2</num>
+                    <admin>0</admin>
+                    <mode>ap</mode>
+                    <ssid
+                    />
+                    <hidden>0</hidden>
+                    <isolate>0</isolate>
+                    <encryption>none</encryption>
+                    <password-mode>single</password-mode>
+                    <password-cfg-file
+                    />
+                    <key
+                    />
+                    <mac-filter-policy>disable</mac-filter-policy>
+                    <mac>2a:6c:d1:c6:e3:59</mac>
+                    <mcast-forwarding>0</mcast-forwarding>
+                    <pmf>0</pmf>
+                    <devname
+                    />
+                    <usage>non-primary</usage>
+                    <rrm>1</rrm>
+                    <priority>0</priority>
+                    <max-clients>0</max-clients>
+                    <suspend-policy>sat-lost-ip</suspend-policy>
+                    <ft-enable>0</ft-enable>
+                    <mobility-domain>e757</mobility-domain>
+                    <kh-key-hex>ZWZkYTk5NGI2NWExMTc2N2U3MDgwNmQwYWIyNDQ4YmIwNDA0MDc3NGE1NWNiM2M5YjcyNGIyMTE2ZGU3NTcxYzg5YzI3NjllMTI5Y2I4Njg=</kh-key-hex>
+                    <radius>
+                        <nas-id>2A6CD1C6E359</nas-id>
+                    </radius>
+                    <hotspot>
+                        <admin>0</admin>
+                        <release>3</release>
+                        <access-type>15</access-type>
+                        <hessid>FF:FF:FF:FF:FF:FF</hessid>
+                        <auth-type>4</auth-type>
+                        <ipv4-type>0</ipv4-type>
+                        <ipv6-type>0</ipv6-type>
+                        <internet>1</internet>
+                        <friendly-name
+                        />
+                    </hotspot>
+                </iface>
+                <iface>
+                    <num>3</num>
+                    <admin>0</admin>
+                    <mode>ap</mode>
+                    <ssid
+                    />
+                    <hidden>0</hidden>
+                    <isolate>0</isolate>
+                    <encryption>none</encryption>
+                    <password-mode>single</password-mode>
+                    <password-cfg-file
+                    />
+                    <key
+                    />
+                    <mac-filter-policy>disable</mac-filter-policy>
+                    <mac>2e:6c:d1:c6:e3:59</mac>
+                    <mcast-forwarding>0</mcast-forwarding>
+                    <pmf>0</pmf>
+                    <devname
+                    />
+                    <usage>non-primary</usage>
+                    <rrm>1</rrm>
+                    <priority>0</priority>
+                    <max-clients>0</max-clients>
+                    <suspend-policy>sat-lost-ip</suspend-policy>
+                    <ft-enable>0</ft-enable>
+                    <mobility-domain>22e8</mobility-domain>
+                    <kh-key-hex>ZWYzMjM2YWFmOGY3N2UxM2UxNWNkNTNjMjc1ZWQxYjQ1OGI5ZmU4YWQxOTkyNGM5MmQxMzdhNjM4ZTdiM2NkZGI2ZDUyYTJlYzBjOTU4MWQ=</kh-key-hex>
+                    <radius>
+                        <nas-id>2E6CD1C6E359</nas-id>
+                    </radius>
+                    <hotspot>
+                        <admin>0</admin>
+                        <release>3</release>
+                        <access-type>15</access-type>
+                        <hessid>FF:FF:FF:FF:FF:FF</hessid>
+                        <auth-type>4</auth-type>
+                        <ipv4-type>0</ipv4-type>
+                        <ipv6-type>0</ipv6-type>
+                        <internet>1</internet>
+                        <friendly-name
+                        />
+                    </hotspot>
+                </iface>
+                <iface>
+                    <num>4</num>
+                    <admin>0</admin>
+                    <mode>ap</mode>
+                    <ssid
+                    />
+                    <hidden>0</hidden>
+                    <isolate>0</isolate>
+                    <encryption>none</encryption>
+                    <password-mode>single</password-mode>
+                    <password-cfg-file
+                    />
+                    <key
+                    />
+                    <mac-filter-policy>disable</mac-filter-policy>
+                    <mac>32:6c:d1:c6:e3:59</mac>
+                    <mcast-forwarding>0</mcast-forwarding>
+                    <pmf>0</pmf>
+                    <devname
+                    />
+                    <usage>non-primary</usage>
+                    <rrm>1</rrm>
+                    <priority>0</priority>
+                    <max-clients>0</max-clients>
+                    <suspend-policy>sat-lost-ip</suspend-policy>
+                    <ft-enable>0</ft-enable>
+                    <mobility-domain>5a1f</mobility-domain>
+                    <kh-key-hex>OWQwMzkzZmMxYmY2ZGQxMDBjYTc1ODgwNTY3YWRmYjMwODY5OWEwYjkwNjc0YzM1NWNjNjZhYTg4YTQyMjExNTZmZTI4NzI0ZDUzYzJmMTA=</kh-key-hex>
+                    <radius>
+                        <nas-id>326CD1C6E359</nas-id>
+                    </radius>
+                    <hotspot>
+                        <admin>0</admin>
+                        <release>3</release>
+                        <access-type>15</access-type>
+                        <hessid>FF:FF:FF:FF:FF:FF</hessid>
+                        <auth-type>4</auth-type>
+                        <ipv4-type>0</ipv4-type>
+                        <ipv6-type>0</ipv6-type>
+                        <internet>1</internet>
+                        <friendly-name
+                        />
+                    </hotspot>
+                </iface>
+                <iface>
+                    <num>5</num>
+                    <admin>0</admin>
+                    <mode>ap</mode>
+                    <ssid
+                    />
+                    <hidden>0</hidden>
+                    <isolate>0</isolate>
+                    <encryption>none</encryption>
+                    <password-mode>single</password-mode>
+                    <password-cfg-file
+                    />
+                    <key
+                    />
+                    <mac-filter-policy>disable</mac-filter-policy>
+                    <mac>36:6c:d1:c6:e3:59</mac>
+                    <mcast-forwarding>0</mcast-forwarding>
+                    <pmf>0</pmf>
+                    <devname
+                    />
+                    <usage>non-primary</usage>
+                    <rrm>1</rrm>
+                    <priority>0</priority>
+                    <max-clients>0</max-clients>
+                    <suspend-policy>sat-lost-ip</suspend-policy>
+                    <ft-enable>0</ft-enable>
+                    <mobility-domain>1da4</mobility-domain>
+                    <kh-key-hex>ZTMyZWQ3MzljOTI5ZjM1ZDU1NzcyNzEyZGFhZDRkY2ZjODI1NmRkYzc4MDliNWRiN2U5OWNjY2I3ZDQwMjllMzZmNjAyODgzY2I5NDljNDc=</kh-key-hex>
+                    <radius>
+                        <nas-id>366CD1C6E359</nas-id>
+                    </radius>
+                    <hotspot>
+                        <admin>0</admin>
+                        <release>3</release>
+                        <access-type>15</access-type>
+                        <hessid>FF:FF:FF:FF:FF:FF</hessid>
+                        <auth-type>4</auth-type>
+                        <ipv4-type>0</ipv4-type>
+                        <ipv6-type>0</ipv6-type>
+                        <internet>1</internet>
+                        <friendly-name
+                        />
+                    </hotspot>
+                </iface>
+                <iface>
+                    <num>6</num>
+                    <admin>0</admin>
+                    <mode>ap</mode>
+                    <ssid>6</ssid>
+                    <hidden>1</hidden>
+                    <isolate>0</isolate>
+                    <encryption>wpa3</encryption>
+                    <password-mode>single</password-mode>
+                    <password-cfg-file
+                    />
+                    <key>M2UxZjgyMjNlMGNmY2RiNmNlMmJjODllNWNhMTUwZDYzMzA4YmIzNDU4ODI5YTgx</key>
+                    <mac-filter-policy>disable</mac-filter-policy>
+                    <mac>3a:6c:d1:c6:e3:59</mac>
+                    <mcast-forwarding>5</mcast-forwarding>
+                    <pmf>0</pmf>
+                    <wps-config>push_button,virtual_push_button,physical_push_button</wps-config>
+                    <wps-state>2</wps-state>
+                    <devname
+                    />
+                    <usage>iptv</usage>
+                    <rrm>1</rrm>
+                    <priority>2</priority>
+                    <max-clients>0</max-clients>
+                    <suspend-policy>sat-lost-ip</suspend-policy>
+                    <ft-enable>0</ft-enable>
+                    <mobility-domain>267f</mobility-domain>
+                    <kh-key-hex>YmNmNGMxNzQ3OTc2NmM5N2Q3Zjc0YzY1M2ExMTgyZTUxN2NkMWExMzk4ZjE1ZWQ0ODIxODg1NTI1NzMwMWJlZWE0MTI5MzRhMDlkZmFjZmY=</kh-key-hex>
+                    <radius>
+                        <nas-id>3A6CD1C6E359</nas-id>
+                    </radius>
+                    <hotspot>
+                        <admin>0</admin>
+                        <release>3</release>
+                        <access-type>15</access-type>
+                        <hessid>FF:FF:FF:FF:FF:FF</hessid>
+                        <auth-type>4</auth-type>
+                        <ipv4-type>0</ipv4-type>
+                        <ipv6-type>0</ipv6-type>
+                        <internet>1</internet>
+                        <friendly-name
+                        />
+                    </hotspot>
+                </iface>
+                <iface>
+                    <num>7</num>
+                    <admin>0</admin>
+                    <mode>ap</mode>
+                    <ssid
+                    />
+                    <hidden>0</hidden>
+                    <isolate>0</isolate>
+                    <encryption>none</encryption>
+                    <password-mode>single</password-mode>
+                    <password-cfg-file
+                    />
+                    <key
+                    />
+                    <mac-filter-policy>disable</mac-filter-policy>
+                    <mac>3e:6c:d1:c6:e3:59</mac>
+                    <mcast-forwarding>0</mcast-forwarding>
+                    <pmf>0</pmf>
+                    <devname
+                    />
+                    <usage>operator</usage>
+                    <priority>0</priority>
+                    <max-clients>0</max-clients>
+                    <suspend-policy>sat-lost-ip</suspend-policy>
+                    <ft-enable>0</ft-enable>
+                    <mobility-domain>65e3</mobility-domain>
+                    <kh-key-hex>MGQ0ZmIwMWY2YTY1MDBkYWZhMDhlNmUyNTM2OThhMTllNmUyYmY4ZThmNGM4YjZjNGVkM2E3YWY2MTU1MTc0YmVkY2E2ODBlYmZlMzRhMzE=</kh-key-hex>
+                    <radius>
+                        <nas-id>3E6CD1C6E359</nas-id>
+                    </radius>
+                    <hotspot>
+                        <admin>0</admin>
+                        <release>3</release>
+                        <access-type>15</access-type>
+                        <hessid>FF:FF:FF:FF:FF:FF</hessid>
+                        <auth-type>4</auth-type>
+                        <ipv4-type>0</ipv4-type>
+                        <ipv6-type>0</ipv6-type>
+                        <internet>1</internet>
+                        <friendly-name
+                        />
+                    </hotspot>
+                </iface>
+                <iface>
+                    <num>8</num>
+                    <admin>0</admin>
+                    <mode>ap</mode>
+                    <ssid
+                    />
+                    <hidden>0</hidden>
+                    <isolate>0</isolate>
+                    <encryption>none</encryption>
+                    <password-mode>single</password-mode>
+                    <password-cfg-file
+                    />
+                    <key
+                    />
+                    <mac-filter-policy>disable</mac-filter-policy>
+                    <mac>42:6c:d1:c6:e3:59</mac>
+                    <mcast-forwarding>0</mcast-forwarding>
+                    <pmf>0</pmf>
+                    <devname
+                    />
+                    <usage>operator</usage>
+                    <priority>0</priority>
+                    <max-clients>0</max-clients>
+                    <suspend-policy>sat-lost-ip</suspend-policy>
+                    <ft-enable>0</ft-enable>
+                    <mobility-domain>7205</mobility-domain>
+                    <kh-key-hex>NmU2ZDllZmU2M2ZkMGNkNmQzMGU1NTRjYmNjY2U5YzY2OTZjZjk1YjM4MzIyNTkwZjZhYjYzOGUyNGRkYzUzMjhlZWQ0OWZjOWViNTA1ODM=</kh-key-hex>
+                    <radius>
+                        <nas-id>426CD1C6E359</nas-id>
+                    </radius>
+                    <hotspot>
+                        <admin>0</admin>
+                        <release>3</release>
+                        <access-type>15</access-type>
+                        <hessid>FF:FF:FF:FF:FF:FF</hessid>
+                        <auth-type>4</auth-type>
+                        <ipv4-type>0</ipv4-type>
+                        <ipv6-type>0</ipv6-type>
+                        <internet>1</internet>
+                        <friendly-name
+                        />
+                    </hotspot>
+                </iface>
+                <iface>
+                    <num>9</num>
+                    <admin>1</admin>
+                    <mode>ap</mode>
+                    <ssid>Calix-6G-backhaulBCA8D2</ssid>
+                    <hidden>1</hidden>
+                    <isolate>0</isolate>
+                    <encryption>wpa3</encryption>
+                    <password-mode>single</password-mode>
+                    <password-cfg-file
+                    />
+                    <key>M2UxZjgyMjNlMGNmY2RiNmNlMmJjODllNWNhMTUwZDZiMTQyMmIwNWM5OWViMzE5</key>
+                    <mac-filter-policy>disable</mac-filter-policy>
+                    <mac>46:6c:d1:c6:e3:59</mac>
+                    <mcast-forwarding>6</mcast-forwarding>
+                    <pmf>0</pmf>
+                    <devname
+                    />
+                    <usage>backhaul</usage>
+                    <wds>1</wds>
+                    <rrm>1</rrm>
+                    <priority>0</priority>
+                    <max-clients>0</max-clients>
+                    <suspend-policy>lost-multi-ap</suspend-policy>
+                    <ft-enable>0</ft-enable>
+                    <mobility-domain>b8a4</mobility-domain>
+                    <kh-key-hex>ZDE4ZjU2MzIwYjgxZDk5M2EwYWZhNWY2ZGViZTVkMTJiMmQ1MmJmZTY3OTgxMWI0NTA3OTA4MTBkZmFiZjA5ZGJiN2Y5MTBhODU0YTg5MzE=</kh-key-hex>
+                    <radius>
+                        <nas-id>466CD1C6E359</nas-id>
+                    </radius>
+                    <hotspot>
+                        <admin>0</admin>
+                        <release>3</release>
+                        <access-type>15</access-type>
+                        <hessid>FF:FF:FF:FF:FF:FF</hessid>
+                        <auth-type>4</auth-type>
+                        <ipv4-type>0</ipv4-type>
+                        <ipv6-type>0</ipv6-type>
+                        <internet>1</internet>
+                        <friendly-name
+                        />
+                    </hotspot>
+                </iface>
+                <iface>
+                    <num>10</num>
+                    <admin>0</admin>
+                    <mode>sta</mode>
+                    <ssid>Calix-6G-backhaul-staBCA8D2</ssid>
+                    <hidden>0</hidden>
+                    <isolate>0</isolate>
+                    <encryption>wpa3</encryption>
+                    <password-mode>single</password-mode>
+                    <password-cfg-file
+                    />
+                    <key>M2UxZjgyMjNlMGNmY2RiNmNlMmJjODllNWNhMTUwZDZiMTQyMmIwNWM5OWViMzE5</key>
+                    <mac-filter-policy>disable</mac-filter-policy>
+                    <mac>4a:6c:d1:c6:e3:59</mac>
+                    <mcast-forwarding>0</mcast-forwarding>
+                    <pmf>0</pmf>
+                    <devname
+                    />
+                    <usage>backhaul-sta</usage>
+                    <wds>1</wds>
+                    <rrm>1</rrm>
+                    <priority>0</priority>
+                    <max-clients>0</max-clients>
+                    <ft-enable>0</ft-enable>
+                    <mobility-domain>9f6f</mobility-domain>
+                    <kh-key-hex>OWVjNGQ5MTZmZjJlYTYwMjU4MzEwODdjOGUwMGZmZjJkMGNlZDZkY2E1ZTkwMmVkMmI4NDRjYmU2M2YwZjgxMmE5MTM2YzE2ODhlNDcxZWI=</kh-key-hex>
+                    <radius>
+                        <nas-id>4A6CD1C6E359</nas-id>
+                    </radius>
+                    <hotspot>
+                        <admin>0</admin>
+                        <release>3</release>
+                        <access-type>15</access-type>
+                        <hessid>FF:FF:FF:FF:FF:FF</hessid>
+                        <auth-type>4</auth-type>
+                        <ipv4-type>0</ipv4-type>
+                        <ipv6-type>0</ipv6-type>
+                        <internet>1</internet>
+                        <friendly-name
+                        />
+                    </hotspot>
+                </iface>
+                <iface>
+                    <num>11</num>
+                    <admin>1</admin>
+                    <mode>ap_smart_monitor</mode>
+                    <ssid>Mon-ApBCA8D2</ssid>
+                    <hidden>0</hidden>
+                    <isolate>0</isolate>
+                    <encryption>none</encryption>
+                    <password-mode>single</password-mode>
+                    <password-cfg-file
+                    />
+                    <key
+                    />
+                    <mac-filter-policy>disable</mac-filter-policy>
+                    <mac>4e:6c:d1:c6:e3:59</mac>
+                    <mcast-forwarding>0</mcast-forwarding>
+                    <pmf>0</pmf>
+                    <devname
+                    />
+                    <usage>pro-mon</usage>
+                    <wds>0</wds>
+                    <priority>0</priority>
+                    <max-clients>0</max-clients>
+                    <ft-enable>0</ft-enable>
+                    <mobility-domain>f875</mobility-domain>
+                    <kh-key-hex>OTJlMjRhOTJhYThkNTQ1NGRkM2RiMmJkNTQwZmFiZGQ0NzZhMzY5NzMwYWQ3YzM4ZjA3NWE0ZWQ0NDIyYjk1NzRhZGFmNDU2ODg3OTE0ZTM=</kh-key-hex>
+                    <radius>
+                        <nas-id>4E6CD1C6E359</nas-id>
+                    </radius>
+                    <hotspot>
+                        <admin>0</admin>
+                        <release>3</release>
+                        <access-type>15</access-type>
+                        <hessid>FF:FF:FF:FF:FF:FF</hessid>
+                        <auth-type>4</auth-type>
+                        <ipv4-type>0</ipv4-type>
+                        <ipv6-type>0</ipv6-type>
+                        <internet>1</internet>
+                        <friendly-name
+                        />
+                    </hotspot>
+                </iface>
+                <iface>
+                    <num>12</num>
+                    <admin>0</admin>
+                    <mode>ap</mode>
+                    <ssid
+                    />
+                    <hidden>0</hidden>
+                    <isolate>0</isolate>
+                    <encryption>none</encryption>
+                    <password-mode>single</password-mode>
+                    <password-cfg-file
+                    />
+                    <key
+                    />
+                    <mac-filter-policy>disable</mac-filter-policy>
+                    <mac>52:6c:d1:c6:e3:59</mac>
+                    <mcast-forwarding>0</mcast-forwarding>
+                    <pmf>0</pmf>
+                    <devname
+                    />
+                    <usage>reserved</usage>
+                    <priority>0</priority>
+                    <max-clients>0</max-clients>
+                    <ft-enable>0</ft-enable>
+                    <mobility-domain>04d3</mobility-domain>
+                    <kh-key-hex>NWViYWY2M2JiMjQxMWU3ZWIwY2Y2YjE5MjAwYTNjNDY1NzliZmI2ODdhZDNiZjVmZTM0ZGY1MWM0Y2FkYzk3ZWZkYTliNGFkMDlhZGJkZmE=</kh-key-hex>
+                    <radius>
+                        <nas-id>526CD1C6E359</nas-id>
+                    </radius>
+                    <hotspot>
+                        <admin>0</admin>
+                        <release>3</release>
+                        <access-type>15</access-type>
+                        <hessid>FF:FF:FF:FF:FF:FF</hessid>
+                        <auth-type>4</auth-type>
+                        <ipv4-type>0</ipv4-type>
+                        <ipv6-type>0</ipv6-type>
+                        <internet>1</internet>
+                        <friendly-name
+                        />
+                    </hotspot>
+                </iface>
+                <iface>
+                    <num>13</num>
+                    <admin>0</admin>
+                    <mode>ap</mode>
+                    <ssid
+                    />
+                    <hidden>0</hidden>
+                    <isolate>0</isolate>
+                    <encryption>none</encryption>
+                    <password-mode>single</password-mode>
+                    <password-cfg-file
+                    />
+                    <key
+                    />
+                    <mac-filter-policy>disable</mac-filter-policy>
+                    <mac>56:6c:d1:c6:e3:59</mac>
+                    <mcast-forwarding>0</mcast-forwarding>
+                    <pmf>0</pmf>
+                    <devname
+                    />
+                    <usage>hotspot</usage>
+                    <priority>0</priority>
+                    <max-clients>0</max-clients>
+                    <suspend-policy>nhqp-6</suspend-policy>
+                    <suspend-policy>sat-lost-ip</suspend-policy>
+                    <suspend-policy>wan-down</suspend-policy>
+                    <ft-enable>0</ft-enable>
+                    <mobility-domain>25b1</mobility-domain>
+                    <kh-key-hex>ZWZiYzNkYjAxNTgxODcwMDFiNWFlMDFjNGZiOWY4YTlhZDc1NzRjZTdlNWU0NmU1OGY2ZTY1ZTBlZGJmMmQ5NTYxYWJjYmViNDk1YjU2NDg=</kh-key-hex>
+                    <radius>
+                        <nas-id>566CD1C6E359</nas-id>
+                    </radius>
+                    <hotspot>
+                        <admin>0</admin>
+                        <release>3</release>
+                        <access-type>15</access-type>
+                        <hessid>FF:FF:FF:FF:FF:FF</hessid>
+                        <auth-type>4</auth-type>
+                        <ipv4-type>0</ipv4-type>
+                        <ipv6-type>0</ipv6-type>
+                        <internet>1</internet>
+                        <friendly-name
+                        />
+                    </hotspot>
+                </iface>
+                <iface>
+                    <num>14</num>
+                    <admin>0</admin>
+                    <mode>ap</mode>
+                    <ssid
+                    />
+                    <hidden>0</hidden>
+                    <isolate>0</isolate>
+                    <encryption>none</encryption>
+                    <password-mode>single</password-mode>
+                    <password-cfg-file
+                    />
+                    <key
+                    />
+                    <mac-filter-policy>disable</mac-filter-policy>
+                    <mac>5a:6c:d1:c6:e3:59</mac>
+                    <mcast-forwarding>0</mcast-forwarding>
+                    <pmf>0</pmf>
+                    <devname
+                    />
+                    <usage>hotspot</usage>
+                    <priority>0</priority>
+                    <max-clients>0</max-clients>
+                    <suspend-policy>nhqp-6</suspend-policy>
+                    <suspend-policy>sat-lost-ip</suspend-policy>
+                    <suspend-policy>wan-down</suspend-policy>
+                    <ft-enable>0</ft-enable>
+                    <mobility-domain>bf2e</mobility-domain>
+                    <kh-key-hex>MGQ0ZmIwMWY2YTY1MDBkYTMxNGMzMzExNzU0NTlhMWZhZGNmMzRlMTI1ZWVkMWJlOWMzZWE3MDc0M2I1ZGMwMzRhYWFmNjZkOTk1OTBjNjQ=</kh-key-hex>
+                    <radius>
+                        <nas-id>5A6CD1C6E359</nas-id>
+                    </radius>
+                    <hotspot>
+                        <admin>0</admin>
+                        <release>3</release>
+                        <access-type>15</access-type>
+                        <hessid>FF:FF:FF:FF:FF:FF</hessid>
+                        <auth-type>4</auth-type>
+                        <ipv4-type>0</ipv4-type>
+                        <ipv6-type>0</ipv6-type>
+                        <internet>1</internet>
+                        <friendly-name
+                        />
+                    </hotspot>
+                </iface>
+                <iface>
+                    <num>15</num>
+                    <admin>0</admin>
+                    <mode>ap</mode>
+                    <ssid
+                    />
+                    <hidden>0</hidden>
+                    <isolate>0</isolate>
+                    <encryption>none</encryption>
+                    <password-mode>single</password-mode>
+                    <password-cfg-file
+                    />
+                    <key
+                    />
+                    <mac-filter-policy>disable</mac-filter-policy>
+                    <mac>5e:6c:d1:c6:e3:59</mac>
+                    <mcast-forwarding>0</mcast-forwarding>
+                    <pmf>0</pmf>
+                    <devname
+                    />
+                    <usage>hotspot</usage>
+                    <priority>0</priority>
+                    <max-clients>0</max-clients>
+                    <suspend-policy>nhqp-6</suspend-policy>
+                    <suspend-policy>sat-lost-ip</suspend-policy>
+                    <suspend-policy>wan-down</suspend-policy>
+                    <ft-enable>0</ft-enable>
+                    <mobility-domain>845e</mobility-domain>
+                    <kh-key-hex>MWMxYjAzMmU0NTBkMTNlZDllY2E1ZDQ5OGRiMDYxNGEyOTQ4MzliMWYxY2EyZjc3NDZhZDg0MmFlZmQwNzI4N2E3MzYzMDk5NzMwMzdiMGY=</kh-key-hex>
+                    <radius>
+                        <nas-id>5E6CD1C6E359</nas-id>
+                    </radius>
+                    <hotspot>
+                        <admin>0</admin>
+                        <release>3</release>
+                        <access-type>15</access-type>
+                        <hessid>FF:FF:FF:FF:FF:FF</hessid>
+                        <auth-type>4</auth-type>
+                        <ipv4-type>0</ipv4-type>
+                        <ipv6-type>0</ipv6-type>
+                        <internet>1</internet>
+                        <friendly-name
+                        />
+                    </hotspot>
+                </iface>
+                <iface>
+                    <num>16</num>
+                    <admin>0</admin>
+                    <mode>ap</mode>
+                    <ssid
+                    />
+                    <hidden>0</hidden>
+                    <isolate>0</isolate>
+                    <encryption>none</encryption>
+                    <password-mode>single</password-mode>
+                    <password-cfg-file
+                    />
+                    <key
+                    />
+                    <mac-filter-policy>disable</mac-filter-policy>
+                    <mac>62:6c:d1:c6:e3:59</mac>
+                    <mcast-forwarding>0</mcast-forwarding>
+                    <pmf>0</pmf>
+                    <devname
+                    />
+                    <usage>hotspot</usage>
+                    <priority>0</priority>
+                    <max-clients>0</max-clients>
+                    <suspend-policy>nhqp-6</suspend-policy>
+                    <suspend-policy>sat-lost-ip</suspend-policy>
+                    <suspend-policy>wan-down</suspend-policy>
+                    <ft-enable>0</ft-enable>
+                    <mobility-domain>27c2</mobility-domain>
+                    <kh-key-hex>ZDdmZjUwYTIzNDlkMDcxMzUyNzU4MzEzNDVmZmUxM2MyNThlMGFkZjM1ZTZjODk1OWVmMDFkZDUxOWZlYTYxODQ5MGQwMmY3NGQ2NzQ3NzY=</kh-key-hex>
+                    <radius>
+                        <nas-id>626CD1C6E359</nas-id>
+                    </radius>
+                    <hotspot>
+                        <admin>0</admin>
+                        <release>3</release>
+                        <access-type>15</access-type>
+                        <hessid>FF:FF:FF:FF:FF:FF</hessid>
+                        <auth-type>4</auth-type>
+                        <ipv4-type>0</ipv4-type>
+                        <ipv6-type>0</ipv6-type>
+                        <internet>1</internet>
+                        <friendly-name
+                        />
+                    </hotspot>
+                </iface>
+            </device>
+            <afc>
+                <admin>0</admin>
+                <is-afc-supported>0</is-afc-supported>
+            </afc>
+        </wifi>
+        <interfaces>
+            <interface>
+                <name>lan</name>
+                <type>bridge</type>
+                <admin>1</admin>
+                <ifname>/config/rg/lan/eth[port=&apos;1&apos;]</ifname>
+                <ifname>/config/rg/wifi/device[radio=&apos;1&apos;]/iface[num=&apos;1&apos;]</ifname>
+                <ifname>/config/rg/wifi/device[radio=&apos;1&apos;]/iface[num=&apos;10&apos;]</ifname>
+                <ifname>/config/rg/wifi/device[radio=&apos;1&apos;]/iface[num=&apos;11&apos;]</ifname>
+                <ifname>/config/rg/wifi/device[radio=&apos;1&apos;]/iface[num=&apos;9&apos;]</ifname>
+                <ifname>/config/rg/wifi/device[radio=&apos;2&apos;]/iface[num=&apos;1&apos;]</ifname>
+                <ifname>/config/rg/wifi/device[radio=&apos;2&apos;]/iface[num=&apos;10&apos;]</ifname>
+                <ifname>/config/rg/wifi/device[radio=&apos;2&apos;]/iface[num=&apos;11&apos;]</ifname>
+                <ifname>/config/rg/wifi/device[radio=&apos;2&apos;]/iface[num=&apos;9&apos;]</ifname>
+                <ifname>/config/rg/wifi/device[radio=&apos;3&apos;]/iface[num=&apos;1&apos;]</ifname>
+                <ifname>/config/rg/wifi/device[radio=&apos;3&apos;]/iface[num=&apos;10&apos;]</ifname>
+                <ifname>/config/rg/wifi/device[radio=&apos;3&apos;]/iface[num=&apos;11&apos;]</ifname>
+                <ifname>/config/rg/wifi/device[radio=&apos;3&apos;]/iface[num=&apos;9&apos;]</ifname>
+                <proto>static</proto>
+                <ipaddr>192.168.1.1</ipaddr>
+                <ipmask>255.255.255.0</ipmask>
+                <ip6assign>64</ip6assign>
+                <sendopts>125:00:00:0d:e9:1f:01:06:65:34:36:63:64:31:02:0c:43:58:4e:4b:30:31:42:43:41:38:44:32:03:07:47:53:32:30:32:39:45</sendopts>
+                <igmp-admin>0</igmp-admin>
+                <oui-admin>0</oui-admin>
+                <mac-br>e4:6c:d1:c6:e3:5b</mac-br>
+                <inner-vlan>-1</inner-vlan>
+                <translate-vlan>-1</translate-vlan>
+                <translate-pbit>-1</translate-pbit>
+            </interface>
+            <interface>
+                <name>lan_pub</name>
+                <admin>0</admin>
+                <proto>static</proto>
+                <igmp-admin>0</igmp-admin>
+                <oui-admin>0</oui-admin>
+                <alias>lan</alias>
+                <inner-vlan>-1</inner-vlan>
+                <translate-vlan>-1</translate-vlan>
+                <translate-pbit>-1</translate-pbit>
+            </interface>
+            <interface>
+                <name>pvtlan</name>
+                <type>pvtlan</type>
+                <admin>0</admin>
+                <ifname>/config/rg/wifi/device[radio=&apos;1&apos;]/iface[num=&apos;9&apos;]</ifname>
+                <proto>static</proto>
+                <ipaddr>169.254.2.1</ipaddr>
+                <ipmask>255.255.255.0</ipmask>
+                <igmp-admin>0</igmp-admin>
+                <oui-admin>0</oui-admin>
+                <inner-vlan>-1</inner-vlan>
+                <translate-vlan>-1</translate-vlan>
+                <translate-pbit>-1</translate-pbit>
+            </interface>
+            <interface>
+                <name>wan</name>
+                <admin>1</admin>
+                <ifname>/config/rg/wan/eth[port=&apos;1&apos;]</ifname>
+                <proto>dhcp</proto>
+                <default-route>1</default-route>
+                <peer-dns>1</peer-dns>
+                <vendorid>GS2029E.ONT.dslforum.org</vendorid>
+                <reqopts>43 120 121 125</reqopts>
+                <service-label>wan</service-label>
+                <igmp-admin>0</igmp-admin>
+                <oui-admin>0</oui-admin>
+                <inner-vlan>-1</inner-vlan>
+                <translate-vlan>-1</translate-vlan>
+                <translate-pbit>-1</translate-pbit>
+            </interface>
+            <interface>
+                <name>wan6</name>
+                <admin>1</admin>
+                <ifname>/config/rg/wan/eth[port=&apos;1&apos;]</ifname>
+                <proto>dhcpv6</proto>
+                <default-route>1</default-route>
+                <peer-dns>1</peer-dns>
+                <reqopts>17</reqopts>
+                <reqaddress>try</reqaddress>
+                <reqprefix>auto</reqprefix>
+                <service-label>wan6</service-label>
+                <igmp-admin>0</igmp-admin>
+                <oui-admin>0</oui-admin>
+                <inner-vlan>-1</inner-vlan>
+                <translate-vlan>-1</translate-vlan>
+                <translate-pbit>-1</translate-pbit>
+            </interface>
+        </interfaces>
+        <dscp-to-pbit>
+            <mapping-table>0000000010101010202020203030303040404040500000506000000070000000</mapping-table>
+        </dscp-to-pbit>
+        <dhcp>
+            <dnsmasq>
+                <domainneeded>1</domainneeded>
+                <boguspriv>1</boguspriv>
+                <filterwin2k>0</filterwin2k>
+                <localize-queries>1</localize-queries>
+                <rebind-protection>0</rebind-protection>
+                <rebind-localhost>1</rebind-localhost>
+                <local>/lan/</local>
+                <domain>home.local</domain>
+                <expandhosts>1</expandhosts>
+                <nonegcache>0</nonegcache>
+                <authoritative>1</authoritative>
+                <readethers>1</readethers>
+                <leasefile>/calix/dhcp.leases</leasefile>
+                <resolvfile>/tmp/resolv.conf.auto</resolvfile>
+                <localservice>1</localservice>
+                <dhcpscript>/etc/dhcp_calix_hook.sh</dhcpscript>
+            </dnsmasq>
+            <pool>
+                <name>lan</name>
+                <interface>lan</interface>
+                <start>100</start>
+                <limit>150</limit>
+                <leasetime>43200s</leasetime>
+                <dhcpv6>server</dhcpv6>
+                <ra>server</ra>
+                <ra-management>1</ra-management>
+                <dhcp-option>vi-encap:3561,4,&quot;e46cd1&quot;</dhcp-option>
+                <dhcp-option>vi-encap:3561,5,CXNK01BCA8D2</dhcp-option>
+                <dhcp-option>vi-encap:3561,6,GigaSpire:EXOSMESH</dhcp-option>
+            </pool>
+        </dhcp>
+        <firewall>
+            <mgmt>
+                <firewall-bitmask-in>1000111111100001111111111111111111111111111111111111</firewall-bitmask-in>
+                <firewall-bitmask-out>0000000000000000000000000000000000000000000000000000</firewall-bitmask-out>
+                <security-level>High</security-level>
+                <stealth-mode>1</stealth-mode>
+                <blocked-device-owner>ewi</blocked-device-owner>
+            </mgmt>
+            <alg>
+                <sip>1</sip>
+            </alg>
+            <defaults>
+                <admin>1</admin>
+                <syn-flood>1</syn-flood>
+                <synflood-burst>5</synflood-burst>
+                <input>ACCEPT</input>
+                <output>ACCEPT</output>
+                <forward>DROP</forward>
+            </defaults>
+            <zone>
+                <name>lan</name>
+                <priority>500</priority>
+                <network>lan</network>
+                <input>DROP</input>
+                <output>ACCEPT</output>
+                <forward>ACCEPT</forward>
+                <extra-src
+                />
+                <extra-dest
+                />
+            </zone>
+            <zone>
+                <name>wan</name>
+                <priority>500</priority>
+                <network>wan</network>
+                <network>wan6</network>
+                <input>DROP</input>
+                <output>ACCEPT</output>
+                <forward>ACCEPT</forward>
+                <masq>1</masq>
+                <mtu-fix>1</mtu-fix>
+                <conntrack>1</conntrack>
+                <extra-src
+                />
+                <extra-dest
+                />
+            </zone>
+            <forwarding>
+                <src>lan</src>
+                <dest>wan</dest>
+            </forwarding>
+            <rule>
+                <name>Drop-Lan-SSH-Request</name>
+                <priority>2001</priority>
+                <src>lan</src>
+                <proto>tcp</proto>
+                <dest-port>30007</dest-port>
+                <target>DROP</target>
+                <application>DEFAULT</application>
+            </rule>
+            <rule>
+                <name>Firewall-StealthMode</name>
+                <priority>3001</priority>
+                <src>wan</src>
+                <proto>icmp</proto>
+                <target>DROP</target>
+                <icmp-type>echo-request</icmp-type>
+                <application>APPFIREWALL</application>
+            </rule>
+            <rule>
+                <name>Firewall-lan-dns-in-0</name>
+                <priority>3001</priority>
+                <src>wan</src>
+                <dest>lan</dest>
+                <proto>tcp</proto>
+                <dest-port>53</dest-port>
+                <target>ACCEPT</target>
+                <application>APPFIREWALL</application>
+            </rule>
+            <rule>
+                <name>Firewall-lan-dns-in-1</name>
+                <priority>3001</priority>
+                <src>wan</src>
+                <dest>lan</dest>
+                <proto>udp</proto>
+                <dest-port>53</dest-port>
+                <target>ACCEPT</target>
+                <application>APPFIREWALL</application>
+            </rule>
+            <rule>
+                <name>Firewall-lan-icmp1-in-0</name>
+                <priority>3001</priority>
+                <src>wan</src>
+                <dest>lan</dest>
+                <proto>icmp</proto>
+                <target>ACCEPT</target>
+                <icmp-type>echo-request</icmp-type>
+                <application>APPFIREWALL</application>
+            </rule>
+            <rule>
+                <name>Firewall-lan-icmp2-in-0</name>
+                <priority>3001</priority>
+                <src>wan</src>
+                <dest>lan</dest>
+                <proto>icmp</proto>
+                <target>ACCEPT</target>
+                <icmp-type>echo-reply</icmp-type>
+                <application>APPFIREWALL</application>
+            </rule>
+            <rule>
+                <name>Firewall-lan-icmp3-in-0</name>
+                <priority>3001</priority>
+                <src>wan</src>
+                <dest>lan</dest>
+                <proto>icmp</proto>
+                <target>ACCEPT</target>
+                <icmp-type>ttl-exceeded</icmp-type>
+                <application>APPFIREWALL</application>
+            </rule>
+            <rule>
+                <name>Firewall-lan-icmp4-in-0</name>
+                <priority>3001</priority>
+                <src>wan</src>
+                <dest>lan</dest>
+                <proto>icmp</proto>
+                <target>ACCEPT</target>
+                <icmp-type>ttl-zero-during-transit</icmp-type>
+                <application>APPFIREWALL</application>
+            </rule>
+            <rule>
+                <name>Firewall-lan-sip-in-0</name>
+                <priority>3001</priority>
+                <src>wan</src>
+                <dest>lan</dest>
+                <proto>tcpudp</proto>
+                <dest-port>5060</dest-port>
+                <target>ACCEPT</target>
+                <application>APPFIREWALL</application>
+            </rule>
+            <rule>
+                <name>Firewall-lan-sip-in-1</name>
+                <priority>3001</priority>
+                <src>wan</src>
+                <dest>lan</dest>
+                <proto>tcpudp</proto>
+                <dest-port>5063</dest-port>
+                <target>ACCEPT</target>
+                <application>APPFIREWALL</application>
+            </rule>
+            <rule>
+                <name>Firewall-lan-stb1-in-0</name>
+                <priority>3001</priority>
+                <src>wan</src>
+                <dest>lan</dest>
+                <proto>tcp</proto>
+                <dest-port>27161:27163</dest-port>
+                <target>ACCEPT</target>
+                <application>APPFIREWALL</application>
+            </rule>
+            <rule>
+                <name>Firewall-lan-stb2-in-0</name>
+                <priority>3001</priority>
+                <src>wan</src>
+                <dest>lan</dest>
+                <proto>tcp</proto>
+                <dest-port>27164:27166</dest-port>
+                <target>ACCEPT</target>
+                <application>APPFIREWALL</application>
+            </rule>
+            <rule>
+                <name>Firewall-lan-stb3-in-0</name>
+                <priority>3001</priority>
+                <src>wan</src>
+                <dest>lan</dest>
+                <proto>tcp</proto>
+                <dest-port>27167:27169</dest-port>
+                <target>ACCEPT</target>
+                <application>APPFIREWALL</application>
+            </rule>
+            <rule>
+                <name>MC-DNSMD</name>
+                <priority>2700</priority>
+                <src>lan</src>
+                <dest>lan</dest>
+                <proto>udp</proto>
+                <target>ACCEPT</target>
+                <dest-ip>239.255.255.251</dest-ip>
+                <application>MULTICAST</application>
+            </rule>
+            <rule>
+                <name>MC-LLMNR</name>
+                <priority>2700</priority>
+                <src>lan</src>
+                <dest>lan</dest>
+                <proto>udp</proto>
+                <target>ACCEPT</target>
+                <dest-ip>224.0.0.252</dest-ip>
+                <application>MULTICAST</application>
+            </rule>
+            <rule>
+                <name>MC-MDNS</name>
+                <priority>2700</priority>
+                <src>lan</src>
+                <dest>lan</dest>
+                <proto>udp</proto>
+                <target>ACCEPT</target>
+                <dest-ip>224.0.0.251</dest-ip>
+                <application>MULTICAST</application>
+            </rule>
+            <rule>
+                <name>MC-SSDP</name>
+                <priority>2700</priority>
+                <src>lan</src>
+                <dest>lan</dest>
+                <proto>udp</proto>
+                <target>ACCEPT</target>
+                <dest-ip>239.255.255.250</dest-ip>
+                <application>MULTICAST</application>
+            </rule>
+            <rule>
+                <name>MC-SSDP-L2W</name>
+                <priority>2700</priority>
+                <src>lan</src>
+                <dest>wan</dest>
+                <proto>udp</proto>
+                <target>DROP</target>
+                <dest-ip>239.255.255.250</dest-ip>
+                <application>MULTICAST</application>
+            </rule>
+            <rule>
+                <name>arpspoof-drop-lan</name>
+                <priority>50</priority>
+                <src>lan</src>
+                <dest>lan</dest>
+                <proto>icmp</proto>
+                <target>DROP</target>
+                <family>ipv6</family>
+                <icmp-type>neighbour-advertisement</icmp-type>
+                <extra>-m string --from 40 --hex-string |fe80000000000000e66cd1fffec6e35b| --algo bm</extra>
+                <application>arpspoof</application>
+            </rule>
+            <blacklist>
+                <admin>0</admin>
+            </blacklist>
+        </firewall>
+        <dropbear>
+            <id>1</id>
+            <admin>1</admin>
+            <password-auth>1</password-auth>
+            <port>30007</port>
+            <root-password-auth>1</root-password-auth>
+            <root-login>1</root-login>
+            <ssh-keep-alive>300</ssh-keep-alive>
+            <idle-timeout>600</idle-timeout>
+        </dropbear>
+        <upnp>
+            <config>
+                <download>1024</download>
+                <enable-natpmp>1</enable-natpmp>
+                <enable-upnp>1</enable-upnp>
+                <internal-iface>lan</internal-iface>
+                <log-output>0</log-output>
+                <port>5000</port>
+                <secure-mode>1</secure-mode>
+                <upload>512</upload>
+                <upnp-lease-file>/var/upnp.leases</upnp-lease-file>
+                <system-uptime>1</system-uptime>
+                <uuid>nocli</uuid>
+            </config>
+            <perm-rule>
+                <name>Default_Allow</name>
+                <priority>8000</priority>
+                <action>allow</action>
+                <ext-ports>1024-59999</ext-ports>
+                <int-addr>0.0.0.0/0</int-addr>
+                <int-ports>1024-65535</int-ports>
+            </perm-rule>
+            <perm-rule>
+                <name>Default_Deny</name>
+                <priority>9000</priority>
+                <action>deny</action>
+                <ext-ports>0-65535</ext-ports>
+                <int-addr>0.0.0.0/0</int-addr>
+                <int-ports>0-65535</int-ports>
+            </perm-rule>
+            <perm-rule>
+                <name>Reserved_Ports_Deny</name>
+                <priority>1000</priority>
+                <action>deny</action>
+                <ext-ports>60000-65535</ext-ports>
+                <int-addr>0.0.0.0/0</int-addr>
+                <int-ports>0-65535</int-ports>
+            </perm-rule>
+            <perm-rule>
+                <name>Reserved_Remote_HTTPS_Ports</name>
+                <priority>1000</priority>
+                <action>deny</action>
+                <ext-ports>8080</ext-ports>
+                <int-addr>0.0.0.0/0</int-addr>
+                <int-ports>0-65535</int-ports>
+            </perm-rule>
+            <perm-rule>
+                <name>Reserved_Remote_SSH_Ports</name>
+                <priority>1000</priority>
+                <action>deny</action>
+                <ext-ports>30005-30007</ext-ports>
+                <int-addr>0.0.0.0/0</int-addr>
+                <int-ports>0-65535</int-ports>
+            </perm-rule>
+        </upnp>
+        <ddns>
+            <global>
+                <dateformat>%F %R</dateformat>
+                <rundir>/var/run/ddns</rundir>
+                <logdir>/var/log/ddns</logdir>
+                <loglines>250</loglines>
+                <upd-privateip>0</upd-privateip>
+            </global>
+        </ddns>
+        <thermal>
+            <sensor>
+                <name>A53_MHM</name>
+                <admin>1</admin>
+                <low-alarm>-273</low-alarm>
+                <high-alarm>200</high-alarm>
+                <polling-interval>60</polling-interval>
+            </sensor>
+            <sensor>
+                <name>LPASS_QDSP6</name>
+                <admin>1</admin>
+                <low-alarm>-273</low-alarm>
+                <high-alarm>200</high-alarm>
+                <polling-interval>60</polling-interval>
+            </sensor>
+            <sensor>
+                <name>NSS_UBI32_0</name>
+                <admin>1</admin>
+                <low-alarm>-273</low-alarm>
+                <high-alarm>200</high-alarm>
+                <polling-interval>60</polling-interval>
+            </sensor>
+            <sensor>
+                <name>NSS_top</name>
+                <admin>1</admin>
+                <low-alarm>-273</low-alarm>
+                <high-alarm>200</high-alarm>
+                <polling-interval>60</polling-interval>
+            </sensor>
+            <sensor>
+                <name>WCSS_PHYA_0</name>
+                <admin>1</admin>
+                <low-alarm>-273</low-alarm>
+                <high-alarm>200</high-alarm>
+                <polling-interval>60</polling-interval>
+            </sensor>
+            <sensor>
+                <name>WCSS_PHYA_1</name>
+                <admin>1</admin>
+                <low-alarm>-273</low-alarm>
+                <high-alarm>200</high-alarm>
+                <polling-interval>60</polling-interval>
+            </sensor>
+            <sensor>
+                <name>WiFi0</name>
+                <admin>1</admin>
+                <low-alarm>-273</low-alarm>
+                <high-alarm>200</high-alarm>
+                <polling-interval>60</polling-interval>
+            </sensor>
+            <sensor>
+                <name>WiFi1</name>
+                <admin>1</admin>
+                <low-alarm>-273</low-alarm>
+                <high-alarm>200</high-alarm>
+                <polling-interval>60</polling-interval>
+            </sensor>
+            <sensor>
+                <name>top</name>
+                <admin>1</admin>
+                <low-alarm>-273</low-alarm>
+                <high-alarm>200</high-alarm>
+                <polling-interval>60</polling-interval>
+            </sensor>
+        </thermal>
+        <led>
+            <led-admin>1</led-admin>
+            <brightness>100</brightness>
+            <brightness-supported>1</brightness-supported>
+        </led>
+        <access>
+            <user-interface>
+                <admin-credentials-required>1</admin-credentials-required>
+                <admin>1</admin>
+                <port>8080</port>
+                <protocol>http</protocol>
+                <whitelist>0</whitelist>
+            </user-interface>
+            <user>
+                <type>admin</type>
+                <admin>1</admin>
+                <remote-admin>0</remote-admin>
+                <name>admin</name>
+                <password>NDQ0MTEzNTM1ZjI5YTc3YzMxYjkyNzhhNjE5NDUzMmU=</password>
+            </user>
+            <user>
+                <type>support</type>
+                <admin>1</admin>
+                <remote-admin>0</remote-admin>
+                <name>support</name>
+                <password>NDQ0MTEzNTM1ZjI5YTc3YzI1OTdhMjY4MDg0NjM2NDIzODMyNDQyZjA1MDVhYWE0</password>
+            </user>
+            <acl>
+                <acl-mg>
+                    <sipacl>0</sipacl>
+                    <sipacl-owner>ewi</sipacl-owner>
+                    <remoteacl>0</remoteacl>
+                    <remoteacl-owner>ewi</remoteacl-owner>
+                    <tr69acl>0</tr69acl>
+                    <tr69acl-owner>ewi</tr69acl-owner>
+                </acl-mg>
+            </acl>
+        </access>
+        <autodetect>
+            <pppoe-username>cxnk_user</pppoe-username>
+            <pppoe-password>OGMzODIzMGZmMDBiZjRkNTVmMjhlMWQzM2IyMjAzY2I=</pppoe-password>
+        </autodetect>
+        <tr69>
+            <server>
+                <name>main</name>
+                <admin>1</admin>
+                <url>https://gcs6.calix.com:8443</url>
+                <username>000631-ENT-CXNK01BCA8D2</username>
+                <password>NGNjOTg5Mjk3N2Y3NTcyZGI2YzJkYWFiNGYyMjljNTU5MzI0ZDgxZjNhYjM1ZTY2</password>
+                <inform>1</inform>
+                <interval>86400</interval>
+                <interface>wan</interface>
+                <option-admin>1</option-admin>
+                <ip-version>unspecified</ip-version>
+            </server>
+            <server>
+                <name>supp</name>
+                <admin>0</admin>
+                <url
+                />
+                <username
+                />
+                <password
+                />
+                <inform>0</inform>
+                <interval>86400</interval>
+                <interface>wan</interface>
+                <option-admin>1</option-admin>
+            </server>
+        </tr69>
+        <tr369>
+            <enable>0</enable>
+            <dhcp-opt-enable>0</dhcp-opt-enable>
+            <prefer-v6>0</prefer-v6>
+            <fqdn
+            />
+            <pv-code
+            />
+            <retry-min-intval>5</retry-min-intval>
+            <retry-intval-multi>2000</retry-intval-multi>
+            <controller-eid>proto::Controller_of_calix_ont_sn</controller-eid>
+            <mqtt-ver>5.0</mqtt-ver>
+            <url>
+                <schema>stomp</schema>
+                <host>nanx-usp.calix.local</host>
+                <port>61613</port>
+                <username>tr369</username>
+                <password>YjAwNGNmM2E1NDljMzdhNjM0MDZmZTVkOGUxY2NiNGY=</password>
+                <resource>/queue/Controller_of_calix_ont_sn</resource>
+            </url>
+        </tr369>
+        <video>
+            <igmp-profile>
+                <id>0</id>
+                <version>v3</version>
+                <query-interval>125</query-interval>
+                <query-response-interval>200</query-response-interval>
+                <last-member-query-interval>2</last-member-query-interval>
+                <robustness-value>2</robustness-value>
+                <max-groups>128</max-groups>
+                <max-sources>10</max-sources>
+                <max-members>25</max-members>
+                <fast-leave>1</fast-leave>
+                <lan-to-lan>1</lan-to-lan>
+                <snooping-mode>blocking</snooping-mode>
+            </igmp-profile>
+        </video>
+        <quick-start>
+            <admin>1</admin>
+            <language>english</language>
+            <pppoe-username
+            />
+            <pppoe-password
+            />
+        </quick-start>
+        <captive-portal
+        />
+        <qos>
+            <global>
+                <admin>1</admin>
+            </global>
+            <interface>
+                <name>eth0</name>
+                <classgroup>default_cg</classgroup>
+            </interface>
+            <interface>
+                <name>eth1</name>
+                <classgroup>default_cg</classgroup>
+            </interface>
+            <classgroup>
+                <name>default_cg</name>
+                <classes>cpu high medium low be</classes>
+                <default>be</default>
+            </classgroup>
+            <class>
+                <name>be</name>
+                <len>6400</len>
+                <sched>sp</sched>
+                <priority>5</priority>
+                <drop>dt</drop>
+            </class>
+            <class>
+                <name>cpu</name>
+                <len>6400</len>
+                <sched>sp</sched>
+                <priority>1</priority>
+                <drop>dt</drop>
+            </class>
+            <class>
+                <name>high</name>
+                <len>6400</len>
+                <sched>sp</sched>
+                <priority>2</priority>
+                <drop>dt</drop>
+            </class>
+            <class>
+                <name>low</name>
+                <len>6400</len>
+                <sched>sp</sched>
+                <priority>4</priority>
+                <drop>dt</drop>
+            </class>
+            <class>
+                <name>medium</name>
+                <len>6400</len>
+                <sched>sp</sched>
+                <priority>3</priority>
+                <drop>dt</drop>
+            </class>
+        </qos>
+        <arp>
+            <arp-spoofing>
+                <admin>0</admin>
+            </arp-spoofing>
+        </arp>
+        <spidcfg>
+            <spid
+            />
+            <overwritable>1</overwritable>
+        </spidcfg>
+        <network-monitoring>
+            <web-logging>
+                <admin>0</admin>
+                <limit>80</limit>
+                <path>/var/web-activity-log</path>
+            </web-logging>
+        </network-monitoring>
+        <hotspot>
+            <services>
+                <passpoint>
+                    <admin>0</admin>
+                </passpoint>
+                <eduroam>
+                    <admin>0</admin>
+                </eduroam>
+                <smallbiziq>
+                    <admin>0</admin>
+                </smallbiziq>
+            </services>
+        </hotspot>
+        <ns>
+            <traffic-report-interval>15</traffic-report-interval>
+            <dpi-admin>1</dpi-admin>
+        </ns>
+        <aemgr>
+            <snmpcfg>
+                <ro-community>public</ro-community>
+                <rw-community
+                />
+            </snmpcfg>
+            <aemgrwan>
+                <bound-ifname>wan_85</bound-ifname>
+            </aemgrwan>
+        </aemgr>
+        <analytics>
+            <detools>
+                <admin>0</admin>
+            </detools>
+        </analytics>
+        <continuity>
+            <interval>600</interval>
+        </continuity>
+        <syssec>
+            <audit>
+                <admin>1</admin>
+            </audit>
+        </syssec>
+    </rg>
+    <power-mgmt>
+        <admin>0</admin>
+    </power-mgmt>
+    <voice-svc>
+        <capabilities
+        />
+    </voice-svc>
+    <smb>
+        <wiredpos>
+            <admin>0</admin>
+        </wiredpos>
+        <vlan-preservation>
+            <admin>0</admin>
+        </vlan-preservation>
+    </smb>
+    <device>
+        <mode>rg</mode>
+        <role>unknown</role>
+        <backhaul>unknown</backhaul>
+    </device>
+    <iot>
+        <zigbee-channel>0</zigbee-channel>
+    </iot>
+    <l2
+    />
+</config>
+============ uci config ============
+
+arp.@arp_spoofing[0]=arp_spoofing
+arp.@arp_spoofing[0].admin='0'
+ddns.global=ddns
+ddns.global.ddns_dateformat='%F %R'
+ddns.global.ddns_rundir='/var/run/ddns'
+ddns.global.ddns_logdir='/var/log/ddns'
+ddns.global.ddns_loglines='250'
+ddns.global.upd_privateip='0'
+dhcp.@dnsmasq[0]=dnsmasq
+dhcp.@dnsmasq[0].domainneeded='1'
+dhcp.@dnsmasq[0].boguspriv='1'
+dhcp.@dnsmasq[0].filterwin2k='0'
+dhcp.@dnsmasq[0].localise_queries='1'
+dhcp.@dnsmasq[0].rebind_protection='0'
+dhcp.@dnsmasq[0].rebind_localhost='1'
+dhcp.@dnsmasq[0].local='/home.local/'
+dhcp.@dnsmasq[0].domain='home.local'
+dhcp.@dnsmasq[0].expandhosts='1'
+dhcp.@dnsmasq[0].nonegcache='0'
+dhcp.@dnsmasq[0].authoritative='1'
+dhcp.@dnsmasq[0].readethers='1'
+dhcp.@dnsmasq[0].leasefile='/calix/dhcp.leases'
+dhcp.@dnsmasq[0].resolvfile='/tmp/resolv.conf.auto'
+dhcp.@dnsmasq[0].localservice='1'
+dhcp.@dnsmasq[0].scriptonrenewal='1'
+dhcp.@dnsmasq[0].logasync='20'
+dhcp.lan=dhcp
+dhcp.lan.interface='lan'
+dhcp.lan.start='100'
+dhcp.lan.limit='150'
+dhcp.lan.leasetime='43200s'
+dhcp.lan.dhcpv6='server'
+dhcp.lan.ra='server'
+dhcp.lan.ra_management='1'
+dhcp.lan.dhcp_option='vi-encap:3561,4,"e46cd1"' 'vi-encap:3561,5,CXNK01BCA8D2' 'vi-encap:3561,6,GigaSpire:EXOSMESH'
+dhcp.wan=dhcp
+dhcp.wan.interface='wan'
+dhcp.wan.ignore='1'
+dhcp.odhcpd=odhcpd
+dhcp.odhcpd.maindhcp='0'
+dhcp.odhcpd.leasefile='/tmp/hosts/odhcpd'
+dhcp.odhcpd.leasetrigger='/usr/sbin/odhcpd-update'
+dropbear.@dropbear[0]=dropbear
+dropbear.@dropbear[0].PasswordAuth='1'
+dropbear.@dropbear[0].RootPasswordAuth='1'
+dropbear.@dropbear[0].Port='30007'
+dropbear.@dropbear[0].IdleTimeout='600'
+ecm.global=ecm
+ecm.global.acceleration_engine='auto'
+firewall.@defaults[0]=defaults
+firewall.@defaults[0].syn_flood='1'
+firewall.@defaults[0].synflood_burst='5'
+firewall.@defaults[0].input='ACCEPT'
+firewall.@defaults[0].output='ACCEPT'
+firewall.@defaults[0].forward='DROP'
+firewall.@alg[0]=alg
+firewall.@alg[0].sip='1'
+firewall.@zone[0]=zone
+firewall.@zone[0].name='lan'
+firewall.@zone[0].network='lan'
+firewall.@zone[0].input='DROP'
+firewall.@zone[0].output='ACCEPT'
+firewall.@zone[0].forward='ACCEPT'
+firewall.@zone[0].masq='0'
+firewall.@zone[0].mtu_fix='0'
+firewall.@zone[1]=zone
+firewall.@zone[1].name='wan'
+firewall.@zone[1].network='wan' 'wan6'
+firewall.@zone[1].input='DROP'
+firewall.@zone[1].output='ACCEPT'
+firewall.@zone[1].forward='ACCEPT'
+firewall.@zone[1].masq='1'
+firewall.@zone[1].mtu_fix='1'
+firewall.@zone[1].conntrack='1'
+firewall.@forwarding[0]=forwarding
+firewall.@forwarding[0].src='lan'
+firewall.@forwarding[0].dest='wan'
+firewall.@rule[0]=rule
+firewall.@rule[0].name='Drop-Lan-SSH-Request'
+firewall.@rule[0].src='lan'
+firewall.@rule[0].proto='tcp'
+firewall.@rule[0].dest_port='30007'
+firewall.@rule[0].target='DROP'
+firewall.@rule[1]=rule
+firewall.@rule[1].name='MC-DNSMD'
+firewall.@rule[1].src='lan'
+firewall.@rule[1].dest='lan'
+firewall.@rule[1].proto='udp'
+firewall.@rule[1].target='ACCEPT'
+firewall.@rule[1].dest_ip='239.255.255.251'
+firewall.@rule[2]=rule
+firewall.@rule[2].name='MC-LLMNR'
+firewall.@rule[2].src='lan'
+firewall.@rule[2].dest='lan'
+firewall.@rule[2].proto='udp'
+firewall.@rule[2].target='ACCEPT'
+firewall.@rule[2].dest_ip='224.0.0.252'
+firewall.@rule[3]=rule
+firewall.@rule[3].name='MC-MDNS'
+firewall.@rule[3].src='lan'
+firewall.@rule[3].dest='lan'
+firewall.@rule[3].proto='udp'
+firewall.@rule[3].target='ACCEPT'
+firewall.@rule[3].dest_ip='224.0.0.251'
+firewall.@rule[4]=rule
+firewall.@rule[4].name='MC-SSDP'
+firewall.@rule[4].src='lan'
+firewall.@rule[4].dest='lan'
+firewall.@rule[4].proto='udp'
+firewall.@rule[4].target='ACCEPT'
+firewall.@rule[4].dest_ip='239.255.255.250'
+firewall.@rule[5]=rule
+firewall.@rule[5].name='MC-SSDP-L2W'
+firewall.@rule[5].src='lan'
+firewall.@rule[5].dest='wan'
+firewall.@rule[5].proto='udp'
+firewall.@rule[5].target='DROP'
+firewall.@rule[5].dest_ip='239.255.255.250'
+firewall.@rule[6]=rule
+firewall.@rule[6].name='Firewall-StealthMode'
+firewall.@rule[6].src='wan'
+firewall.@rule[6].proto='icmp'
+firewall.@rule[6].icmp_type='echo-request'
+firewall.@rule[6].target='DROP'
+firewall.@rule[7]=rule
+firewall.@rule[7].name='Firewall-lan-dns-in-0'
+firewall.@rule[7].src='wan'
+firewall.@rule[7].dest='lan'
+firewall.@rule[7].proto='tcp'
+firewall.@rule[7].dest_port='53'
+firewall.@rule[7].target='ACCEPT'
+firewall.@rule[8]=rule
+firewall.@rule[8].name='Firewall-lan-dns-in-1'
+firewall.@rule[8].src='wan'
+firewall.@rule[8].dest='lan'
+firewall.@rule[8].proto='udp'
+firewall.@rule[8].dest_port='53'
+firewall.@rule[8].target='ACCEPT'
+firewall.@rule[9]=rule
+firewall.@rule[9].name='Firewall-lan-icmp1-in-0'
+firewall.@rule[9].src='wan'
+firewall.@rule[9].dest='lan'
+firewall.@rule[9].proto='icmp'
+firewall.@rule[9].icmp_type='echo-request'
+firewall.@rule[9].target='ACCEPT'
+firewall.@rule[10]=rule
+firewall.@rule[10].name='Firewall-lan-icmp2-in-0'
+firewall.@rule[10].src='wan'
+firewall.@rule[10].dest='lan'
+firewall.@rule[10].proto='icmp'
+firewall.@rule[10].icmp_type='echo-reply'
+firewall.@rule[10].target='ACCEPT'
+firewall.@rule[11]=rule
+firewall.@rule[11].name='Firewall-lan-icmp3-in-0'
+firewall.@rule[11].src='wan'
+firewall.@rule[11].dest='lan'
+firewall.@rule[11].proto='icmp'
+firewall.@rule[11].icmp_type='ttl-exceeded'
+firewall.@rule[11].target='ACCEPT'
+firewall.@rule[12]=rule
+firewall.@rule[12].name='Firewall-lan-icmp4-in-0'
+firewall.@rule[12].src='wan'
+firewall.@rule[12].dest='lan'
+firewall.@rule[12].proto='icmp'
+firewall.@rule[12].icmp_type='ttl-zero-during-transit'
+firewall.@rule[12].target='ACCEPT'
+firewall.@rule[13]=rule
+firewall.@rule[13].name='Firewall-lan-sip-in-0'
+firewall.@rule[13].src='wan'
+firewall.@rule[13].dest='lan'
+firewall.@rule[13].proto='tcpudp'
+firewall.@rule[13].dest_port='5060'
+firewall.@rule[13].target='ACCEPT'
+firewall.@rule[14]=rule
+firewall.@rule[14].name='Firewall-lan-sip-in-1'
+firewall.@rule[14].src='wan'
+firewall.@rule[14].dest='lan'
+firewall.@rule[14].proto='tcpudp'
+firewall.@rule[14].dest_port='5063'
+firewall.@rule[14].target='ACCEPT'
+firewall.@rule[15]=rule
+firewall.@rule[15].name='Firewall-lan-stb1-in-0'
+firewall.@rule[15].src='wan'
+firewall.@rule[15].dest='lan'
+firewall.@rule[15].proto='tcp'
+firewall.@rule[15].dest_port='27161:27163'
+firewall.@rule[15].target='ACCEPT'
+firewall.@rule[16]=rule
+firewall.@rule[16].name='Firewall-lan-stb2-in-0'
+firewall.@rule[16].src='wan'
+firewall.@rule[16].dest='lan'
+firewall.@rule[16].proto='tcp'
+firewall.@rule[16].dest_port='27164:27166'
+firewall.@rule[16].target='ACCEPT'
+firewall.@rule[17]=rule
+firewall.@rule[17].name='Firewall-lan-stb3-in-0'
+firewall.@rule[17].src='wan'
+firewall.@rule[17].dest='lan'
+firewall.@rule[17].proto='tcp'
+firewall.@rule[17].dest_port='27167:27169'
+firewall.@rule[17].target='ACCEPT'
+firewall.@rule[18]=rule
+firewall.@rule[18].name='Allow-TR069-Client'
+firewall.@rule[18].src='wan'
+firewall.@rule[18].proto='tcp'
+firewall.@rule[18].dest_port='60002'
+firewall.@rule[18].target='ACCEPT'
+firewall.@rule[19]=rule
+firewall.@rule[19].name='Allow-TR069-Client-Supp'
+firewall.@rule[19].src='wan'
+firewall.@rule[19].proto='tcp'
+firewall.@rule[19].dest_port='60012'
+firewall.@rule[19].target='ACCEPT'
+firewall.@rule[20]=rule
+firewall.@rule[20].name='Allow-TR069-STUN'
+firewall.@rule[20].src='wan'
+firewall.@rule[20].proto='udp'
+firewall.@rule[20].dest_port='60018'
+firewall.@rule[20].target='ACCEPT'
+firewall.@rule[20].family='ipv4'
+firewall.@rule[21]=rule
+firewall.@rule[21].name='Allow-TR069-STUN-Supp'
+firewall.@rule[21].src='wan'
+firewall.@rule[21].proto='udp'
+firewall.@rule[21].dest_port='60028'
+firewall.@rule[21].target='ACCEPT'
+firewall.@rule[21].family='ipv4'
+firewall.@rule[22]=rule
+firewall.@rule[22].name='Allow-DHCP-Renew'
+firewall.@rule[22].priority='2001'
+firewall.@rule[22].src='wan'
+firewall.@rule[22].proto='udp'
+firewall.@rule[22].dest_port='68'
+firewall.@rule[22].target='ACCEPT'
+firewall.@rule[22].family='ipv4'
+firewall.@rule[23]=rule
+firewall.@rule[23].name='Allow-DHCPv6'
+firewall.@rule[23].src='wan'
+firewall.@rule[23].proto='udp'
+firewall.@rule[23].dest_port='546'
+firewall.@rule[23].target='ACCEPT'
+firewall.@rule[23].family='ipv6'
+firewall.@rule[23].src_port='547'
+firewall.@rule[24]=rule
+firewall.@rule[24].name='Allow-ICMPv6-Input'
+firewall.@rule[24].src='wan'
+firewall.@rule[24].proto='icmp'
+firewall.@rule[24].icmp_type='bad-header' 'destination-unreachable' 'echo-reply' 'neighbour-advertisement' 'neighbour-solicitation' 'packet-too-big' 'router-advertisement' 'router-solicitation' 'time-exceeded' 'unknown-header-type'
+firewall.@rule[24].target='ACCEPT'
+firewall.@rule[24].family='ipv6'
+firewall.@rule[24].limit='1000/sec'
+firewall.@rule[25]=rule
+firewall.@rule[25].name='Anomalous-TCP-Attack'
+firewall.@rule[25].src='wan'
+firewall.@rule[25].proto='tcp'
+firewall.@rule[25].target='DROP'
+firewall.@rule[25].extra='--tcp-flags SYN,FIN SYN,FIN'
+firewall.@rule[26]=rule
+firewall.@rule[26].name='Noflag-TCP-Attack'
+firewall.@rule[26].src='wan'
+firewall.@rule[26].proto='tcp'
+firewall.@rule[26].target='DROP'
+firewall.@rule[26].extra='--tcp-flags ALL NONE'
+firewall.@rule[27]=rule
+firewall.@rule[27].name='XMAS-TCP-Attack'
+firewall.@rule[27].src='wan'
+firewall.@rule[27].proto='tcp'
+firewall.@rule[27].target='DROP'
+firewall.@rule[27].extra='--tcp-flags FIN,URG,PSH FIN,URG,PSH'
+firewall.@rule[28]=rule
+firewall.@rule[28].name='Allow-DHCP-Renew-lan'
+firewall.@rule[28].src='lan'
+firewall.@rule[28].proto='udp'
+firewall.@rule[28].dest_port='67'
+firewall.@rule[28].target='ACCEPT'
+firewall.@rule[28].family='ipv4'
+firewall.@rule[29]=rule
+firewall.@rule[29].name='Allow-DHCPv6-lan'
+firewall.@rule[29].src='lan'
+firewall.@rule[29].proto='udp'
+firewall.@rule[29].dest_port='547'
+firewall.@rule[29].target='ACCEPT'
+firewall.@rule[29].family='ipv6'
+firewall.@rule[29].src_port='546'
+firewall.@rule[30]=rule
+firewall.@rule[30].name='Allow-IGMP-lan'
+firewall.@rule[30].src='lan'
+firewall.@rule[30].proto='igmp'
+firewall.@rule[30].target='ACCEPT'
+firewall.@rule[31]=rule
+firewall.@rule[31].name='Allow-UPNP-5000-lan'
+firewall.@rule[31].src='lan'
+firewall.@rule[31].proto='tcp'
+firewall.@rule[31].dest_port='5000'
+firewall.@rule[31].target='ACCEPT'
+firewall.@rule[32]=rule
+firewall.@rule[32].name='Allow-UPNP-5351-lan'
+firewall.@rule[32].src='lan'
+firewall.@rule[32].proto='udp'
+firewall.@rule[32].dest_port='5351'
+firewall.@rule[32].target='ACCEPT'
+firewall.@rule[33]=rule
+firewall.@rule[33].name='Allow-EASY-lan'
+firewall.@rule[33].src='lan'
+firewall.@rule[33].proto='tcp'
+firewall.@rule[33].dest_port='19950'
+firewall.@rule[33].target='ACCEPT'
+firewall.@rule[34]=rule
+firewall.@rule[34].name='Allow-DNS-lan'
+firewall.@rule[34].src='lan'
+firewall.@rule[34].dest_port='53'
+firewall.@rule[34].target='ACCEPT'
+firewall.@rule[35]=rule
+firewall.@rule[35].name='Allow-HTTP-lan'
+firewall.@rule[35].src='lan'
+firewall.@rule[35].proto='tcp'
+firewall.@rule[35].dest_port='80'
+firewall.@rule[35].target='ACCEPT'
+firewall.@rule[36]=rule
+firewall.@rule[36].name='Allow-HTTPS-lan'
+firewall.@rule[36].src='lan'
+firewall.@rule[36].proto='tcp'
+firewall.@rule[36].dest_port='443'
+firewall.@rule[36].target='ACCEPT'
+firewall.@rule[37]=rule
+firewall.@rule[37].name='Allow-SSH-lan'
+firewall.@rule[37].src='lan'
+firewall.@rule[37].proto='tcp'
+firewall.@rule[37].dest_port='30007'
+firewall.@rule[37].target='ACCEPT'
+firewall.@rule[38]=rule
+firewall.@rule[38].name='Firewall-StealthMode-lan'
+firewall.@rule[38].src='lan'
+firewall.@rule[38].proto='icmp'
+firewall.@rule[38].target='ACCEPT'
+firewall.@rule[38].icmp_type='echo-request'
+firewall.@rule[39]=rule
+firewall.@rule[39].name='Allow-ICMPv6-Input-lan'
+firewall.@rule[39].src='lan'
+firewall.@rule[39].proto='icmp'
+firewall.@rule[39].icmp_type='bad-header' 'destination-unreachable' 'echo-reply' 'neighbour-advertisement' 'neighbour-solicitation' 'packet-too-big' 'router-advertisement' 'router-solicitation' 'time-exceeded' 'unknown-header-type'
+firewall.@rule[39].target='ACCEPT'
+firewall.@rule[39].family='ipv6'
+firewall.@rule[39].limit='1000/sec'
+firewall.@rule[40]=rule
+firewall.@rule[40].name='Allow-MDNS-lan'
+firewall.@rule[40].src='lan'
+firewall.@rule[40].proto='udp'
+firewall.@rule[40].dest_port='5353'
+firewall.@rule[40].target='ACCEPT'
+firewall.@rule[40].family='ipv4'
+firewall.@rule[41]=rule
+firewall.@rule[41].name='Allow-SSDP-lan'
+firewall.@rule[41].src='lan'
+firewall.@rule[41].proto='udp'
+firewall.@rule[41].dest_port='1900'
+firewall.@rule[41].target='ACCEPT'
+firewall.@rule[41].family='ipv4'
+firewall.@rule[42]=rule
+firewall.@rule[42].name='Allow-WSD-lan'
+firewall.@rule[42].src='lan'
+firewall.@rule[42].proto='udp'
+firewall.@rule[42].dest_port='3702'
+firewall.@rule[42].target='ACCEPT'
+firewall.@rule[42].role='rg'
+firewall.@rule[43]=rule
+firewall.@rule[43].name='Allow-QNAP-lan'
+firewall.@rule[43].src='lan'
+firewall.@rule[43].proto='udp'
+firewall.@rule[43].dest_port='8097'
+firewall.@rule[43].target='ACCEPT'
+firewall.@rule[43].family='ipv4'
+firewall.@rule[43].role='rg'
+firewall.@rule[44]=rule
+firewall.@rule[44].name='Allow-SYNOLOGY-1234-lan'
+firewall.@rule[44].src='lan'
+firewall.@rule[44].proto='udp'
+firewall.@rule[44].dest_port='1234'
+firewall.@rule[44].target='ACCEPT'
+firewall.@rule[44].family='ipv4'
+firewall.@rule[44].role='rg'
+firewall.@rule[45]=rule
+firewall.@rule[45].name='Allow-SYNOLOGY-9997-lan'
+firewall.@rule[45].src='lan'
+firewall.@rule[45].proto='udp'
+firewall.@rule[45].dest_port='9997'
+firewall.@rule[45].target='ACCEPT'
+firewall.@rule[45].family='ipv4'
+firewall.@rule[45].role='rg'
+firewall.@rule[46]=rule
+firewall.@rule[46].name='Allow-SYNOLOGY-9998-lan'
+firewall.@rule[46].src='lan'
+firewall.@rule[46].proto='udp'
+firewall.@rule[46].dest_port='9998'
+firewall.@rule[46].target='ACCEPT'
+firewall.@rule[46].family='ipv4'
+firewall.@rule[46].role='rg'
+firewall.@rule[47]=rule
+firewall.@rule[47].name='Allow-SYNOLOGY-9999-lan'
+firewall.@rule[47].src='lan'
+firewall.@rule[47].proto='udp'
+firewall.@rule[47].dest_port='9999'
+firewall.@rule[47].target='ACCEPT'
+firewall.@rule[47].family='ipv4'
+firewall.@rule[47].role='rg'
+firewall.@include[0]=include
+firewall.@include[0].path='/etc/firewall.user'
+firewall.@include[0].reload='1'
+firewall.@include[1]=include
+firewall.@include[1].path='/etc/firewall/firewall.multicast'
+firewall.miniupnpd=include
+firewall.miniupnpd.type='script'
+firewall.miniupnpd.path='/usr/share/miniupnpd/firewall.include'
+firewall.miniupnpd.family='any'
+firewall.miniupnpd.reload='1'
+fstab.@global[0]=global
+fstab.@global[0].anon_swap='0'
+fstab.@global[0].anon_mount='0'
+fstab.@global[0].auto_swap='1'
+fstab.@global[0].auto_mount='1'
+fstab.@global[0].delay_root='5'
+fstab.@global[0].check_fs='0'
+gpsd.core=gpsd
+gpsd.core.enabled='1'
+gpsd.core.device='/dev/ttyMSM1'
+gpsd.core.port='2947'
+gpsd.core.listen_globally='0'
+mcproxy.mcproxy=mcproxy
+mcproxy.mcproxy.disabled='1'
+mcproxy.mcproxy.respawn='1'
+mcproxy.mcproxy.protocol='IGMPv2'
+mcproxy.@instance[0]=instance
+mcproxy.@instance[0].disabled='1'
+mcsd.config=config
+mcsd.config.Enable='1'
+mcsd.config.SwitchInterface='auto'
+mcsd.config.SwitchLanVid='1'
+mosquitto.owrt=owrt
+mosquitto.owrt.use_uci='0'
+mosquitto.mosquitto=mosquitto
+netmon.config=web-logging
+netmon.config.admin='0'
+netmon.config.limit='80'
+netmon.config.path='/var/web-activity-log'
+network.loopback=interface
+network.loopback.ifname='lo'
+network.loopback.proto='static'
+network.loopback.ipaddr='127.0.0.1'
+network.loopback.netmask='255.0.0.0'
+network.globals=globals
+network.globals.ula_prefix='auto'
+network.lan=interface
+network.lan.ifname='eth0 clxdmy'
+network.lan.type='bridge'
+network.lan.proto='static'
+network.lan.macaddr='e4:6c:d1:c6:e3:5b'
+network.lan.stp='1'
+network.lan.ipaddr='192.168.1.1'
+network.lan.netmask='255.255.255.0'
+network.lan.ip6assign='64'
+network.wan=interface
+network.wan.ifname='eth1'
+network.wan.proto='dhcp'
+network.wan.peerdns='1'
+network.wan.defaultroute='1'
+network.wan.vendorid='GS2029E.ONT.dslforum.org'
+network.wan.reqopts='43 120 121 125'
+network.wan6=interface
+network.wan6.ifname='eth1'
+network.wan6.proto='dhcpv6'
+network.wan6.peerdns='1'
+network.wan6.defaultroute='1'
+network.wan6.reqopts='17'
+network.wan6.reqaddress='try'
+network.wan6.reqprefix='auto'
+network.@dscp_to_pbit[0]=dscp_to_pbit
+network.@dscp_to_pbit[0].table='0000000010101010202020203030303040404040500000506000000070000000'
+network.@device[0]=device
+network.@device[0].name='eth0'
+network.@device[0].type='Network device'
+network.@switch[0]=switch
+network.@switch[0].name='switch0'
+network.@switch_ext[0]=switch_ext
+network.@switch_ext[0].device='switch0'
+network.@switch_ext[0].name='CtrlpktRfdb'
+network.@switch_ext[0].profile_id='0'
+network.@switch_ext[0].rfdb_macaddr='01-80-c2-00-00-00'
+network.@switch_ext[1]=switch_ext
+network.@switch_ext[1].device='switch0'
+network.@switch_ext[1].name='CtrlpktAppProfile'
+network.@switch_ext[1].port_bitmap='0x7e'
+network.@switch_ext[1].ethtype_profile_bitmap='0x0'
+network.@switch_ext[1].rfdb_profile_bitmap='0x1'
+network.@switch_ext[1].eapol_en='no'
+network.@switch_ext[1].pppoe_en='no'
+network.@switch_ext[1].igmp_en='no'
+network.@switch_ext[1].arp_request_en='no'
+network.@switch_ext[1].arp_reponse_en='no'
+network.@switch_ext[1].dhcp4_en='no'
+network.@switch_ext[1].dhcp6_en='no'
+network.@switch_ext[1].mld_en='no'
+network.@switch_ext[1].ip6ns_en='no'
+network.@switch_ext[1].ip6na_en='no'
+network.@switch_ext[1].ctrlpkt_profile_action='rdtcpu'
+network.@switch_ext[1].sourceguard_bypass='no'
+network.@switch_ext[1].l2filter_bypass='no'
+network.@switch_ext[1].ingress_stp_bypass='yes'
+network.@switch_ext[1].ingress_vlan_filter_bypass='no'
+nss.qca_nss_0=nss_firmware
+nss.qca_nss_1=nss_firmware
+nss.@general[0]=general
+nss.@general[0].enable_rps='1'
+opennds.@opennds[0]=opennds
+opennds.@opennds[0].service_type='patron'
+opennds.@opennds[0].enabled='0'
+opennds.@opennds[0].network_type='16'
+opennds.@opennds[0].gatewayinterface='br-wlan_guest_3'
+opennds.@opennds[0].sessiontimeout='43200'
+opennds.@opennds[0].hidden_fields_bitmap='0'
+opennds.@opennds[0].fas_custom_parameters_list=','
+opennds.@opennds[0].fas_custom_images_list=','
+opennds.@opennds[0].fas_custom_files_list=''
+opennds.@opennds[0].users_to_router='allow tcp port 53' 'allow udp port 53' 'allow udp port 67'
+opennds.@opennds[1]=opennds
+opennds.@opennds[1].service_type='freewall'
+opennds.@opennds[1].enabled='0'
+opennds.@opennds[1].network_type='19'
+opennds.@opennds[1].gatewayinterface='invalid'
+opennds.@opennds[1].sessiontimeout='120'
+opennds.@opennds[1].profile_acquisition_duration='5'
+opennds.@opennds[1].hidden_fields_bitmap='0'
+opennds.@opennds[1].fas_custom_parameters_list=','
+opennds.@opennds[1].fas_custom_images_list=','
+opennds.@opennds[1].fas_custom_files_list=''
+opennds.@opennds[1].users_to_router='allow tcp port 53' 'allow udp port 53' 'allow udp port 67'
+opennds.@opennds[2]=opennds
+opennds.@opennds[2].service_type='visitor'
+opennds.@opennds[2].enabled='0'
+opennds.@opennds[2].network_type='22'
+opennds.@opennds[2].gatewayinterface='invalid'
+opennds.@opennds[2].sessiontimeout='43200'
+opennds.@opennds[2].hidden_fields_bitmap='0'
+opennds.@opennds[2].fas_custom_parameters_list=','
+opennds.@opennds[2].fas_custom_images_list=','
+opennds.@opennds[2].fas_custom_files_list=''
+opennds.@opennds[2].users_to_router='allow tcp port 53' 'allow udp port 53' 'allow udp port 67'
+openvswitch.ovs=ovs
+openvswitch.ovs.disabled='1'
+openvswitch.north=ovn_northd
+openvswitch.north.disabled='1'
+openvswitch.controller=ovn_controller
+openvswitch.controller.disabled='1'
+qcacfg80211.config=qcacfg80211
+qcacfg80211.config.enable='1'
+qos.@global[0]=global
+qos.@global[0].enable='1'
+qos.eth0=interface
+qos.eth0.classgroup='default_cg'
+qos.eth1=interface
+qos.eth1.classgroup='default_cg'
+qos.default_cg=classgroup
+qos.default_cg.classes='cpu high medium low be'
+qos.default_cg.default='be'
+qos.cpu=class
+qos.cpu.len='6400'
+qos.cpu.sched='sp'
+qos.cpu.priority='1'
+qos.cpu.drop='dt'
+qos.high=class
+qos.high.len='6400'
+qos.high.sched='sp'
+qos.high.priority='2'
+qos.high.drop='dt'
+qos.medium=class
+qos.medium.len='6400'
+qos.medium.sched='sp'
+qos.medium.priority='3'
+qos.medium.drop='dt'
+qos.low=class
+qos.low.len='6400'
+qos.low.sched='sp'
+qos.low.priority='4'
+qos.low.drop='dt'
+qos.be=class
+qos.be.len='6400'
+qos.be.sched='sp'
+qos.be.priority='5'
+qos.be.drop='dt'
+rstp.global=rstp
+rstp.global.enable='0'
+rstp.global.autoMode='1'
+skb_recycler.@skb[0]=skb
+skb_recycler.@skb[0].max_skbs='1024'
+skb_recycler.@skb[0].max_spare_skbs='256'
+socat.http=socat
+socat.http.enable='0'
+socat.http.SocatOptions='-d -d TCP6-LISTEN:8000,fork TCP4:192.168.1.20:80'
+ssid-steering.global=ssid-steering
+ssid-steering.global.enable='0'
+ssid-steering.global.private_vaps='ath0'
+ssid-steering.global.public_vaps='ath1'
+sysstat.sysstat=sysstat
+sysstat.sysstat.log_history='7'
+sysstat.sysstat.compressafter='10'
+sysstat.sysstat.sa_dir='/var/log/sysstat'
+sysstat.sysstat.zip='xz'
+sysstat.sysstat.enabled='true'
+system.@system[0]=system
+system.@system[0].hostname='router'
+system.@system[0].ttylogin='0'
+system.@system[0].zonename='America/Chicago'
+system.@system[0].timezone='CST6CDT,M3.2.0,M11.1.0'
+system.@system[0].log_proto='udp'
+system.@system[0].conloglevel='4'
+system.@system[0].cronloglevel='5'
+system.@system[0].klogconloglevel='4'
+system.@system[0].log_file='/var/log/messages'
+system.@system[0].log_size='4000'
+system.ntp=timeserver
+system.ntp.server='0.openwrt.pool.ntp.org' '1.openwrt.pool.ntp.org' '2.openwrt.pool.ntp.org' '3.openwrt.pool.ntp.org'
+system.ntp.enabled='1'
+thermal.config=thermal
+thermal.config.Enabled='1'
+ubootenv.@ubootenv[0]=ubootenv
+ubootenv.@ubootenv[0].dev='/dev/mtd12'
+ubootenv.@ubootenv[0].offset='0x0'
+ubootenv.@ubootenv[0].envsize='0x40000'
+ubootenv.@ubootenv[0].secsize='0x00020000'
+ubootenv.@ubootenv[0].numsec='0x2'
+uhttpd.main=uhttpd
+uhttpd.main.listen_http='169.254.2.1:19950'
+uhttpd.main.listen_https='169.254.2.1:19950'
+uhttpd.main.redirect_https='1'
+uhttpd.main.home='/tmp/exos-agent/uhttpd_home'
+uhttpd.main.max_requests='15'
+uhttpd.main.max_connections='100'
+uhttpd.main.cert='/etc/uhttpd.crt'
+uhttpd.main.key='/etc/uhttpd.key'
+uhttpd.main.script_timeout='60'
+uhttpd.main.network_timeout='30'
+uhttpd.main.http_keepalive='20'
+uhttpd.main.tcp_keepalive='1'
+uhttpd.defaults=cert
+uhttpd.defaults.days='730'
+uhttpd.defaults.key_type='ec'
+uhttpd.defaults.bits='2048'
+uhttpd.defaults.ec_curve='P-256'
+uhttpd.defaults.country='ZZ'
+uhttpd.defaults.state='Somewhere'
+uhttpd.defaults.location='Unknown'
+uhttpd.defaults.commonname='%D'
+upnpd.config=upnpd
+upnpd.config.enable_natpmp='1'
+upnpd.config.enable_upnp='1'
+upnpd.config.secure_mode='1'
+upnpd.config.log_output='0'
+upnpd.config.download='1024'
+upnpd.config.upload='512'
+upnpd.config.internal_iface='lan'
+upnpd.config.port='5000'
+upnpd.config.upnp_lease_file='/var/upnp.leases'
+upnpd.config.uuid='nocli'
+upnpd.Reserved_Ports_Deny=perm_rule
+upnpd.Reserved_Ports_Deny.action='deny'
+upnpd.Reserved_Ports_Deny.ext_ports='60000-65535'
+upnpd.Reserved_Ports_Deny.int_addr='0.0.0.0/0'
+upnpd.Reserved_Ports_Deny.int_ports='0-65535'
+upnpd.Reserved_Remote_HTTPS_Ports=perm_rule
+upnpd.Reserved_Remote_HTTPS_Ports.action='deny'
+upnpd.Reserved_Remote_HTTPS_Ports.ext_ports='8080'
+upnpd.Reserved_Remote_HTTPS_Ports.int_addr='0.0.0.0/0'
+upnpd.Reserved_Remote_HTTPS_Ports.int_ports='0-65535'
+upnpd.Reserved_Remote_SSH_Ports=perm_rule
+upnpd.Reserved_Remote_SSH_Ports.action='deny'
+upnpd.Reserved_Remote_SSH_Ports.ext_ports='30005-30007'
+upnpd.Reserved_Remote_SSH_Ports.int_addr='0.0.0.0/0'
+upnpd.Reserved_Remote_SSH_Ports.int_ports='0-65535'
+upnpd.Default_Allow=perm_rule
+upnpd.Default_Allow.action='allow'
+upnpd.Default_Allow.ext_ports='1024-59999'
+upnpd.Default_Allow.int_addr='0.0.0.0/0'
+upnpd.Default_Allow.int_ports='1024-65535'
+upnpd.Default_Deny=perm_rule
+upnpd.Default_Deny.action='deny'
+upnpd.Default_Deny.ext_ports='0-65535'
+upnpd.Default_Deny.int_addr='0.0.0.0/0'
+upnpd.Default_Deny.int_ports='0-65535'
+wireless.wifi0=wifi-device
+wireless.wifi0.type='qcawificfg80211'
+wireless.wifi0.macaddr='e4:6c:d1:c6:e3:5d'
+wireless.wifi0.disabled='0'
+wireless.wifi0.country='US'
+wireless.wifi0.channel='auto'
+wireless.wifi0.htmode='HT80'
+wireless.wifi0.txpower='29'
+wireless.wifi0.hwmode='11axa'
+wireless.wifi0.commitatf='0'
+wireless.wifi0.burst='1'
+wireless.wifi0.blockchannel='116,120,124,128,140,144,165'
+wireless.1_1=wifi-iface
+wireless.1_1.device='wifi0'
+wireless.1_1.network='lan'
+wireless.1_1.disabled='0'
+wireless.1_1.mode='ap'
+wireless.1_1.encryption='psk2+aes'
+wireless.1_1.sae='0'
+wireless.1_1.ieee80211w='0'
+wireless.1_1.key='b4bce7e2ad030187'
+wireless.1_1.ssid='CXNK01BCA8D2'
+wireless.1_1.macaddr='e4:6c:d1:c6:e3:5d'
+wireless.1_1.mu_mimo='0'
+wireless.1_1.mcastenhance='0'
+wireless.1_1.blockdfschan='1'
+wireless.1_1.ifname='ath0'
+wireless.1_1.wps_config='push_button' 'virtual_push_button' 'physical_push_button'
+wireless.1_1.wps_state='2'
+wireless.1_1.rrm='1'
+wireless.1_1.ind_repeater='1'
+wireless.1_1.nasid='E46CD1C6E35D'
+wireless.1_9=wifi-iface
+wireless.1_9.device='wifi0'
+wireless.1_9.network='lan'
+wireless.1_9.disabled='0'
+wireless.1_9.mode='ap'
+wireless.1_9.encryption='psk2+ccmp'
+wireless.1_9.sae='0'
+wireless.1_9.ieee80211w='0'
+wireless.1_9.key='b4bce7e2ad030187'
+wireless.1_9.ssid='Calix-5G-backhaulBCA8D2'
+wireless.1_9.macaddr='06:6c:d1:c6:e3:5d'
+wireless.1_9.hidden='1'
+wireless.1_9.mu_mimo='0'
+wireless.1_9.mcastenhance='6'
+wireless.1_9.blockdfschan='1'
+wireless.1_9.ifname='ath08'
+wireless.1_9.wps_config='push_button' 'virtual_push_button' 'physical_push_button'
+wireless.1_9.wps_state='2'
+wireless.1_9.wds='1'
+wireless.1_9.rrm='1'
+wireless.1_9.allow_vlan='1'
+wireless.1_9.ind_repeater='1'
+wireless.1_9.nasid='066CD1C6E35D'
+wireless.1_10=wifi-iface
+wireless.1_10.device='wifi0'
+wireless.1_10.network='lan'
+wireless.1_10.disabled='1'
+wireless.1_10.mode='sta'
+wireless.1_10.encryption='psk2+ccmp'
+wireless.1_10.sae='0'
+wireless.1_10.ieee80211w='0'
+wireless.1_10.key='b4bce7e2ad030187'
+wireless.1_10.ssid='Calix-5G-backhaul-staBCA8D2'
+wireless.1_10.macaddr='0a:6c:d1:c6:e3:5d'
+wireless.1_10.mu_mimo='0'
+wireless.1_10.mcastenhance='0'
+wireless.1_10.blockdfschan='1'
+wireless.1_10.ifname='ath09'
+wireless.1_10.wps_config='push_button' 'virtual_push_button' 'physical_push_button'
+wireless.1_10.wps_state='2'
+wireless.1_10.wds='1'
+wireless.1_10.rrm='1'
+wireless.1_10.allow_vlan='1'
+wireless.1_10.nasid='0A6CD1C6E35D'
+wireless.1_11=wifi-iface
+wireless.1_11.device='wifi0'
+wireless.1_11.disabled='0'
+wireless.1_11.mode='ap_smart_monitor'
+wireless.1_11.encryption='none'
+wireless.1_11.sae='0'
+wireless.1_11.ieee80211w='0'
+wireless.1_11.ssid='Mon-ApBCA8D2'
+wireless.1_11.macaddr='0e:6c:d1:c6:e3:5d'
+wireless.1_11.ifname='ath010'
+wireless.1_11.neighbourfilter='1'
+wireless.1_11.set_monrxfilter='1'
+wireless.1_11.nasid='0E6CD1C6E35D'
+wireless.wifi1=wifi-device
+wireless.wifi1.type='qcawificfg80211'
+wireless.wifi1.macaddr='e4:6c:d1:c6:e3:5c'
+wireless.wifi1.disabled='0'
+wireless.wifi1.country='US'
+wireless.wifi1.channel='auto'
+wireless.wifi1.htmode='HT20'
+wireless.wifi1.txpower='29'
+wireless.wifi1.hwmode='11axg'
+wireless.wifi1.commitatf='0'
+wireless.wifi1.burst='1'
+wireless.2_1=wifi-iface
+wireless.2_1.device='wifi1'
+wireless.2_1.network='lan'
+wireless.2_1.disabled='0'
+wireless.2_1.mode='ap'
+wireless.2_1.encryption='psk2+aes'
+wireless.2_1.sae='0'
+wireless.2_1.ieee80211w='0'
+wireless.2_1.key='b4bce7e2ad030187'
+wireless.2_1.ssid='CXNK01BCA8D2'
+wireless.2_1.macaddr='e4:6c:d1:c6:e3:5c'
+wireless.2_1.mcastenhance='0'
+wireless.2_1.ifname='ath1'
+wireless.2_1.wps_config='push_button' 'virtual_push_button' 'physical_push_button'
+wireless.2_1.wps_state='2'
+wireless.2_1.rrm='1'
+wireless.2_1.ind_repeater='1'
+wireless.2_1.nasid='E46CD1C6E35C'
+wireless.2_9=wifi-iface
+wireless.2_9.device='wifi1'
+wireless.2_9.disabled='0'
+wireless.2_9.mode='ap'
+wireless.2_9.encryption='psk2+ccmp'
+wireless.2_9.sae='0'
+wireless.2_9.ieee80211w='0'
+wireless.2_9.key='b4bce7e2ad030187'
+wireless.2_9.ssid='Calix-2G-backhaulBCA8D2'
+wireless.2_9.macaddr='06:6c:d1:c6:e3:5c'
+wireless.2_9.hidden='1'
+wireless.2_9.mcastenhance='6'
+wireless.2_9.ifname='ath18'
+wireless.2_9.wds='1'
+wireless.2_9.rrm='1'
+wireless.2_9.allow_vlan='1'
+wireless.2_9.ind_repeater='1'
+wireless.2_9.nasid='066CD1C6E35C'
+wireless.2_10=wifi-iface
+wireless.2_10.device='wifi1'
+wireless.2_10.disabled='0'
+wireless.2_10.mode='sta'
+wireless.2_10.encryption='psk2+ccmp'
+wireless.2_10.sae='0'
+wireless.2_10.ieee80211w='0'
+wireless.2_10.key='DtP22B3bNvfAqVjsMYaPs2uWFGwvmQhp'
+wireless.2_10.ssid='forget-this-network'
+wireless.2_10.macaddr='0a:6c:d1:c6:e3:5c'
+wireless.2_10.mcastenhance='0'
+wireless.2_10.ifname='ath19'
+wireless.2_10.wds='1'
+wireless.2_10.rrm='1'
+wireless.2_10.allow_vlan='1'
+wireless.2_10.nasid='0A6CD1C6E35C'
+wireless.2_11=wifi-iface
+wireless.2_11.device='wifi1'
+wireless.2_11.disabled='0'
+wireless.2_11.mode='ap_smart_monitor'
+wireless.2_11.encryption='none'
+wireless.2_11.sae='0'
+wireless.2_11.ieee80211w='0'
+wireless.2_11.ssid='Mon-ApBCA8D2'
+wireless.2_11.macaddr='0e:6c:d1:c6:e3:5c'
+wireless.2_11.ifname='ath110'
+wireless.2_11.neighbourfilter='1'
+wireless.2_11.set_monrxfilter='1'
+wireless.2_11.nasid='0E6CD1C6E35C'

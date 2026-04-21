@@ -1,0 +1,8 @@
+{
+	"LAN Config": [
+		{
+			"ifname":"br-lan",
+			"IP address":"192.168.1.1"
+		}
+	]
+}

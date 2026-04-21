@@ -1,0 +1,6 @@
+
+============ config check ============
+
+device mode=rg, role=unknown
+admin password is changed to 'NDQ0MTEzNTM1ZjI5YTc3YzMxYjkyNzhhNjE5NDUzMmU='
+support password is changed to 'NDQ0MTEzNTM1ZjI5YTc3YzI1OTdhMjY4MDg0NjM2NDIzODMyNDQyZjA1MDVhYWE0'

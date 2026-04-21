@@ -1,0 +1,38 @@
+[
+    {
+        "Interface": "eth0",
+        "MAC Address": "10:74:C5:B7:BE:74"
+    },
+    {
+        "Interface": "eth1",
+        "MAC Address": "10:74:C5:B7:BE:75"
+    },
+    {
+        "Interface": "eth2",
+        "MAC Address": "10:74:C5:B7:BE:76"
+    },
+    {
+        "Interface": "eth3",
+        "MAC Address": "10:74:C5:B7:BE:77"
+    },
+    {
+        "Interface": "eth4",
+        "MAC Address": "10:74:C5:B7:BE:78"
+    },
+    {
+        "Interface": "eth5",
+        "MAC Address": "10:74:C5:B7:BE:71"
+    },
+    {
+        "Interface": "wifi0",
+        "MAC Address": "10:74:C5:B7:BE:7A"
+    },
+    {
+        "Interface": "wifi1",
+        "MAC Address": "10:74:C5:B7:BE:79"
+    },
+    {
+        "Interface": "wifi2",
+        "MAC Address": "7E:74:C5:B7:BE:7B"
+    }
+]

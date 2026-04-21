@@ -1,0 +1,110 @@
+<style>
+    .connection-line {
+        height: 4px;
+        background: linear-gradient(90deg, #0dcaf0, #0d6efd, #0dcaf0);
+        background-size: 200% 100%;
+        animation: flowLine 1.5s linear infinite;
+        border-radius: 2px;
+        flex-grow: 1;
+        margin: 0 10px;
+    }
+
+    @keyframes flowLine {
+        0% { background-position: 0% 50%; opacity: 1; }
+        50% { background-position: 100% 50%; opacity: 0.5; }
+        100% { background-position: 0% 50%; opacity: 1; }
+    }
+
+    .icon-block {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        min-width: 100px;
+    }
+
+    .interface-list-container {
+        display: flex;
+        justify-content: center;
+        align-items: flex-start;
+        gap: 20px;
+    }
+
+    .interface-list {
+        font-size: 0.8rem;
+        color: #444;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+</style>
+
+<div class="card shadow mb-4">
+    <div class="card-header bg-dark text-white">
+        <h5 class="mb-0">End-to-End Network Status</h5>
+    </div>
+
+    <div class="card-body d-flex align-items-center justify-content-center flex-wrap text-center">
+
+        <!-- 👨‍💻 This Computer -->
+        <div class="icon-block">
+            <i class="fas fa-desktop fa-2x text-success"></i>
+            <h6 class="mt-2">This Computer</h6>
+            <span class="badge bg-success">{{ network_status.computer }}</span>
+        </div>
+
+        <div class="connection-line d-none d-md-block"></div>
+
+        <!-- 🛜 Router & Interfaces -->
+        {% set eth_list = network_interfaces.interfaces.eth if 'interfaces' in network_interfaces and 'eth' in network_interfaces.interfaces else [] %}
+        {% set wifi_list = network_interfaces.interfaces.wifi if 'interfaces' in network_interfaces and 'wifi' in network_interfaces.interfaces else [] %}
+
+        <div class="icon-block">
+            <div class="interface-list-container">
+
+                <!-- ETH -->
+                <div class="interface-list">
+                    <div class="fw-bold text-decoration-underline">ETH</div>
+                    {% for iface in eth_list %}
+                        <div>{{ iface }}</div>
+                    {% endfor %}
+                </div>
+
+                <!-- Router -->
+                <div class="text-center mx-2">
+                    <img src="{{ url_for('static', path='router_wifi.gif' if wifi_list|length > 0 else 'router_no_wifi.gif') }}"
+                         alt="Router Icon" width="50" height="50">
+                    <h6 class="mt-2">Router</h6>
+                    <span class="badge 
+                        {% if network_status.network.status == '1 issue' %}
+                            bg-warning text-dark
+                        {% elif network_status.network.status == 'OK' %}
+                            bg-success
+                        {% else %}
+                            bg-secondary
+                        {% endif %}
+                    ">
+                        {{ network_status.network.status }}
+                    </span>
+                </div>
+
+                <!-- WIFI -->
+                <div class="interface-list">
+                    <div class="fw-bold text-decoration-underline">WiFi</div>
+                    {% for iface in wifi_list %}
+                        <div>{{ iface }}</div>
+                    {% endfor %}
+                </div>
+            </div>
+        </div>
+
+        <div class="connection-line d-none d-md-block"></div>
+
+        <!-- 🌐 Internet -->
+        <div class="icon-block">
+            <i class="fas fa-globe fa-2x text-success"></i>
+            <h6 class="mt-2">Internet</h6>
+            <span class="badge bg-success">{{ network_status.internet }}</span>
+        </div>
+
+    </div>
+</div>

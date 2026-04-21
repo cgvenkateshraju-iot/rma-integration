@@ -1,0 +1,37 @@
+ssh pi@192.168.12.118
+
+
+pi@raspberrypi:~ $ sudo systemctl status usb-gadget.service
+● usb-gadget.service - USB Gadget Setup
+     Loaded: loaded (/etc/systemd/system/usb-gadget.service; enabled; vendor preset: enabled)
+     Active: active (exited) since Tue 2025-09-16 22:30:16 CDT; 1min 39s ago
+    Process: 362 ExecStart=/usr/local/bin/usb_gadget.sh (code=exited, status=0/SUCCESS)
+   Main PID: 362 (code=exited, status=0/SUCCESS)
+        CPU: 268ms
+
+
+
+pi@raspberrypi:~ $ sudo systemctl status log_collector.service
+● log_collector.service - USB Gadget Log Collector
+     Loaded: loaded (/etc/systemd/system/log_collector.service; enabled; vendor preset: enabled)
+     Active: active (running) since Tue 2025-09-16 22:30:16 CDT; 2min 28s ago
+   Main PID: 395 (log_collector.s)
+      Tasks: 2 (limit: 414)
+        CPU: 2.555s
+     CGroup: /system.slice/log_collector.service
+             ├─ 395 /bin/sh /usr/local/bin/log_collector.sh
+             └─1369 sleep 5
+
+
+pi@raspberrypi:~/router_logs $ ls -ltr 
+total 16
+drwxr-xr-x 2 pi pi 4096 Sep 16 22:15 662408073590
+drwxr-xr-x 2 pi pi 4096 Sep 16 22:20 632502030887
+drwxr-xr-x 2 pi pi 4096 Sep 16 22:23 632410033022
+drwxr-xr-x 2 pi pi 4096 Sep 16 22:28 702502012353
+
+
+
+SCP / tftp 
+- Clear the logs 
+

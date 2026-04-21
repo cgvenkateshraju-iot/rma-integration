@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>RMA Test Report</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <!-- CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+
+  <!-- JS libs -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+  <script src="https://html2canvas.hertzen.com/dist/html2canvas.min.js"></script>
+
+  <style>
+    .action-bar { gap: .5rem; }
+    .toast-like {
+      z-index: 99999;
+      position: fixed;
+      right: 12px;
+      top: 12px;
+      min-width: 260px;
+    }
+  </style>
+</head>
+
+<body class="bg-light">
+  <div class="container py-4">
+    <h1 class="mb-4 text-center text-primary">RMA Test Report</h1>
+
+    <!-- Actions -->
+    <div id="action-bar" class="d-flex action-bar mb-3">
+      <a href="/report/{{ zip_id }}" class="btn btn-sm btn-primary" target="_blank">
+        <i class="fa-solid fa-eye"></i> View
+      </a>
+
+      <button id="download-pdf" class="btn btn-sm btn-danger">
+        <i class="fa-regular fa-file-pdf me-1"></i> Export PDF
+      </button>
+
+      <a id="latest-inline-link" href="/report-pdf/latest/{{ zip_id }}" class="btn btn-sm btn-secondary" target="_blank">
+        <i class="fa-solid fa-clock-rotate-left"></i> Latest Saved PDF
+      </a>
+    </div>
+
+    <!-- Floating quick link to latest saved PDF (we'll hide this during capture too) -->
+    <a id="latest-floating-link"
+       class="btn btn-outline-secondary btn-sm"
+       style="position: fixed; top: 50px; right: 10px; z-index: 9999;"
+       href="/report-pdf/latest/{{ zip_id }}" target="_blank">
+      View Latest Saved PDF
+    </a>
+
+    <!-- ✅ File Status -->
+    <div class="mb-5">
+      <h2 class="text-success">File Status</h2>
+      {% include 'file_status.html' %}
+    </div>
+
+    <!-- ✅ Device Summary -->
+    <div>
+      <h2 class="text-info">Device Summary</h2>
+      {% include 'device_summary.html' %}
+    </div>
+
+    <!-- ✅ Summary Charts -->
+    <div>
+      <h2 class="text-info">Summary Charts</h2>
+      {% include 'summary_charts.html' %}
+    </div>
+
+    <!-- ✅ MAC Table -->
+    <div>
+      <h2 class="text-info"></h2>
+      {% include 'interfaces_mac_table.html' %}
+    </div>
+
+    <!-- ✅ Chipset Status -->
+    <div>
+      <h2 class="text-info">Chipset Status</h2>
+      {% include 'chip_status.html' %}
+    </div>
+
+    <!-- ✅ Device Info -->
+    <div>
+      <h2 class="text-info">Device + WAN Type Summary</h2>
+      {% include 'device_info.html' %}
+    </div>
+
+    <!-- ✅ Certificate Section -->
+    <h2 class="text-info">RMA Test Certificate</h2>
+    <div class="card shadow mb-3">
+      <div class="card-body text-center">
+        {% if certificate_flag %}
+          <span class="display-1 text-success">&#x1F3C5;</span>
+          <p class="mt-2 fw-bold text-success fs-3">PASS</p>
+        {% else %}
+          <span class="display-1 text-danger">&#x274C;</span>
+          <p class="mt-2 fw-bold text-danger fs-3">FAIL</p>
+        {% endif %}
+      </div>
+    </div>
+  </div>
+
+  <!-- ---- Page JS ---- -->
+  <script>
+    // Provided by the FastAPI view; used for upload auth and naming
+    const ZIP_ID = "{{ zip_id | e }}";
+    const CSRF   = "{{ csrf   | e }}";
+
+    function showToast(msg, kind = "success") {
+      const el = document.createElement("div");
+      el.className = `alert alert-${kind} toast-like`;
+      el.textContent = msg;
+      document.body.appendChild(el);
+      setTimeout(() => el.remove(), 3000);
+    }
+
+    function sleep(ms){ return new Promise(r => setTimeout(r, ms)); }
+
+    document.getElementById("download-pdf").addEventListener("click", async () => {
+      const btn = document.getElementById("download-pdf");
+      const actionBar = document.getElementById("action-bar");
+      const latestInline = document.getElementById("latest-inline-link");
+      const latestFloating = document.getElementById("latest-floating-link");
+
+      // Disable UI while working
+      const btnHtml = btn.innerHTML;
+      btn.disabled = true;
+      btn.innerHTML = '<span class="spinner-border spinner-border-sm me-1" role="status" aria-hidden="true"></span>Exporting…';
+
+      // Prepare zoom
+      const originalTransform = document.body.style.transform;
+      const originalWidth     = document.body.style.width;
+
+      // We'll add a small footer ONLY for capture (timestamp & zip)
+      let captureFooter;
+
+      try {
+        // Hide controls to keep them out of the PDF
+        actionBar.style.visibility = "hidden";
+        if (latestInline) latestInline.style.visibility = "hidden";
+        if (latestFloating) latestFloating.style.visibility = "hidden";
+
+        // Add a temporary footer for the capture with timestamp + zip id
+        captureFooter = document.createElement("div");
+        captureFooter.style.position = "fixed";
+        captureFooter.style.right = "12px";
+        captureFooter.style.bottom = "12px";
+        captureFooter.style.padding = "6px 10px";
+        captureFooter.style.background = "rgba(0,0,0,.65)";
+        captureFooter.style.color = "#fff";
+        captureFooter.style.fontSize = "12px";
+        captureFooter.style.borderRadius = "6px";
+        captureFooter.textContent = `Generated: ${new Date().toLocaleString()} • ZIP: ${ZIP_ID}`;
+        document.body.appendChild(captureFooter);
+
+        // Zoom out slightly for better fit
+        const scale = 0.75;
+        document.body.style.transform = `scale(${scale})`;
+        document.body.style.transformOrigin = "top left";
+        document.body.style.width = `${100 / scale}%`;
+        await sleep(300);
+
+        // Render page → canvas
+        const canvas = await html2canvas(document.body, {
+          scale: 2,
+          useCORS: true,
+          scrollY: -window.scrollY
+        });
+
+        // Build multi-page PDF
+        const { jsPDF } = window.jspdf;
+        const pdf = new jsPDF("p", "mm", "a4");
+        const imgData = canvas.toDataURL("image/png");
+
+        const pageWidth  = pdf.internal.pageSize.getWidth();
+        const pageHeight = pdf.internal.pageSize.getHeight();
+
+        const imgWidth  = pageWidth;
+        const imgHeight = (canvas.height * imgWidth) / canvas.width;
+
+        // Add first page
+        let heightLeft = imgHeight;
+        let position = 0;
+
+        pdf.addImage(imgData, "PNG", 0, position, imgWidth, imgHeight);
+        heightLeft -= pageHeight;
+
+        // Add remaining pages
+        while (heightLeft > 1) {
+          position -= pageHeight;       // shift image up for next slice
+          pdf.addPage();
+          pdf.addImage(imgData, "PNG", 0, position, imgWidth, imgHeight);
+          heightLeft -= pageHeight;
+        }
+
+        // Name with timestamp
+        const ts = new Date().toISOString().replace(/[:.]/g, "-");
+        const filename = `report_${ZIP_ID}_${ts}.pdf`;
+
+        // 1) Download locally
+        pdf.save(filename);
+
+        // 2) Upload same PDF to DB
+        const blob = pdf.output("blob"); // Blob of the exact same PDF
+        const fd = new FormData();
+        fd.append("zip_id", ZIP_ID);
+        fd.append("filename", filename);
+        fd.append("client_ts", new Date().toISOString());
+        fd.append("file", blob, filename);
+
+        const res = await fetch("/api/report-pdf", {
+          method: "POST",
+          headers: { "X-CSRF-Token": CSRF },
+          body: fd
+        });
+
+        const data = await res.json().catch(() => ({}));
+        if (!res.ok || !data.ok) {
+          console.error("Upload failed:", data);
+          showToast("⚠️ PDF exported, but upload failed.", "danger");
+        } else {
+          showToast("✅ PDF uploaded to database.", "success");
+        }
+      } catch (err) {
+        console.error(err);
+        showToast("❌ Export failed. See console.", "danger");
+      } finally {
+        // Remove the temporary footer
+        if (captureFooter && captureFooter.parentNode) {
+          captureFooter.parentNode.removeChild(captureFooter);
+        }
+
+        // Restore zoom & controls
+        document.body.style.transform = originalTransform;
+        document.body.style.width     = originalWidth;
+        actionBar.style.visibility = "";
+        if (latestInline) latestInline.style.visibility = "";
+        if (latestFloating) latestFloating.style.visibility = "";
+
+        // Re-enable button
+        btn.disabled = false;
+        btn.innerHTML = btnHtml;
+      }
+    });
+  </script>
+</body>
+</html>

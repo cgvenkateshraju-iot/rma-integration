@@ -1,0 +1,38 @@
+{
+  "ok": true,
+  "reports": [
+    {
+      "zip_id": "662408073590",
+      "ip": "192.168.0.14",
+      "product": "Unknown Product",
+      "timestamp": "2025-12-15 00:36:58",
+      "status_icon": "\u2705",
+      "reason": "\u2014",
+      "reset_note": "\u2014",
+      "usb_state": "unknown",
+      "serial_number": "662408073590"
+    },
+    {
+      "zip_id": "662507122623",
+      "ip": "192.168.0.10",
+      "product": "Unknown Product",
+      "timestamp": "2025-12-15 00:36:57",
+      "status_icon": "\u2705",
+      "reason": "\u2014",
+      "reset_note": "\u2014",
+      "usb_state": "unknown",
+      "serial_number": "662507122623"
+    },
+    {
+      "zip_id": "662507121782",
+      "ip": "192.168.0.10",
+      "product": "Unknown Product",
+      "timestamp": "2025-12-15 00:36:57",
+      "status_icon": "\u2705",
+      "reason": "\u2014",
+      "reset_note": "\u2014",
+      "usb_state": "unknown",
+      "serial_number": "662507121782"
+    }
+  ]
+}

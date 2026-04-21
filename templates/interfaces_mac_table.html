@@ -1,0 +1,19 @@
+<h4 class="text-primary mt-4">MAC Address Table</h4>
+<div class="table-responsive">
+    <table class="table table-bordered table-hover table-striped align-middle">
+        <thead class="table-light">
+            <tr class="text-center">
+                <th>Interface</th>
+                <th>MAC Address</th>
+            </tr>
+        </thead>
+        <tbody>
+            {% for entry in interface_mac %}
+            <tr>
+                <td><strong>{{ entry.Interface }}</strong></td>
+                <td class="text-monospace">{{ entry["MAC Address"] }}</td>
+            </tr>
+            {% endfor %}
+        </tbody>
+    </table>
+</div>

@@ -1,0 +1,9 @@
+{
+  "Home": "person\nlock\nvisibility_off\nIncorrect Username or Password. You have failed once. After 10 failures, this page will be protected.\nLogin",
+  "Connection": "person\nlock\nvisibility_off\nIncorrect Username or Password. You have failed once. After 10 failures, this page will be protected.\nLogin",
+  "Devices": "person\nlock\nvisibility_off\nIncorrect Username or Password. You have failed once. After 10 failures, this page will be protected.\nLogin",
+  "Internet": "person\nlock\nvisibility_off\nIncorrect Username or Password. You have failed once. After 10 failures, this page will be protected.\nLogin",
+  "Ethernet": "person\nlock\nvisibility_off\nIncorrect Username or Password. You have failed once. After 10 failures, this page will be protected.\nLogin",
+  "Wi-Fi": "person\nlock\nvisibility_off\nIncorrect Username or Password. You have failed once. After 10 failures, this page will be protected.\nLogin",
+  "RMA_Error": "Failed to scrape RMA page: Message: no such element: Unable to locate element: {\"method\":\"xpath\",\"selector\":\"//input[@value='Run']\"}\n  (Session info: chrome=138.0.7204.183); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception\nStacktrace:\n#0 0x5efe7b84b2ca <unknown>\n#1 0x5efe7b2f2550 <unknown>\n#2 0x5efe7b3440f0 <unknown>\n#3 0x5efe7b3442e1 <unknown>\n#4 0x5efe7b3925e4 <unknown>\n#5 0x5efe7b369bed <unknown>\n#6 0x5efe7b38f9e6 <unknown>\n#7 0x5efe7b369993 <unknown>\n#8 0x5efe7b335d6b <unknown>\n#9 0x5efe7b337141 <unknown>\n#10 0x5efe7b8102ab <unknown>\n#11 0x5efe7b8140b9 <unknown>\n#12 0x5efe7b7f7139 <unknown>\n#13 0x5efe7b814c68 <unknown>\n#14 0x5efe7b7db60f <unknown>\n#15 0x5efe7b8391f8 <unknown>\n#16 0x5efe7b8393d6 <unknown>\n#17 0x5efe7b84a5e6 <unknown>\n#18 0x718984e94ac3 <unknown>\n"
+}

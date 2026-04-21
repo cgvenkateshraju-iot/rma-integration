@@ -1,0 +1,19 @@
+<h4 class="text-primary mt-4">Label Information</h4>
+<div class="table-responsive">
+    <table class="table table-bordered table-hover table-striped mt-3">
+        <thead class="table-light">
+            <tr class="text-center">
+                <th>Field</th>
+                <th>Value</th>
+            </tr>
+        </thead>
+        <tbody>
+            {% for key, value in label_info.items() %}
+            <tr>
+                <td class="fw-bold">{{ key }}</td>
+                <td>{{ value }}</td>
+            </tr>
+            {% endfor %}
+        </tbody>
+    </table>
+</div>

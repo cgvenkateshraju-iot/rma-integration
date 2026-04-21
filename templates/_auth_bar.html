@@ -1,0 +1,11 @@
+<div class="d-flex gap-2 align-items-center">
+  {% if request.session.get('user_id') %}
+    <span class="text-muted small">Signed in as {{ request.session.get('username') }}</span>
+    <form method="post" action="/auth/logout" class="m-0">
+      <button class="btn btn-outline-secondary btn-sm">Logout</button>
+    </form>
+  {% else %}
+    <a href="/auth/login" class="btn btn-primary btn-sm">Login</a>
+    <a href="/auth/signup" class="btn btn-outline-secondary btn-sm">Sign up</a>
+  {% endif %}
+</div>

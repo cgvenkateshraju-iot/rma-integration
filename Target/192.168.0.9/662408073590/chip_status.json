@@ -1,0 +1,34 @@
+{
+    "voicechip": {
+        "status": true,
+        "context": "Found 'rgvoice' in systatus.txt"
+    },
+    "ddr": {
+        "status": true,
+        "context": "Found 'Starting kernel ...'"
+    },
+    "flash": {
+        "status": true,
+        "context": "Found expected MMC read block message"
+    },
+    "usb": {
+        "status": true,
+        "context": "Found '/mnt/usb' in 'df -h'"
+    },
+    "pots": {
+        "status": true,
+        "context": "Found 'potsmgr' in log"
+    },
+    "wifichip": {
+        "status": true,
+        "context": "Found 'wifi0' and 'wifi1' in systatus.txt"
+    },
+    "lan": {
+        "status": true,
+        "context": "Found LAN ports eth0 to eth4"
+    },
+    "wan": {
+        "status": true,
+        "context": "Found WAN port eth5"
+    }
+}

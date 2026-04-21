@@ -1,0 +1,23 @@
+# ~/.config/systemd/user/pyqt-docker-admin.service
+[Unit]
+Description=PyQt Docker Admin (GUI)
+After=graphical.target
+
+[Service]
+Type=simple
+WorkingDirectory=/home/cvgai/Desktop/Project/RMA-TEST-REPORT-AUTOMATION
+ExecStart=/home/cvgai/Desktop/Project/RMA-TEST-REPORT-AUTOMATION/venv/bin/python pyqt_docker_admin.py
+Environment=DISPLAY=:0
+Environment=XAUTHORITY=/home/cvgai/.Xauthority
+Restart=always
+RestartSec=5
+
+[Install]
+WantedBy=graphical.target
+
+
+
+
+
+
+

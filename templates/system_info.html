@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>System Info Visualization</title>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            padding: 20px;
+        }
+
+        h1, h2 {
+            color: #0d6efd;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+            font-size: 0.95rem;
+        }
+
+        th, td {
+            border: 1px solid #ccc;
+            padding: 10px;
+            text-align: left;
+        }
+
+        th {
+            background-color: #f8f9fa;
+            color: #333;
+        }
+
+        .chart-container {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+    </style>
+</head>
+<body>
+    <h1>Network Interfaces</h1>
+    <table>
+        <thead>
+            <tr>
+                <th>Interface</th>
+                <th>MAC Address</th>
+                <th>IPv4</th>
+                <th>IPv6</th>
+            </tr>
+        </thead>
+        <tbody>
+            {% for iface in network_data %}
+            <tr>
+                <td>{{ iface.name }}</td>
+                <td>{{ iface.mac }}</td>
+                <td>{{ iface.ipv4 }}</td>
+                <td>{{ iface.ipv6 }}</td>
+            </tr>
+            {% endfor %}
+        </tbody>
+    </table>
+
+    <script>
+        const diskLabels = {{ disk_data | map(attribute='mount_point') | list }};
+        const diskUsed = {{ disk_data | map(attribute='used_percentage') | list }};
+        const diskAvailable = {{ disk_data | map(attribute='available_percentage') | list }};
+
+        const ctx = document.getElementById('diskChart').getContext('2d');
+
+        new Chart(ctx, {
+            type: 'bar',
+            data: {
+                labels: diskLabels,
+                datasets: [
+                    {
+                        label: 'Used (%)',
+                        data: diskUsed,
+                        backgroundColor: 'rgba(255, 99, 132, 0.7)'
+                    },
+                    {
+                        label: 'Available (%)',
+                        data: diskAvailable,
+                        backgroundColor: 'rgba(54, 162, 235, 0.7)'
+                    }
+                ]
+            },
+            options: {
+                responsive: true,
+                plugins: {
+                    title: {
+                        display: true,
+                        text: 'Disk Usage by Mount Point',
+                        font: {
+                            size: 18
+                        }
+                    },
+                    legend: {
+                        labels: {
+                            font: {
+                                size: 14
+                            }
+                        }
+                    }
+                },
+                scales: {
+                    y: {
+                        beginAtZero: true,
+                        max: 100,
+                        ticks: {
+                            stepSize: 20,
+                            callback: value => value + '%'
+                        },
+                        title: {
+                            display: true,
+                            text: 'Usage (%)'
+                        }
+                    }
+                }
+            }
+        });
+    </script>
+
+</body>
+</html>

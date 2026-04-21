@@ -1,0 +1,164 @@
+{
+    "network_devices": [
+        {
+            "device": "ath0",
+            "encapsulation": "Ethernet  HWaddr 10:74:C5:B7:BE:7A",
+            "mac": null,
+            "inet6": null,
+            "rx_bytes": 0,
+            "tx_bytes": 0
+        },
+        {
+            "device": "ath010",
+            "encapsulation": "UNSPEC  HWaddr 3A-74-C5-B7-BE-7A-00-00-00-00-00-00-00-00-00-00",
+            "mac": null,
+            "inet6": null,
+            "rx_bytes": 0,
+            "tx_bytes": 0
+        },
+        {
+            "device": "ath08",
+            "encapsulation": "Ethernet  HWaddr 32:74:C5:B7:BE:7A",
+            "mac": null,
+            "inet6": null,
+            "rx_bytes": 0,
+            "tx_bytes": 0
+        },
+        {
+            "device": "ath1",
+            "encapsulation": "Ethernet  HWaddr 10:74:C5:B7:BE:79",
+            "mac": null,
+            "inet6": null,
+            "rx_bytes": 0,
+            "tx_bytes": 0
+        },
+        {
+            "device": "ath110",
+            "encapsulation": "UNSPEC  HWaddr 3A-74-C5-B7-BE-79-00-00-00-00-00-00-00-00-00-00",
+            "mac": null,
+            "inet6": null,
+            "rx_bytes": 0,
+            "tx_bytes": 0
+        },
+        {
+            "device": "ath18",
+            "encapsulation": "Ethernet  HWaddr 32:74:C5:B7:BE:79",
+            "mac": null,
+            "inet6": "fe80::3074:c5ff:feb7:be79",
+            "rx_bytes": 0,
+            "tx_bytes": 0
+        },
+        {
+            "device": "ath19",
+            "encapsulation": "Ethernet  HWaddr 36:74:C5:B7:BE:79",
+            "mac": null,
+            "inet6": "fe80::3474:c5ff:feb7:be79",
+            "rx_bytes": 0,
+            "tx_bytes": 0
+        },
+        {
+            "device": "ath2",
+            "encapsulation": "Ethernet  HWaddr 7E:74:C5:B7:BE:7B",
+            "mac": null,
+            "inet6": null,
+            "rx_bytes": 0,
+            "tx_bytes": 0
+        },
+        {
+            "device": "ath210",
+            "encapsulation": "UNSPEC  HWaddr 7E-74-C5-B7-BE-75-00-00-00-00-00-00-00-00-00-00",
+            "mac": null,
+            "inet6": null,
+            "rx_bytes": 0,
+            "tx_bytes": 0
+        },
+        {
+            "device": "ath28",
+            "encapsulation": "Ethernet  HWaddr 7E:74:C5:B7:BE:73",
+            "mac": null,
+            "inet6": null,
+            "rx_bytes": 0,
+            "tx_bytes": 0
+        },
+        {
+            "device": "ath0",
+            "encapsulation": "Ethernet  HWaddr 10:74:C5:B7:BE:7A",
+            "mac": null,
+            "inet6": null,
+            "rx_bytes": 0,
+            "tx_bytes": 0
+        },
+        {
+            "device": "ath010",
+            "encapsulation": "UNSPEC  HWaddr 3A-74-C5-B7-BE-7A-00-00-00-00-00-00-00-00-00-00",
+            "mac": null,
+            "inet6": null,
+            "rx_bytes": 0,
+            "tx_bytes": 0
+        },
+        {
+            "device": "ath08",
+            "encapsulation": "Ethernet  HWaddr 32:74:C5:B7:BE:7A",
+            "mac": null,
+            "inet6": null,
+            "rx_bytes": 0,
+            "tx_bytes": 0
+        },
+        {
+            "device": "ath1",
+            "encapsulation": "Ethernet  HWaddr 10:74:C5:B7:BE:79",
+            "mac": null,
+            "inet6": null,
+            "rx_bytes": 0,
+            "tx_bytes": 0
+        },
+        {
+            "device": "ath110",
+            "encapsulation": "UNSPEC  HWaddr 3A-74-C5-B7-BE-79-00-00-00-00-00-00-00-00-00-00",
+            "mac": null,
+            "inet6": null,
+            "rx_bytes": 0,
+            "tx_bytes": 0
+        },
+        {
+            "device": "ath18",
+            "encapsulation": "Ethernet  HWaddr 32:74:C5:B7:BE:79",
+            "mac": null,
+            "inet6": "fe80::3074:c5ff:feb7:be79",
+            "rx_bytes": 0,
+            "tx_bytes": 0
+        },
+        {
+            "device": "ath19",
+            "encapsulation": "Ethernet  HWaddr 36:74:C5:B7:BE:79",
+            "mac": null,
+            "inet6": "fe80::3474:c5ff:feb7:be79",
+            "rx_bytes": 0,
+            "tx_bytes": 0
+        },
+        {
+            "device": "ath2",
+            "encapsulation": "Ethernet  HWaddr 7E:74:C5:B7:BE:7B",
+            "mac": null,
+            "inet6": null,
+            "rx_bytes": 0,
+            "tx_bytes": 0
+        },
+        {
+            "device": "ath210",
+            "encapsulation": "UNSPEC  HWaddr 7E-74-C5-B7-BE-75-00-00-00-00-00-00-00-00-00-00",
+            "mac": null,
+            "inet6": null,
+            "rx_bytes": 0,
+            "tx_bytes": 0
+        },
+        {
+            "device": "ath28",
+            "encapsulation": "Ethernet  HWaddr 7E:74:C5:B7:BE:73",
+            "mac": null,
+            "inet6": null,
+            "rx_bytes": 0,
+            "tx_bytes": 0
+        }
+    ]
+}

@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>USB WebSocket Monitor</title>
+  <style>
+    body {
+      font-family: sans-serif;
+      background: #f5f5f5;
+      padding: 2rem;
+    }
+    .status {
+      font-size: 1.2rem;
+      font-weight: bold;
+    }
+    .usb-bits {
+      font-size: 2rem;
+      color: green;
+      margin-top: 1rem;
+    }
+  </style>
+</head>
+<body>
+  <h1>🧲 USB Port Status Monitor (WebSocket)</h1>
+  <p class="status">Connecting to WebSocket...</p>
+  <div class="usb-bits">---</div>
+
+  <script>
+    const ws = new WebSocket("ws://0.0.0.0:8043/ws/usb");
+
+    ws.onopen = () => {
+      document.querySelector(".status").textContent = "✅ Connected to WebSocket";
+    };
+
+    ws.onmessage = (event) => {
+      const data = JSON.parse(event.data);
+      document.querySelector(".usb-bits").textContent = `USB Bits: ${data.usb_bits}`;
+    };
+
+    ws.onclose = () => {
+      document.querySelector(".status").textContent = "❌ WebSocket Disconnected";
+    };
+
+    ws.onerror = (error) => {
+      console.error("WebSocket Error:", error);
+      document.querySelector(".status").textContent = "⚠️ WebSocket Error";
+    };
+  </script>
+</body>
+</html>

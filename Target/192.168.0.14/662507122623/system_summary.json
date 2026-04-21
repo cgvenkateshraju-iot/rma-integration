@@ -1,0 +1,12 @@
+{
+    "memory": {
+        "memory_total_kB": 1857472,
+        "memory_used_kB": 476872,
+        "memory_free_kB": 1285160,
+        "memory_shared_kB": 3084,
+        "memory_buff_cache_kB": 95440,
+        "swap_total_kB": 927740,
+        "swap_used_kB": 0,
+        "swap_free_kB": 927740
+    }
+}

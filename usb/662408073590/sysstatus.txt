@@ -1,0 +1,715 @@
+
+============ ps ============
+
+  PID USER       VSZ STAT COMMAND
+    1 root      1672 S    /sbin/procd
+    2 root         0 SW   [kthreadd]
+    3 root         0 IW<  [rcu_gp]
+    4 root         0 IW<  [rcu_par_gp]
+    5 root         0 IW   [kworker/0:0-mm_]
+    6 root         0 IW<  [kworker/0:0H-ev]
+    7 root         0 SW   [kworker/u8:0+ev]
+    8 root         0 IW<  [mm_percpu_wq]
+    9 root         0 SW   [ksoftirqd/0]
+   10 root         0 IW   [rcu_preempt]
+   11 root         0 SW   [migration/0]
+   12 root         0 SW   [cpuhp/0]
+   13 root         0 SW   [cpuhp/1]
+   14 root         0 SW   [migration/1]
+   15 root         0 SW   [ksoftirqd/1]
+   16 root         0 IW   [kworker/1:0-eve]
+   17 root         0 IW<  [kworker/1:0H-kb]
+   18 root         0 SW   [cpuhp/2]
+   19 root         0 SW   [migration/2]
+   20 root         0 SW   [ksoftirqd/2]
+   21 root         0 IW   [kworker/2:0-eve]
+   22 root         0 IW<  [kworker/2:0H-kb]
+   23 root         0 SW   [cpuhp/3]
+   24 root         0 SW   [migration/3]
+   25 root         0 SW   [ksoftirqd/3]
+   26 root         0 IW   [kworker/3:0-eve]
+   27 root         0 IW<  [kworker/3:0H-kb]
+   28 root         0 IW<  [netns]
+   29 root         0 SW   [rcu_tasks_kthre]
+   30 root         0 IW   [kworker/0:1-pm]
+   31 root         0 SW   [khungtaskd]
+   32 root         0 SW   [oom_reaper]
+   33 root         0 IW<  [writeback]
+   34 root         0 SW   [kcompactd0]
+   36 root         0 IW   [kworker/3:1-mm_]
+   65 root         0 IW   [kworker/u8:1-qm]
+   75 root         0 IW<  [kblockd]
+   76 root         0 IW<  [blkcg_punt_bio]
+   77 root         0 IW<  [kworker/u9:0-mh]
+   78 root         0 SW   [watchdogd]
+   79 root         0 IW<  [rpciod]
+   80 root         0 IW<  [xprtiod]
+   81 root         0 SW   [kswapd0]
+   82 root         0 SW   [ecryptfs-kthrea]
+   83 root         0 IW   [kworker/1:1-ipv]
+   85 root         0 SW   [irq/149-smp2p]
+   86 root         0 SW   [hwrng]
+   88 root         0 IW<  [nvme-wq]
+   89 root         0 IW<  [nvme-reset-wq]
+   90 root         0 IW<  [nvme-delete-wq]
+   91 root         0 SW   [spi0]
+   92 root         0 SW   [spi1]
+   93 root         0 IW   [kworker/2:1-eve]
+  106 root         0 IW<  [dm_bufio_cache]
+  107 root         0 SW   [irq/75-7804000.]
+  108 root         0 IW<  [sdhci]
+  109 root         0 SW   [irq/74-mmc0]
+  110 root         0 SW   [irq/90-q6v5 wdo]
+  111 root         0 IW   [kworker/0:2-eve]
+  112 root         0 IW<  [mmc_complete]
+  113 root         0 IW<  [kworker/0:1H-ev]
+  114 root         0 IW<  [ipv6_addrconf]
+  119 root         0 SW   [irq/148-cpr3]
+  120 root         0 IW   [kworker/2:2-mm_]
+  121 root         0 SW   [irq/91-pcie-glo]
+  122 root         0 SW   [irq/92-pcie-glo]
+  123 root         0 IW<  [kworker/3:1H-ev]
+  125 root         0 IW<  [kworker/1:1H-ev]
+  126 root         0 IW   [kworker/1:2-eve]
+  127 root         0 SW   [irq/156-soc:gpi]
+  128 root         0 SW   [irq/157-soc:gpi]
+  129 root         0 SW   [irq/158-soc:gpi]
+  130 root         0 SW   [irq/159-soc:gpi]
+  131 root         0 SW   [irq/160-soc:gpi]
+  132 root         0 SW   [irq/161-soc:gpi]
+  135 root         0 IW<  [kworker/2:1H-ev]
+  206 root         0 SW   [jbd2/mmcblk0p30]
+  207 root         0 IW<  [ext4-rsv-conver]
+  291 root         0 IW<  [kworker/2:2H-kb]
+  292 root         0 IW<  [kworker/3:2H-kb]
+  294 root         0 SW   [jbd2/mmcblk0p33]
+  295 root         0 IW<  [ext4-rsv-conver]
+  671 root      1284 S    /sbin/ubusd
+  672 root       968 S    /sbin/askfirst /bin/login
+  682 root      1856 S    /usr/bin/cnssdaemon -s
+  683 root         0 SW   [kworker/u8:2+WC]
+  699 root      1080 S    /sbin/urngd
+ 1226 root         0 IW<  [kworker/1:2H-kb]
+ 1228 root         0 IW   [kworker/3:2-eve]
+ 1299 root         0 SW   [event_mod]
+ 1309 root         0 IW<  [cfg80211]
+ 1340 root         0 IW   [kworker/2:3-eve]
+ 1482 root         0 IW<  [bond0]
+ 1483 root         0 IW<  [nfsiod]
+ 1502 root         0 IW<  [cryptodev_queue]
+ 1556 root         0 IW<  [diag_real_time_]
+ 1558 root         0 IW<  [diag_wq]
+ 1559 root         0 IW<  [DIAG_USB_diag]
+ 1560 root         0 IW<  [diag_cntl_wq]
+ 1561 root         0 IW<  [diag_dci_wq]
+ 1562 root         0 IW<  [WCNSS_CNTL]
+ 1563 root         0 IW<  [WCNSS_DATA]
+ 1564 root         0 IW<  [WCNSS_CMD]
+ 1565 root         0 IW<  [WCNSS_DCI]
+ 1566 root         0 IW<  [WCNSS_DCI_CMD]
+ 1567 root         0 IW<  [DIAG_RPMSG_DIAG]
+ 1568 root         0 IW   [kworker/u8:3-pp]
+ 1569 root         0 IW<  [DIAG_RPMSG_DIAG]
+ 1570 root         0 IW<  [DIAG_RPMSG_DIAG]
+ 1571 root         0 IW<  [DIAG_RPMSG_DIAG]
+ 1572 root         0 IW<  [DIAG_RPMSG_DIAG]
+ 1573 root         0 IW   [kworker/u8:4-ec]
+ 1574 root         0 IW<  [diag_mhi_MDM]
+ 1575 root         0 IW<  [DIAG_USB_diag_m]
+ 1576 root         0 IW<  [diag_mhi_MDM_2]
+ 1577 root         0 IW<  [DIAG_USB_diag_m]
+ 1578 root         0 IW<  [diag_mhi_MDM_3]
+ 1579 root         0 IW<  [DIAG_USB_diag_q]
+ 1947 root         0 IW<  [ppe_qdisc_stats]
+ 1967 root         0 IW   [kworker/0:3-eve]
+ 2125 root         0 IW   [kworker/0:4]
+ 2519 root         0 SW   [scsi_eh_0]
+ 2520 root         0 IW<  [scsi_tmf_0]
+ 2521 root         0 SW   [usb-storage]
+ 3025 root         0 IW   [kworker/u8:5-ec]
+ 3524 root         0 IW<  [kworker/0:2H-mm]
+ 3896 root         0 SW<  [scheduler_threa]
+ 5360 root         0 IW<  [kworker/u9:1]
+ 5362 root         0 SW   [kworker/u8:6+WC]
+ 5366 root         0 SW   [kworker/u8:7+WC]
+ 5367 root         0 SW   [irq/196-bhi]
+ 5368 root         0 SW   [qrtr_rx]
+ 5432 root         0 SW   [qrtr_rx]
+ 6560 root         0 SW   [irq/164-bhi]
+ 6561 root         0 SW   [qrtr_rx]
+ 7335 root      1664 S    /usr/sbin/acfg_tool -e -s
+ 7412 root         0 SW   [jbd2/mmcblk0p32]
+ 7413 root         0 IW<  [ext4-rsv-conver]
+ 7534 root      6180 S    usr/sbin/clx_security_proxy -u /tmp/u.sock -w /tmp/w
+ 7564 root      5248 S    /sbin/logd -S 4000
+ 7565 root      1436 S    /sbin/logread -f -F /var/log/messages -p /var/run/lo
+ 7566 root      1436 S    /sbin/logread -e wlan: -f -v -F /var/log/messages_no
+ 7845 root      1376 S    /usr/sbin/dropbear -F -j -k -P /var/run/dropbear.1.p
+ 8054 root      2028 S    /sbin/netifd -d 15 -l 7
+ 8280 root         0 SW   [ECM_wifi_event]
+ 8281 root         0 IW<  [ecm_ppe_ipv4_wo]
+ 8282 root         0 IW<  [ecm_sfe_ipv4_wo]
+ 8362 root         0 IW<  [ecm_ppe_ipv6_wo]
+ 8368 root         0 IW<  [ecm_sfe_ipv6_wo]
+ 8498 root      5604 S    hostapd -s -g /var/run/hostapd/global -B -P /var/run
+ 8505 root      6464 S    wpa_supplicant -s -g /var/run/wpa_supplicantglobal -
+ 8538 root      1568 S    {start_dhcp_pool} /bin/sh /tmp/start_dhcp_pool
+10068 root      5412 S    /usr/sbin/odhcpd
+11255 root     10120 S    /usr/sbin/dsmr -n dsmr -o/var/log/128k_dsmr
+11407 rpc       1356 S    /usr/sbin/rpcbind -f -w -h 169.254.1.2
+11667 root      1640 S    /usr/sbin/dbus-daemon --system
+12165 root     14292 S    /usr/sbin/easy -o/var/log/128k_easy
+12206 root      2048 S    /usr/sbin/lxcfs -p /var/run/lxcfs.pid /var/lib/lxcfs
+12351 root     13972 S    /usr/sbin/sysmon -n sysmon -o/var/log/128k_sysmon
+12465 root     10336 S    /usr/sbin/zmqevent -o/var/log/128k_zmqevent -I exos
+12482 root      2272 S    avahi-daemon -s -M -B --no-proc-title --no-drop-root
+12540 root      6632 S    /usr/sbin/ledmgr -o/var/log/128k_ledmgr
+14056 root      1868 S    /usr/sbin/rpc.mountd -p 32780 -F
+15646 root      1436 S    logread -e rapid -f -F /var/log/128k_rapid -S 128
+15650 root      661m S    /usr/local/lionic/usr/bin/rapid -ssn 4c4341d508e8 -d
+16110 root      7328 S    /usr/sbin/lmd -o/var/log/128k_lmd
+16187 root      6876 S    /usr/sbin/alarmmgr -o/var/log/128k_alarmmgr
+16204 root     11240 S    /usr/sbin/appmgr -l 7 -o/var/log/128k_appmgr
+16382 root     31540 D    /usr/sbin/emesh -o/var/log/128k_emesh
+16541 root     15592 S    /usr/sbin/rgcommon -o/var/log/128k_rgcommon
+16580 root      8752 S    /usr/sbin/rgns -o/var/log/128k_rgns
+16651 root      7140 S    /usr/sbin/rgvoice -o/var/log/128k_rgvoice
+16698 root      9972 S    /usr/sbin/saemgr -o/var/log/128k_saemgr
+16723 root      7120 S    /usr/sbin/syscmd -o/var/log/128k_syscmd
+16857 root     12816 S    /usr/sbin/sysmgr -o/var/log/128k_sysmgr -t exos -L /
+16925 root      5712 S    /usr/sbin/urlfilterd -o/var/log/128k_urlfilterd
+16965 root      7320 S    /usr/sbin/aemgr -o/var/log/128k_aemgr
+16971 root     12208 S    /usr/sbin/hsmgr -o/var/log/128k_hsmgr
+17091 root     13820 S    /usr/sbin/smartmgr -o/var/log/128k_smartmgr
+17122 root      5572 S    /usr/sbin/testapp -o/var/log/128k_testapp
+17175 root     20984 S    /usr/sbin/tr69mgr -o/var/log/128k_tr69mgr
+17216 root     10336 S    /usr/sbin/wifimgr -o/var/log/128k_wifimgr
+17281 root      1568 S    /usr/sbin/crond -f -c /etc/crontabs -L /dev/null -l
+17564 root      1352 D    /usr/sbin/miniupnpd -f /var/etc/miniupnpd.conf
+18123 dnsmasq   6596 S    /usr/sbin/dnsmasq -C /var/etc/dnsmasq.conf.cfg01411c
+18574 root     10376 S    /usr/sbin/analytics -o/var/log/128k_analytics
+18640 root      8652 S    /usr/sbin/devicemgr -o/var/log/128k_devicemgr
+18748 root      9052 S    /usr/sbin/maplatencytest -o/var/log/128k_maplatencyt
+18844 root     15340 S    /usr/sbin/speedtest -o/var/log/128k_speedtest
+18858 root      6404 S    /usr/sbin/aamgr -o/var/log/128k_aamgr
+18888 root         0 IW   [kworker/1:3-mm_]
+18929 root     11660 S    /usr/sbin/ae -o/var/log/128k_ae
+18955 root      7220 S    /usr/sbin/aecfg -o/var/log/128k_aecfg
+19000 root      8068 S    /usr/sbin/conchecker -o/var/log/128k_conchecker
+19040 root     12008 S    /usr/sbin/httpcgi -o/var/log/128k_httpcgi
+19053 root      3180 S    /usr/sbin/hostapd_cli -i ath08 -p /var/run/hostapd-w
+19067 root      3276 S    httpsvr
+19082 root     10872 S    /usr/sbin/mapagent -o/var/log/128k_mapagent
+19095 root      9228 S    /usr/sbin/mapapps -o/var/log/128k_mapapps
+19130 root     10296 S    /usr/sbin/mapconfig -o/var/log/128k_mapconfig
+19149 root      5300 S    /usr/sbin/maplldp -o/var/log/128k_maplldp
+19186 root     14928 S    /usr/sbin/mapspeedtest -o/var/log/128k_mapspeedtest
+19451 root     23556 S    /usr/sbin/potsmgr -o /var/log/128k_potsmgr
+19586 root      1568 S<   /usr/sbin/ntpd -n -N -S /usr/sbin/ntpd-hotplug -p 0.
+19590 root         0 SW   [m5t_fxx_pcm]
+19622 root      1300 S<   /usr/sbin/thermald
+19649 root      1904 S    /usr/sbin/time-services-app
+19680 root      4152 S    /usr/sbin/arcmgrd -o/var/log/128k_arcmgrd
+19782 root      1628 S    {S99rmamgr.sh} /bin/sh /etc/rc.common /etc/rc.d/S99r
+19821 root     11152 S    /usr/sbin/rmamgr -l 6 -o/var/log/128k_rmamgr
+23361 root      1576 S    {rgcommon-copy-u} /bin/sh /usr/sbin/rgcommon-copy-uc
+23504 root         0 IW   [kworker/3:3-eve]
+23644 root      1000 S    sleep 10
+24401 root      1436 S    logread -e dm_agent -f -F /var/log/128k_dmagent -S 1
+24407 root      4356 S    /usr/local/lionic/usr/bin/dm_agent -d -z /exa_data/.
+24666 root      3616 S    {wifi} /bin/sh /sbin/wifi up
+24917 root      1568 S    lock /var/run/wifi_global_lock
+24965 root      1568 S    {delay_miniupnpd} /bin/sh /tmp/delay_miniupnpd_start
+24969 root      1000 S    sleep 10
+25015 root      1568 S    {delay_ddns_lan} /bin/sh /tmp/delay_ddns_lan ifup la
+25019 root      1000 S    sleep 10
+25130 root      1148 S    iperf3 -s -D --bind 192.168.1.1
+25380 root      1000 S    sleep 2
+25479 root      1520 S    /usr/sbin/mcsd -d -C /tmp/mcs.conf
+25501 root      3664 S    {wifi} /bin/sh /sbin/wifi up
+25526 root      1568 S    lock /var/run/wifilock
+25647 root      1248 S    dcli rmamgr collect
+25648 root      1580 S    {logcollect.sh} /bin/sh /usr/sbin/logcollect.sh /mnt
+25668 root      1260 D    /usr/sbin/iw ath010 del
+25711 root      1568 R    ps
+25712 root      1116 R    /sbin/modprobe -q -- netdev-
+
+============ free ============
+
+              total        used        free      shared  buff/cache   available
+Mem:         824800      470064      253744        3260      100992      300856
+Swap:        411644           0      411644
+
+============ df -h ============
+
+Filesystem                Size      Used Available Use% Mounted on
+/dev/root                50.8M     50.8M         0 100% /rom
+tmpfs                   336.0M      2.5M    333.5M   1% /tmp
+/dev/mmcblk0p30          43.4M     11.0M     28.9M  28% /overlay
+overlayfs:/overlay       43.4M     11.0M     28.9M  28% /
+/dev/mmcblk0p33           3.1G      4.7M      2.9G   0% /exa_data
+tmpfs                   512.0K         0    512.0K   0% /dev
+/dev/mmcblk0p23           9.8M      9.8M         0 100% /lib/firmware/IPQ9574/WIFI_FW
+/dev/sda1              1021.0M      8.6M   1012.4M   1% /mnt/usb
+none                     10.0M         0     10.0M   0% /tmp/coredump
+none                     40.0M    692.0K     39.3M   2% /tmp/log
+none                     16.0M     20.0K     16.0M   0% /tmp/exos-agent
+/dev/mmcblk0p32          28.2M     18.0K     25.8M   0% /no_erase
+cgroup                  402.7M         0    402.7M   0% /sys/fs/cgroup
+
+============ mount ============
+
+/dev/mmcblk0p27 on /rom type squashfs (ro,relatime)
+proc on /proc type proc (rw,nosuid,nodev,noexec,noatime)
+sysfs on /sys type sysfs (rw,nosuid,nodev,noexec,noatime)
+tmpfs on /tmp type tmpfs (rw,nosuid,nodev,noatime,size=344064k)
+/dev/mmcblk0p30 on /overlay type ext4 (rw,noatime,sync,nodelalloc,init_itable=0)
+overlayfs:/overlay on / type overlay (rw,noatime,lowerdir=/,upperdir=/overlay/upper,workdir=/overlay/work,xino=on)
+/dev/mmcblk0p33 on /exa_data type ext4 (rw,relatime,nodelalloc,init_itable=0)
+tmpfs on /dev type tmpfs (rw,nosuid,relatime,size=512k,mode=755)
+devpts on /dev/pts type devpts (rw,nosuid,noexec,relatime,mode=600,ptmxmode=000)
+/dev/mmcblk0p23 on /lib/firmware/IPQ9574/WIFI_FW type squashfs (ro,relatime)
+debugfs on /sys/kernel/debug type debugfs (rw,noatime)
+/dev/sda1 on /mnt/usb type vfat (rw,relatime,fmask=0022,dmask=0022,codepage=437,iocharset=utf8,shortname=mixed,errors=remount-ro)
+none on /tmp/coredump type tmpfs (rw,nosuid,nodev,noatime,size=10240k)
+none on /tmp/log type tmpfs (rw,nosuid,nodev,noatime,size=40960k)
+none on /tmp/exos-agent type tmpfs (rw,nosuid,nodev,noatime,size=16384k)
+/dev/mmcblk0p32 on /no_erase type ext4 (rw,relatime,init_itable=0)
+pstore on /sys/fs/pstore type pstore (rw,relatime)
+cgroup on /sys/fs/cgroup type tmpfs (rw,relatime,mode=755)
+cgroup on /sys/fs/cgroup/cpuset type cgroup (rw,relatime,cpuset)
+cgroup on /sys/fs/cgroup/cpu type cgroup (rw,relatime,cpu)
+cgroup on /sys/fs/cgroup/cpuacct type cgroup (rw,relatime,cpuacct)
+cgroup on /sys/fs/cgroup/blkio type cgroup (rw,relatime,blkio)
+cgroup on /sys/fs/cgroup/memory type cgroup (rw,relatime,memory)
+cgroup on /sys/fs/cgroup/devices type cgroup (rw,relatime,devices)
+cgroup on /sys/fs/cgroup/freezer type cgroup (rw,relatime,freezer)
+cgroup on /sys/fs/cgroup/net_cls type cgroup (rw,relatime,net_cls)
+cgroup on /sys/fs/cgroup/net_prio type cgroup (rw,relatime,net_prio)
+cgroup on /sys/fs/cgroup/pids type cgroup (rw,relatime,pids)
+systemd on /sys/fs/cgroup/systemd type cgroup (rw,relatime,name=systemd)
+lxcfs on /tmp/lib/lxcfs type fuse.lxcfs (rw,nosuid,nodev,relatime,user_id=0,group_id=0,allow_other)
+nfsd on /proc/fs/nfsd type nfsd (rw,relatime)
+
+============ ubinfo ============
+
+UBI version:                    1
+Count of UBI devices:           0
+UBI control device major/minor: 10:58
+
+============ network device ============
+
+ath08     Link encap:Ethernet  HWaddr 6E:43:41:D5:08:F1  
+          inet6 addr: fe80::6c43:41ff:fed5:8f1/64 Scope:Link
+          UP BROADCAST RUNNING ALLMULTI MULTICAST  MTU:1500  Metric:1
+          RX packets:0 errors:0 dropped:0 overruns:0 frame:0
+          TX packets:0 errors:0 dropped:0 overruns:0 carrier:0
+          collisions:0 txqueuelen:0 
+          RX bytes:0 (0.0 B)  TX bytes:0 (0.0 B)
+
+ath1      Link encap:Ethernet  HWaddr 4C:43:41:D5:08:F0  
+          inet6 addr: fe80::4e43:41ff:fed5:8f0/64 Scope:Link
+          UP BROADCAST RUNNING ALLMULTI MULTICAST  MTU:1500  Metric:1
+          RX packets:0 errors:0 dropped:0 overruns:0 frame:0
+          TX packets:0 errors:0 dropped:0 overruns:0 carrier:0
+          collisions:0 txqueuelen:0 
+          RX bytes:0 (0.0 B)  TX bytes:0 (0.0 B)
+
+ath110    Link encap:UNSPEC  HWaddr 76-43-41-D5-08-F0-00-00-00-00-00-00-00-00-00-00  
+          UP BROADCAST RUNNING ALLMULTI MULTICAST  MTU:1500  Metric:1
+          RX packets:0 errors:0 dropped:0 overruns:0 frame:0
+          TX packets:0 errors:0 dropped:0 overruns:0 carrier:0
+          collisions:0 txqueuelen:0 
+          RX bytes:0 (0.0 B)  TX bytes:0 (0.0 B)
+
+ath18     Link encap:Ethernet  HWaddr 6E:43:41:D5:08:F0  
+          inet6 addr: fe80::6c43:41ff:fed5:8f0/64 Scope:Link
+          UP BROADCAST RUNNING ALLMULTI MULTICAST  MTU:1500  Metric:1
+          RX packets:0 errors:0 dropped:0 overruns:0 frame:0
+          TX packets:0 errors:0 dropped:0 overruns:0 carrier:0
+          collisions:0 txqueuelen:0 
+          RX bytes:0 (0.0 B)  TX bytes:0 (0.0 B)
+
+ath19     Link encap:Ethernet  HWaddr 72:43:41:D5:08:F0  
+          inet6 addr: fe80::7043:41ff:fed5:8f0/64 Scope:Link
+          UP BROADCAST ALLMULTI MULTICAST  MTU:1500  Metric:1
+          RX packets:0 errors:0 dropped:0 overruns:0 frame:0
+          TX packets:0 errors:0 dropped:0 overruns:0 carrier:0
+          collisions:0 txqueuelen:0 
+          RX bytes:0 (0.0 B)  TX bytes:0 (0.0 B)
+
+ath2      Link encap:Ethernet  HWaddr 96:43:41:D5:08:F2  
+          inet6 addr: fe80::9443:41ff:fed5:8f2/64 Scope:Link
+          UP BROADCAST RUNNING ALLMULTI MULTICAST  MTU:1500  Metric:1
+          RX packets:0 errors:0 dropped:0 overruns:0 frame:0
+          TX packets:0 errors:0 dropped:0 overruns:0 carrier:0
+          collisions:0 txqueuelen:0 
+          RX bytes:0 (0.0 B)  TX bytes:0 (0.0 B)
+
+ath210    Link encap:UNSPEC  HWaddr 96-43-41-D5-08-FC-00-00-00-00-00-00-00-00-00-00  
+          UP BROADCAST RUNNING ALLMULTI MULTICAST  MTU:1500  Metric:1
+          RX packets:0 errors:0 dropped:0 overruns:0 frame:0
+          TX packets:0 errors:0 dropped:0 overruns:0 carrier:0
+          collisions:0 txqueuelen:0 
+          RX bytes:0 (0.0 B)  TX bytes:0 (0.0 B)
+
+ath28     Link encap:Ethernet  HWaddr 96:43:41:D5:08:FA  
+          inet6 addr: fe80::9443:41ff:fed5:8fa/64 Scope:Link
+          UP BROADCAST RUNNING ALLMULTI MULTICAST  MTU:1500  Metric:1
+          RX packets:0 errors:0 dropped:0 overruns:0 frame:0
+          TX packets:0 errors:0 dropped:0 overruns:0 carrier:0
+          collisions:0 txqueuelen:0 
+          RX bytes:0 (0.0 B)  TX bytes:0 (0.0 B)
+
+br-lan    Link encap:Ethernet  HWaddr 4C:43:41:D5:08:EB  
+          inet addr:192.168.1.1  Bcast:192.168.1.255  Mask:255.255.255.0
+          UP BROADCAST MULTICAST  MTU:1500  Metric:1
+          RX packets:0 errors:0 dropped:0 overruns:0 frame:0
+          TX packets:0 errors:0 dropped:0 overruns:0 carrier:0
+          collisions:0 txqueuelen:1000 
+          RX bytes:0 (0.0 B)  TX bytes:0 (0.0 B)
+
+clxdmy    Link encap:Ethernet  HWaddr C2:D8:5B:DC:15:3A  
+          UP BROADCAST RUNNING NOARP ALLMULTI  MTU:1500  Metric:1
+          RX packets:1 errors:0 dropped:1 overruns:0 frame:0
+          TX packets:0 errors:0 dropped:0 overruns:0 carrier:0
+          collisions:0 txqueuelen:32 
+          RX bytes:52 (52.0 B)  TX bytes:0 (0.0 B)
+
+eth0      Link encap:Ethernet  HWaddr 4C:43:41:D5:08:EB  
+          UP BROADCAST ALLMULTI MULTICAST  MTU:1500  Metric:1
+          RX packets:0 errors:0 dropped:0 overruns:0 frame:0
+          TX packets:0 errors:0 dropped:0 overruns:0 carrier:0
+          collisions:0 txqueuelen:1000 
+          RX bytes:0 (0.0 B)  TX bytes:0 (0.0 B)
+
+eth1      Link encap:Ethernet  HWaddr 4C:43:41:D5:08:EC  
+          UP BROADCAST ALLMULTI MULTICAST  MTU:1500  Metric:1
+          RX packets:0 errors:0 dropped:0 overruns:0 frame:0
+          TX packets:0 errors:0 dropped:0 overruns:0 carrier:0
+          collisions:0 txqueuelen:1000 
+          RX bytes:0 (0.0 B)  TX bytes:0 (0.0 B)
+          Base address:0x4000 
+
+eth2      Link encap:Ethernet  HWaddr 4C:43:41:D5:08:ED  
+          UP BROADCAST ALLMULTI MULTICAST  MTU:1500  Metric:1
+          RX packets:0 errors:0 dropped:0 overruns:0 frame:0
+          TX packets:0 errors:0 dropped:0 overruns:0 carrier:0
+          collisions:0 txqueuelen:1000 
+          RX bytes:0 (0.0 B)  TX bytes:0 (0.0 B)
+          Base address:0x8000 
+
+eth3      Link encap:Ethernet  HWaddr 4C:43:41:D5:08:EE  
+          UP BROADCAST ALLMULTI MULTICAST  MTU:1500  Metric:1
+          RX packets:0 errors:0 dropped:0 overruns:0 frame:0
+          TX packets:0 errors:0 dropped:0 overruns:0 carrier:0
+          collisions:0 txqueuelen:1000 
+          RX bytes:0 (0.0 B)  TX bytes:0 (0.0 B)
+          Base address:0xc000 
+
+eth4      Link encap:Ethernet  HWaddr 4C:43:41:D5:08:EF  
+          UP BROADCAST ALLMULTI MULTICAST  MTU:1500  Metric:1
+          RX packets:0 errors:0 dropped:0 overruns:0 frame:0
+          TX packets:0 errors:0 dropped:0 overruns:0 carrier:0
+          collisions:0 txqueuelen:1000 
+          RX bytes:0 (0.0 B)  TX bytes:0 (0.0 B)
+
+eth5      Link encap:Ethernet  HWaddr 4C:43:41:D5:08:E8  
+          UP BROADCAST MULTICAST  MTU:1500  Metric:1
+          RX packets:0 errors:0 dropped:0 overruns:0 frame:0
+          TX packets:0 errors:0 dropped:0 overruns:0 carrier:0
+          collisions:0 txqueuelen:1000 
+          RX bytes:0 (0.0 B)  TX bytes:0 (0.0 B)
+          Base address:0x4000 
+
+lo        Link encap:Local Loopback  
+          inet addr:127.0.0.1  Mask:255.0.0.0
+          inet6 addr: ::1/128 Scope:Host
+          UP LOOPBACK RUNNING  MTU:65536  Metric:1
+          RX packets:7306 errors:0 dropped:0 overruns:0 frame:0
+          TX packets:7306 errors:0 dropped:0 overruns:0 carrier:0
+          collisions:0 txqueuelen:1000 
+          RX bytes:975523 (952.6 KiB)  TX bytes:975523 (952.6 KiB)
+
+wifi0     Link encap:UNSPEC  HWaddr 4C-43-41-D5-08-F1-00-00-00-00-00-00-00-00-00-00  
+          UP BROADCAST RUNNING MULTICAST  MTU:1500  Metric:1
+          RX packets:0 errors:0 dropped:0 overruns:0 frame:0
+          TX packets:0 errors:0 dropped:0 overruns:0 carrier:0
+          collisions:0 txqueuelen:2699 
+          RX bytes:0 (0.0 B)  TX bytes:0 (0.0 B)
+
+wifi1     Link encap:UNSPEC  HWaddr 4C-43-41-D5-08-F0-00-00-00-00-00-00-00-00-00-00  
+          UP BROADCAST RUNNING MULTICAST  MTU:1500  Metric:1
+          RX packets:0 errors:0 dropped:0 overruns:0 frame:0
+          TX packets:0 errors:0 dropped:0 overruns:0 carrier:0
+          collisions:0 txqueuelen:2699 
+          RX bytes:0 (0.0 B)  TX bytes:0 (0.0 B)
+
+wifi2     Link encap:UNSPEC  HWaddr 96-43-41-D5-08-F2-00-00-00-00-00-00-00-00-00-00  
+          UP BROADCAST RUNNING MULTICAST  MTU:1500  Metric:1
+          RX packets:0 errors:0 dropped:0 overruns:0 frame:0
+          TX packets:0 errors:0 dropped:0 overruns:0 carrier:0
+          collisions:0 txqueuelen:2699 
+          RX bytes:0 (0.0 B)  TX bytes:0 (0.0 B)
+
+
+============ all interfaces ============
+
+ath08     Link encap:Ethernet  HWaddr 6E:43:41:D5:08:F1  
+          inet6 addr: fe80::6c43:41ff:fed5:8f1/64 Scope:Link
+          UP BROADCAST RUNNING ALLMULTI MULTICAST  MTU:1500  Metric:1
+          RX packets:0 errors:0 dropped:0 overruns:0 frame:0
+          TX packets:0 errors:0 dropped:0 overruns:0 carrier:0
+          collisions:0 txqueuelen:0 
+          RX bytes:0 (0.0 B)  TX bytes:0 (0.0 B)
+
+ath1      Link encap:Ethernet  HWaddr 4C:43:41:D5:08:F0  
+          inet6 addr: fe80::4e43:41ff:fed5:8f0/64 Scope:Link
+          UP BROADCAST RUNNING ALLMULTI MULTICAST  MTU:1500  Metric:1
+          RX packets:0 errors:0 dropped:0 overruns:0 frame:0
+          TX packets:0 errors:0 dropped:0 overruns:0 carrier:0
+          collisions:0 txqueuelen:0 
+          RX bytes:0 (0.0 B)  TX bytes:0 (0.0 B)
+
+ath110    Link encap:UNSPEC  HWaddr 76-43-41-D5-08-F0-00-00-00-00-00-00-00-00-00-00  
+          UP BROADCAST RUNNING ALLMULTI MULTICAST  MTU:1500  Metric:1
+          RX packets:0 errors:0 dropped:0 overruns:0 frame:0
+          TX packets:0 errors:0 dropped:0 overruns:0 carrier:0
+          collisions:0 txqueuelen:0 
+          RX bytes:0 (0.0 B)  TX bytes:0 (0.0 B)
+
+ath18     Link encap:Ethernet  HWaddr 6E:43:41:D5:08:F0  
+          inet6 addr: fe80::6c43:41ff:fed5:8f0/64 Scope:Link
+          UP BROADCAST RUNNING ALLMULTI MULTICAST  MTU:1500  Metric:1
+          RX packets:0 errors:0 dropped:0 overruns:0 frame:0
+          TX packets:0 errors:0 dropped:0 overruns:0 carrier:0
+          collisions:0 txqueuelen:0 
+          RX bytes:0 (0.0 B)  TX bytes:0 (0.0 B)
+
+ath19     Link encap:Ethernet  HWaddr 72:43:41:D5:08:F0  
+          inet6 addr: fe80::7043:41ff:fed5:8f0/64 Scope:Link
+          UP BROADCAST ALLMULTI MULTICAST  MTU:1500  Metric:1
+          RX packets:0 errors:0 dropped:0 overruns:0 frame:0
+          TX packets:0 errors:0 dropped:0 overruns:0 carrier:0
+          collisions:0 txqueuelen:0 
+          RX bytes:0 (0.0 B)  TX bytes:0 (0.0 B)
+
+ath2      Link encap:Ethernet  HWaddr 96:43:41:D5:08:F2  
+          inet6 addr: fe80::9443:41ff:fed5:8f2/64 Scope:Link
+          UP BROADCAST RUNNING ALLMULTI MULTICAST  MTU:1500  Metric:1
+          RX packets:0 errors:0 dropped:0 overruns:0 frame:0
+          TX packets:0 errors:0 dropped:0 overruns:0 carrier:0
+          collisions:0 txqueuelen:0 
+          RX bytes:0 (0.0 B)  TX bytes:0 (0.0 B)
+
+ath210    Link encap:UNSPEC  HWaddr 96-43-41-D5-08-FC-00-00-00-00-00-00-00-00-00-00  
+          UP BROADCAST RUNNING ALLMULTI MULTICAST  MTU:1500  Metric:1
+          RX packets:0 errors:0 dropped:0 overruns:0 frame:0
+          TX packets:0 errors:0 dropped:0 overruns:0 carrier:0
+          collisions:0 txqueuelen:0 
+          RX bytes:0 (0.0 B)  TX bytes:0 (0.0 B)
+
+ath28     Link encap:Ethernet  HWaddr 96:43:41:D5:08:FA  
+          inet6 addr: fe80::9443:41ff:fed5:8fa/64 Scope:Link
+          UP BROADCAST RUNNING ALLMULTI MULTICAST  MTU:1500  Metric:1
+          RX packets:0 errors:0 dropped:0 overruns:0 frame:0
+          TX packets:0 errors:0 dropped:0 overruns:0 carrier:0
+          collisions:0 txqueuelen:0 
+          RX bytes:0 (0.0 B)  TX bytes:0 (0.0 B)
+
+bond0     Link encap:Ethernet  HWaddr BA:85:B8:2B:09:43  
+          BROADCAST MASTER MULTICAST  MTU:1500  Metric:1
+          RX packets:0 errors:0 dropped:0 overruns:0 frame:0
+          TX packets:0 errors:0 dropped:0 overruns:0 carrier:0
+          collisions:0 txqueuelen:1000 
+          RX bytes:0 (0.0 B)  TX bytes:0 (0.0 B)
+
+br-lan    Link encap:Ethernet  HWaddr 4C:43:41:D5:08:EB  
+          inet addr:192.168.1.1  Bcast:192.168.1.255  Mask:255.255.255.0
+          UP BROADCAST MULTICAST  MTU:1500  Metric:1
+          RX packets:0 errors:0 dropped:0 overruns:0 frame:0
+          TX packets:0 errors:0 dropped:0 overruns:0 carrier:0
+          collisions:0 txqueuelen:1000 
+          RX bytes:0 (0.0 B)  TX bytes:0 (0.0 B)
+
+clxdmy    Link encap:Ethernet  HWaddr C2:D8:5B:DC:15:3A  
+          UP BROADCAST RUNNING NOARP ALLMULTI  MTU:1500  Metric:1
+          RX packets:1 errors:0 dropped:1 overruns:0 frame:0
+          TX packets:0 errors:0 dropped:0 overruns:0 carrier:0
+          collisions:0 txqueuelen:32 
+          RX bytes:52 (52.0 B)  TX bytes:0 (0.0 B)
+
+erspan0   Link encap:Ethernet  HWaddr 00:00:00:00:00:00  
+          BROADCAST MULTICAST  MTU:1450  Metric:1
+          RX packets:0 errors:0 dropped:0 overruns:0 frame:0
+          TX packets:0 errors:0 dropped:0 overruns:0 carrier:0
+          collisions:0 txqueuelen:1000 
+          RX bytes:0 (0.0 B)  TX bytes:0 (0.0 B)
+
+eth0      Link encap:Ethernet  HWaddr 4C:43:41:D5:08:EB  
+          UP BROADCAST ALLMULTI MULTICAST  MTU:1500  Metric:1
+          RX packets:0 errors:0 dropped:0 overruns:0 frame:0
+          TX packets:0 errors:0 dropped:0 overruns:0 carrier:0
+          collisions:0 txqueuelen:1000 
+          RX bytes:0 (0.0 B)  TX bytes:0 (0.0 B)
+
+eth1      Link encap:Ethernet  HWaddr 4C:43:41:D5:08:EC  
+          UP BROADCAST ALLMULTI MULTICAST  MTU:1500  Metric:1
+          RX packets:0 errors:0 dropped:0 overruns:0 frame:0
+          TX packets:0 errors:0 dropped:0 overruns:0 carrier:0
+          collisions:0 txqueuelen:1000 
+          RX bytes:0 (0.0 B)  TX bytes:0 (0.0 B)
+          Base address:0x4000 
+
+eth2      Link encap:Ethernet  HWaddr 4C:43:41:D5:08:ED  
+          UP BROADCAST ALLMULTI MULTICAST  MTU:1500  Metric:1
+          RX packets:0 errors:0 dropped:0 overruns:0 frame:0
+          TX packets:0 errors:0 dropped:0 overruns:0 carrier:0
+          collisions:0 txqueuelen:1000 
+          RX bytes:0 (0.0 B)  TX bytes:0 (0.0 B)
+          Base address:0x8000 
+
+eth3      Link encap:Ethernet  HWaddr 4C:43:41:D5:08:EE  
+          UP BROADCAST ALLMULTI MULTICAST  MTU:1500  Metric:1
+          RX packets:0 errors:0 dropped:0 overruns:0 frame:0
+          TX packets:0 errors:0 dropped:0 overruns:0 carrier:0
+          collisions:0 txqueuelen:1000 
+          RX bytes:0 (0.0 B)  TX bytes:0 (0.0 B)
+          Base address:0xc000 
+
+eth4      Link encap:Ethernet  HWaddr 4C:43:41:D5:08:EF  
+          UP BROADCAST ALLMULTI MULTICAST  MTU:1500  Metric:1
+          RX packets:0 errors:0 dropped:0 overruns:0 frame:0
+          TX packets:0 errors:0 dropped:0 overruns:0 carrier:0
+          collisions:0 txqueuelen:1000 
+          RX bytes:0 (0.0 B)  TX bytes:0 (0.0 B)
+
+eth5      Link encap:Ethernet  HWaddr 4C:43:41:D5:08:E8  
+          UP BROADCAST MULTICAST  MTU:1500  Metric:1
+          RX packets:0 errors:0 dropped:0 overruns:0 frame:0
+          TX packets:0 errors:0 dropped:0 overruns:0 carrier:0
+          collisions:0 txqueuelen:1000 
+          RX bytes:0 (0.0 B)  TX bytes:0 (0.0 B)
+          Base address:0x4000 
+
+gre0      Link encap:UNSPEC  HWaddr 00-00-00-00-00-00-00-40-00-00-00-00-00-00-00-00  
+          NOARP  MTU:1476  Metric:1
+          RX packets:0 errors:0 dropped:0 overruns:0 frame:0
+          TX packets:0 errors:0 dropped:0 overruns:0 carrier:0
+          collisions:0 txqueuelen:1000 
+          RX bytes:0 (0.0 B)  TX bytes:0 (0.0 B)
+
+gretap0   Link encap:Ethernet  HWaddr 00:00:00:00:00:00  
+          BROADCAST MULTICAST  MTU:1462  Metric:1
+          RX packets:0 errors:0 dropped:0 overruns:0 frame:0
+          TX packets:0 errors:0 dropped:0 overruns:0 carrier:0
+          collisions:0 txqueuelen:1000 
+          RX bytes:0 (0.0 B)  TX bytes:0 (0.0 B)
+
+ifb0      Link encap:Ethernet  HWaddr 1E:54:29:1B:F2:37  
+          BROADCAST NOARP  MTU:1500  Metric:1
+          RX packets:0 errors:0 dropped:0 overruns:0 frame:0
+          TX packets:0 errors:0 dropped:0 overruns:0 carrier:0
+          collisions:0 txqueuelen:32 
+          RX bytes:0 (0.0 B)  TX bytes:0 (0.0 B)
+
+ifb1      Link encap:Ethernet  HWaddr 26:AC:6A:EE:35:FD  
+          BROADCAST NOARP  MTU:1500  Metric:1
+          RX packets:0 errors:0 dropped:0 overruns:0 frame:0
+          TX packets:0 errors:0 dropped:0 overruns:0 carrier:0
+          collisions:0 txqueuelen:32 
+          RX bytes:0 (0.0 B)  TX bytes:0 (0.0 B)
+
+ip6gre0   Link encap:UNSPEC  HWaddr 00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-00  
+          NOARP  MTU:1448  Metric:1
+          RX packets:0 errors:0 dropped:0 overruns:0 frame:0
+          TX packets:0 errors:0 dropped:0 overruns:0 carrier:0
+          collisions:0 txqueuelen:1000 
+          RX bytes:0 (0.0 B)  TX bytes:0 (0.0 B)
+
+ip6tnl0   Link encap:UNSPEC  HWaddr 00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-00  
+          NOARP  MTU:1452  Metric:1
+          RX packets:0 errors:0 dropped:0 overruns:0 frame:0
+          TX packets:0 errors:0 dropped:0 overruns:0 carrier:0
+          collisions:0 txqueuelen:1000 
+          RX bytes:0 (0.0 B)  TX bytes:0 (0.0 B)
+
+lo        Link encap:Local Loopback  
+          inet addr:127.0.0.1  Mask:255.0.0.0
+          inet6 addr: ::1/128 Scope:Host
+          UP LOOPBACK RUNNING  MTU:65536  Metric:1
+          RX packets:7306 errors:0 dropped:0 overruns:0 frame:0
+          TX packets:7306 errors:0 dropped:0 overruns:0 carrier:0
+          collisions:0 txqueuelen:1000 
+          RX bytes:975523 (952.6 KiB)  TX bytes:975523 (952.6 KiB)
+
+miireg    Link encap:UNSPEC  HWaddr 00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-00  
+          [NO FLAGS]  MTU:0  Metric:1
+          RX packets:0 errors:0 dropped:0 overruns:0 frame:0
+          TX packets:0 errors:0 dropped:0 overruns:0 carrier:0
+          collisions:0 txqueuelen:1000 
+          RX bytes:0 (0.0 B)  TX bytes:0 (0.0 B)
+
+mld-wifi0 Link encap:Ethernet  HWaddr 00:00:00:00:00:00  
+          BROADCAST MULTICAST  MTU:1500  Metric:1
+          RX packets:0 errors:0 dropped:0 overruns:0 frame:0
+          TX packets:0 errors:0 dropped:0 overruns:0 carrier:0
+          collisions:0 txqueuelen:1000 
+          RX bytes:0 (0.0 B)  TX bytes:0 (0.0 B)
+
+sit0      Link encap:IPv6-in-IPv4  
+          NOARP  MTU:1480  Metric:1
+          RX packets:0 errors:0 dropped:0 overruns:0 frame:0
+          TX packets:0 errors:0 dropped:0 overruns:0 carrier:0
+          collisions:0 txqueuelen:1000 
+          RX bytes:0 (0.0 B)  TX bytes:0 (0.0 B)
+
+soc0      Link encap:UNSPEC  HWaddr 00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-00  
+          [NO FLAGS]  MTU:0  Metric:1
+          RX packets:0 errors:0 dropped:0 overruns:0 frame:0
+          TX packets:0 errors:0 dropped:0 overruns:0 carrier:0
+          collisions:0 txqueuelen:1000 
+          RX bytes:0 (0.0 B)  TX bytes:0 (0.0 B)
+
+soc1      Link encap:UNSPEC  HWaddr 00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-00  
+          [NO FLAGS]  MTU:0  Metric:1
+          RX packets:0 errors:0 dropped:0 overruns:0 frame:0
+          TX packets:0 errors:0 dropped:0 overruns:0 carrier:0
+          collisions:0 txqueuelen:1000 
+          RX bytes:0 (0.0 B)  TX bytes:0 (0.0 B)
+
+soc2      Link encap:UNSPEC  HWaddr 00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-00  
+          [NO FLAGS]  MTU:0  Metric:1
+          RX packets:0 errors:0 dropped:0 overruns:0 frame:0
+          TX packets:0 errors:0 dropped:0 overruns:0 carrier:0
+          collisions:0 txqueuelen:1000 
+          RX bytes:0 (0.0 B)  TX bytes:0 (0.0 B)
+
+teql0     Link encap:UNSPEC  HWaddr 00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-00  
+          NOARP  MTU:1500  Metric:1
+          RX packets:0 errors:0 dropped:0 overruns:0 frame:0
+          TX packets:0 errors:0 dropped:0 overruns:0 carrier:0
+          collisions:0 txqueuelen:100 
+          RX bytes:0 (0.0 B)  TX bytes:0 (0.0 B)
+
+wifi0     Link encap:UNSPEC  HWaddr 4C-43-41-D5-08-F1-00-00-00-00-00-00-00-00-00-00  
+          UP BROADCAST RUNNING MULTICAST  MTU:1500  Metric:1
+          RX packets:0 errors:0 dropped:0 overruns:0 frame:0
+          TX packets:0 errors:0 dropped:0 overruns:0 carrier:0
+          collisions:0 txqueuelen:2699 
+          RX bytes:0 (0.0 B)  TX bytes:0 (0.0 B)
+
+wifi1     Link encap:UNSPEC  HWaddr 4C-43-41-D5-08-F0-00-00-00-00-00-00-00-00-00-00  
+          UP BROADCAST RUNNING MULTICAST  MTU:1500  Metric:1
+          RX packets:0 errors:0 dropped:0 overruns:0 frame:0
+          TX packets:0 errors:0 dropped:0 overruns:0 carrier:0
+          collisions:0 txqueuelen:2699 
+          RX bytes:0 (0.0 B)  TX bytes:0 (0.0 B)
+
+wifi2     Link encap:UNSPEC  HWaddr 96-43-41-D5-08-F2-00-00-00-00-00-00-00-00-00-00  
+          UP BROADCAST RUNNING MULTICAST  MTU:1500  Metric:1
+          RX packets:0 errors:0 dropped:0 overruns:0 frame:0
+          TX packets:0 errors:0 dropped:0 overruns:0 carrier:0
+          collisions:0 txqueuelen:2699 
+          RX bytes:0 (0.0 B)  TX bytes:0 (0.0 B)
+

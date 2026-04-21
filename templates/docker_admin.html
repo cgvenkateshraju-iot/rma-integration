@@ -1,0 +1,76 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <title>Docker Admin</title>
+  <style>
+    body { font-family: system-ui, sans-serif; padding: 16px; }
+    .card { border: 1px solid #ddd; border-radius: 10px; padding: 12px; margin: 10px 0; }
+    .row { display: flex; gap: 8px; align-items: center; justify-content: space-between; }
+    button { padding: 6px 10px; border-radius: 8px; border: 1px solid #ccc; cursor: pointer; }
+    .muted { color: #666; font-size: 12px; }
+    #msg { margin-bottom: 10px; }
+  </style>
+</head>
+<body>
+  <h1>Docker Admin</h1>
+  <div id="msg" class="muted">Loading…</div>
+  <div id="docker-admin"></div>
+
+  <script>
+  (async function(){
+    const msg = document.getElementById('msg');
+    const root = document.getElementById('docker-admin');
+
+    async function load() {
+      msg.textContent = 'Loading…';
+      try {
+        const res = await fetch('/admin/docker/containers', { credentials: 'same-origin' });
+        const data = await res.json();
+        if (!res.ok || !data.ok) {
+          msg.textContent = 'Failed to load containers: ' + (data.reason || data.error || res.status);
+          return;
+        }
+        const csrf = data.csrf;
+        const items = data.items || [];
+        msg.textContent = items.length ? '' : 'No allowed containers.';
+
+        root.innerHTML = items.map(it => {
+          const actions = it.self
+            ? `<button onclick="dockerAction('restart','${it.name}')">Restart this app</button>`
+            : `<button onclick="dockerAction('start','${it.name}')">Start</button>
+               <button onclick="dockerAction('stop','${it.name}')">Stop</button>
+               <button onclick="dockerAction('restart','${it.name}')">Restart</button>`;
+          return `
+            <div class="card">
+              <div class="row">
+                <div>
+                  <strong>${it.name}</strong>
+                  <div class="muted">status: ${it.status}${it.self ? ' (this app)' : ''}</div>
+                </div>
+                <div>${actions}</div>
+              </div>
+            </div>`;
+        }).join('');
+
+        window.dockerAction = async (action, name) => {
+          const r = await fetch(`/admin/docker/${action}/${encodeURIComponent(name)}`, {
+            method: 'POST',
+            headers: { 'x-csrf-token': csrf },
+            credentials: 'same-origin'
+          });
+          const d = await r.json().catch(() => ({}));
+          if (!r.ok || !d.ok) alert(`Failed: ${d.reason || d.error || r.status}`);
+          // Page will briefly drop on restart; reload view when it comes back
+          setTimeout(load, 1200);
+        };
+      } catch (e) {
+        msg.textContent = 'Error: ' + e;
+      }
+    }
+
+    await load();
+  })();
+  </script>
+</body>
+</html>

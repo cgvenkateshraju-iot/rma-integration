@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pyqt-docker-admin"
+version = "0.1.0"
+description = "PyQt control for Docker compose service"
+requires-python = ">=3.9"
+dependencies = [
+    "docker>=6.1",
+    "PyQt6>=6.5"
+]
+
+[project.scripts]
+docker-admin-gui = "pyqt_docker_admin_launcher:main"

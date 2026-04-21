@@ -1,0 +1,13 @@
+<div class="card mb-3 shadow">
+    <div class="card-header bg-info text-white">
+        <h6 class="m-0 fw-bold">Memory Summary</h6>
+    </div>
+    <div class="card-body fs-5">
+        <ul class="list-group list-group-flush">
+            <li class="list-group-item"><strong>Total Memory:</strong> {{ memory_info.get('total', 'N/A') }}</li>
+            <li class="list-group-item"><strong>Used:</strong> {{ memory_info.get('used', 'N/A') }}</li>
+            <li class="list-group-item"><strong>Free:</strong> {{ memory_info.get('free', 'N/A') }}</li>
+            <li class="list-group-item"><strong>Swap:</strong> {{ memory_info.get('swap', 'N/A') }}</li>
+        </ul>
+    </div>
+</div>

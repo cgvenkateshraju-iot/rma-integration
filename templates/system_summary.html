@@ -1,0 +1,29 @@
+<div class="card shadow mb-4">
+    <div class="card-header bg-dark text-white">
+        <h6 class="m-0 fw-bold">System Summary</h6>
+    </div>
+    <div class="card-body">
+        {% if system_summary %}
+            <div class="table-responsive">
+                <table class="table table-bordered table-striped mb-0">
+                    <thead class="table-secondary">
+                        <tr>
+                            <th>Key</th>
+                            <th>Value</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        {% for key, value in system_summary.items() %}
+                        <tr>
+                            <td><strong>{{ key }}</strong></td>
+                            <td>{{ value }}</td>
+                        </tr>
+                        {% endfor %}
+                    </tbody>
+                </table>
+            </div>
+        {% else %}
+            <p class="text-muted">⚠️ No system summary data available.</p>
+        {% endif %}
+    </div>
+</div>

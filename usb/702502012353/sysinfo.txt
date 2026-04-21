@@ -1,0 +1,1383 @@
+
+============ sysinfo ============
+
+Calix ONT GS2029E
+  GigEth ports:    1
+  POTS ports:      0       Slic:LE9540
+  RF ports:        0
+  MFG S/N:         702502012353
+  FSAN S/N:        CXNK01BCA8D2
+  SW Release Ver:  25.2.0.0.32
+  Kernel Version:  Linux 5.4.213 May 9 armv7l GNU/Linux 
+
+Running    : 25.2.0.0.32
+
+============ bspinfo ============
+
+      ont_type_string : GS2029E
+            module_id : 115 (0x73)
+        dtm_module_id : 0 (0x0)
+         manufacturer : Calix
+       num_feth_ports : 0
+       num_geth_ports : 0
+     num_10geth_ports : 1
+      num_gfast_ports : 0
+       num_pots_ports : 0
+         num_rf_ports : 0
+       num_usb2_ports : 1
+       num_usb3_ports : 0
+      num_wifi_radios : 3
+    num_mac_addresses : 7
+               mfg_sn : 702502012353
+              fsan_sn : CXNK01BCA8D2
+              gponPwd : 
+             mac_addr : e4:6c:d1:c6:e3:59
+          part_number : 3000306910
+                 clei : BVMNK10ARA
+         country_code : US
+        firmware_flag : 0
+             wan_type : copper-ethernet (0)
+             wan_mode : 1
+           gfast_mode : 0
+            init_done : 0
+          ups_support : 0
+           gw_support : 1
+          poe_support : 0
+          puf_support : 1
+          gps_support : 0
+         lldp_support : 0
+    l2cp_port_support : 0
+10g_speedtest_support : 0
+             dual_soc : 0
+            work_mode : 1
+      lan_wan_support : 0
+   interface-mask-10g : 0x0
+        pluggable_wan : 0
+             meshonly : 0
+             virtual6 : 1
+    vendorProductInfo : EE (0x4545)
+     lan_port_devname : eth0
+     wan_port_devname : eth1
+lan_port_display_ports : 1
+wan_port_display_ports : 2
+wireless_5g_id_string : 
+        mfg_info_size : 0
+             mfg_info : (null)
+             mfg_date : 20250213
+           mfg_sw_ver : 24.4.0.0.52
+  clx_100_part_number : 1000603410
+       voice_led_ctrl : 0
+      voip_host_count : 0
+      mgmt_host_count : 0
+             soc_type : exos
+           en_wpa_key : 90931d825e91dbc5
+---- label info ----
+                 ssid : CXNK01BCA8D2
+           encryption : AES
+              wpa_key : b4bce7e2ad030187
+           ip_address : 192.168.1.1
+             password : 1001b59d
+            user_name : admin
+          support_pwd : 1001b59d!5upporT
+
+============ dmesg ============
+
+[    0.000000] Booting Linux on physical CPU 0x0
+[    0.000000] Linux version 5.4.213 (built-with-ode@ctr-sr7E5HvuoOOu) (gcc version 7.5.0 (OpenWrt GCC 7.5.0 r12.2_00022.0)) #0 SMP PREEMPT Fri May 9 16:48:20 2025
+[    0.000000] CPU: ARMv7 Processor [51af8014] revision 4 (ARMv7), cr=10c0383d
+[    0.000000] CPU: div instructions available: patching division code
+[    0.000000] CPU: PIPT / VIPT nonaliasing data cache, VIPT aliasing instruction cache
+[    0.000000] OF: fdt: Machine model: CALIX,GS2029E
+[    0.000000] OF: fdt: Ignoring memory range 0x40000000 - 0x41000000
+[    0.000000] Memory policy: Data cache writealloc
+[    0.000000] On node 0 totalpages: 231168
+[    0.000000]   Normal zone: 2264 pages used for memmap
+[    0.000000]   Normal zone: 0 pages reserved
+[    0.000000]   Normal zone: 231168 pages, LIFO batch:63
+[    0.000000] psci: probing for conduit method from DT.
+[    0.000000] psci: PSCIv1.0 detected in firmware.
+[    0.000000] psci: Using standard PSCI v0.2 function IDs
+[    0.000000] psci: MIGRATE_INFO_TYPE not supported.
+[    0.000000] psci: SMC Calling Convention v1.0
+[    0.000000] percpu: Embedded 15 pages/cpu s32396 r8192 d20852 u61440
+[    0.000000] pcpu-alloc: s32396 r8192 d20852 u61440 alloc=15*4096
+[    0.000000] pcpu-alloc: [0] 0 [0] 1 [0] 2 [0] 3 
+[    0.000000] Built 1 zonelists, mobility grouping on.  Total pages: 228904
+[    0.000000] Kernel command line: console=ttyMSM0,115200n8 ubi.mtd=rootfs root=mtd:ubi_rootfs rootfstype=squashfs rootwait swiotlb=1
+[    0.000000] Dentry cache hash table entries: 131072 (order: 7, 524288 bytes, linear)
+[    0.000000] Inode-cache hash table entries: 65536 (order: 6, 262144 bytes, linear)
+[    0.000000] mem auto-init: stack:off, heap alloc:off, heap free:off
+[    0.000000] Memory: 903204K/924672K available (7543K kernel code, 342K rwdata, 2380K rodata, 1024K init, 367K bss, 21468K reserved, 0K cma-reserved, 0K highmem)
+[    0.000000] SLUB: HWalign=64, Order=0-3, MinObjects=0, CPUs=4, Nodes=1
+[    0.000000] rcu: Preemptible hierarchical RCU implementation.
+[    0.000000] 	Tasks RCU enabled.
+[    0.000000] rcu: RCU calculated value of scheduler-enlistment delay is 10 jiffies.
+[    0.000000] NR_IRQS: 16, nr_irqs: 16, preallocated irqs: 16
+[    0.000000] GICv2m: range[mem 0x0b00a000-0x0b00affc], SPI[448:479]
+[    0.000000] arch_timer: cp15 and mmio timer(s) running at 24.00MHz (virt/virt).
+[    0.000000] clocksource: arch_sys_counter: mask: 0xffffffffffffff max_cycles: 0x588fe9dc0, max_idle_ns: 440795202592 ns
+[    0.000004] sched_clock: 56 bits at 24MHz, resolution 41ns, wraps every 4398046511097ns
+[    0.000015] Switching to timer-based delay loop, resolution 41ns
+[    0.000331] Calibrating delay loop (skipped), value calculated using timer frequency.. 48.00 BogoMIPS (lpj=240000)
+[    0.000343] pid_max: default: 32768 minimum: 301
+[    0.000458] LSM: Security Framework initializing
+[    0.000544] AppArmor: AppArmor initialized
+[    0.000593] Mount-cache hash table entries: 2048 (order: 1, 8192 bytes, linear)
+[    0.000605] Mountpoint-cache hash table entries: 2048 (order: 1, 8192 bytes, linear)
+[    0.001287] CPU: Testing write buffer coherency: ok
+[    0.001579] CPU0: thread -1, cpu 0, socket 0, mpidr 80000000
+[    0.002098] Setting up static identity map for 0x41100000 - 0x41100060
+[    0.002200] rcu: Hierarchical SRCU implementation.
+[    0.004247] MSM Memory Dump base table set up
+[    0.004268] MSM Memory Dump apps data table set up
+[    0.004510] smp: Bringing up secondary CPUs ...
+[    0.005253] CPU1: thread -1, cpu 1, socket 0, mpidr 80000001
+[    0.006041] CPU2: thread -1, cpu 2, socket 0, mpidr 80000002
+[    0.006765] CPU3: thread -1, cpu 3, socket 0, mpidr 80000003
+[    0.006843] smp: Brought up 1 node, 4 CPUs
+[    0.006860] SMP: Total of 4 processors activated (192.00 BogoMIPS).
+[    0.006866] CPU: All CPU(s) started in SVC mode.
+[    0.016931] VFP support v0.3: implementor 51 architecture 3 part 40 variant 3 rev 4
+[    0.017196] clocksource: jiffies: mask: 0xffffffff max_cycles: 0xffffffff, max_idle_ns: 19112604462750000 ns
+[    0.017212] futex hash table entries: 1024 (order: 4, 65536 bytes, linear)
+[    0.017397] pinctrl core: initialized pinctrl subsystem
+[    0.018455] NET: Registered protocol family 16
+[    0.018716] DMA: preallocated 256 KiB pool for atomic coherent allocations
+[    0.019111] audit: initializing netlink subsys (disabled)
+[    0.019263] audit: type=2000 audit(0.010:1): state=initialized audit_enabled=0 res=1
+[    0.019687] cpuidle: using governor ladder
+[    0.019713] cpuidle: using governor menu
+[    0.019886] NET: Registered protocol family 42
+[    0.020130] hw-breakpoint: found 5 (+1 reserved) breakpoint and 4 watchpoint registers.
+[    0.020137] hw-breakpoint: maximum watchpoint size is 8 bytes.
+[    0.021245] printk: console [pstore-1] enabled
+[    0.021325] pstore: Registered ramoops as persistent store backend
+[    0.021334] ramoops: using 0x100000@0x7ff00000, ecc: 0
+[    0.023883] gpio gpiochip0: (1000000.pinctrl): created GPIO range 0->79 ==> 1000000.pinctrl PIN 0->79
+[    0.024015] gpio gpiochip0: (1000000.pinctrl): added GPIO chardev (254:0)
+[    0.024071] gpiochip_setup_dev: registered GPIOs 0 to 79 on device: gpiochip0 (1000000.pinctrl)
+[    0.069169] qcom,cpr4-apss-regulator b018000.cpr4-ctrl: CPR valid fuse count: 4
+[    0.070943] msm_sps_probe: sps:sps is ready
+[    2.844400] usbcore: registered new interface driver usbfs
+[    2.844448] usbcore: registered new interface driver hub
+[    2.844486] usbcore: registered new device driver usb
+[    2.844518] pps_core: LinuxPPS API ver. 1 registered
+[    2.844526] pps_core: Software ver. 5.3.6 - Copyright 2005-2007 Rodolfo Giometti <giometti@linux.it>
+[    2.844545] PTP clock support registered
+[    2.845629] workqueue: max_active 576 requested for napi_workq is out of range, clamping between 1 and 512
+[    2.846671] s2: supplied by regulator-dummy
+[    2.846931] clocksource: Switched to clocksource arch_sys_counter
+[    2.847560] AppArmor: AppArmor Filesystem Enabled
+[    2.848011] !!!serial_console_disable: 0
+[    2.848082] thermal_sys: Registered thermal governor 'step_wise'
+[    2.848085] thermal_sys: Registered thermal governor 'user_space'
+[    2.849264] NET: Registered protocol family 2
+[    2.849453] IP idents hash table entries: 16384 (order: 5, 131072 bytes, linear)
+[    2.850122] l2: supplied by regulator-dummy
+[    2.850617] tcp_listen_portaddr_hash hash table entries: 512 (order: 0, 6144 bytes, linear)
+[    2.850652] TCP established hash table entries: 8192 (order: 3, 32768 bytes, linear)
+[    2.850738] TCP bind hash table entries: 8192 (order: 4, 65536 bytes, linear)
+[    2.850880] TCP: Hash tables configured (established 8192 bind 8192)
+[    2.850967] UDP hash table entries: 512 (order: 2, 16384 bytes, linear)
+[    2.851246] UDP-Lite hash table entries: 512 (order: 2, 16384 bytes, linear)
+[    2.851497] NET: Registered protocol family 1
+[    2.851526] PCI: CLS 0 bytes, default 64
+[    2.852442] hw perfevents: enabled with armv7_cortex_a7 PMU driver, 7 counters available
+[    2.853298] Initialise system trusted keyrings
+[    2.853469] workingset: timestamp_bits=14 max_order=18 bucket_order=4
+[    2.858111] squashfs: version 4.0 (2009/01/31) Phillip Lougher
+[    2.858577] jffs2: version 2.2 (NAND) (SUMMARY) (LZMA) (RTIME) (CMODE_PRIORITY) (c) 2001-2006 Red Hat, Inc.
+[    2.886094] Key type asymmetric registered
+[    2.886105] Asymmetric key parser 'x509' registered
+[    2.890497] qcom-qmp-phy 84000.phy: Registered Qcom-QMP phy
+[    2.890709] qcom-qmp-phy 78000.ssphy: 78000.ssphy supply vdda-phy not found, using dummy regulator
+[    2.890769] qcom-qmp-phy 78000.ssphy: 78000.ssphy supply vdda-pll not found, using dummy regulator
+[    2.891443] qcom-qmp-phy 78000.ssphy: Registered Qcom-QMP phy
+[    2.892226] qcom-pcie 20000000.pci: GPIO lookup for consumer perst
+[    2.892233] qcom-pcie 20000000.pci: using device tree for GPIO lookup
+[    2.892249] of_get_named_gpiod_flags: can't parse 'perst-gpios' property of node '/soc/pci@20000000[0]'
+[    2.892273] of_get_named_gpiod_flags: parsed 'perst-gpio' property of node '/soc/pci@20000000[0]' - status (0)
+[    2.892447] qcom-pcie 20000000.pci: IRQ mdm2ap_e911 not found
+[    2.895099] qcom-pcie 20000000.pci: host bridge /soc/pci@20000000 ranges:
+[    2.895134] qcom-pcie 20000000.pci:    IO 0x20200000..0x2020ffff -> 0x20200000
+[    2.895159] qcom-pcie 20000000.pci:   MEM 0x20220000..0x2fffffff -> 0x20220000
+[    4.018622] qcom-pcie 20000000.pci: Phy link never came up. PARF_LTSSM: 0x100
+[    4.020169] qcom-pcie 20000000.pci: cannot initialize host
+[    4.020269] qcom-pcie: probe of 20000000.pci failed with error -110
+[    4.022875] bam-dma-engine 704000.dma: num-channels unspecified in dt
+[    4.022887] bam-dma-engine 704000.dma: num-ees unspecified in dt
+[    4.023804] bam-dma-engine 7884000.dma: qcom,controlled-remotely unspecified
+[    4.025117] bam-dma-engine 7984000.dma: qcom,controlled-remotely unspecified
+[    4.025849] msm-dcc b3000.dcc: DCC XPU is not specified
+[    4.026031] msm-dcc b3000.dcc: jiffies_64: 0xffff8c62, cntvct_64: 0x243476e6
+[    4.026045] msm-dcc b3000.dcc: gcnt_hi: 0x00000000(0x(ptrval))
+[    4.026056] msm-dcc b3000.dcc: gcnt_lo: 0x2434796b(0x(ptrval))
+[    4.026561] global timer is null
+[    4.026729] CPU: IPQ6010, SoC Version: 1.0
+[    4.026738] OEM_ID: 472, PROD_ID: 17733
+[    4.027260] msm_rpm_log_probe: OK
+[    4.027972] TZ SMMU State: SMMU Stage2 Enabled
+[    4.028036] TZ Log : Will warn on Access Violation, as paniconaccessviolation is not set
+[    4.028561] *>>>>>>>>>>>>>>>>>>>> Kernel: This is the 1th booting <<<<<<<<<<<<<<<<<<<<<*
+[    4.028575] psyslog: base:0x7fe00000, size:0x00100000, last buf size:0x100000, last magic code:0x41484f55
+[    4.028721] [CDBG]: magic = 0x434c5877
+[    4.028737] Calix Boot Info:[Cold Boot] CR-Count[1] PR-Count[1] Reason[0x00000002] full_factory_reset[0x00000000]
+[    4.029089] msm_serial 78b3000.serial: msm_serial: detected port #1
+[    4.029126] msm_serial 78b3000.serial: uartclk = 24000000
+[    4.029174] 78b3000.serial: ttyMSM1 at MMIO 0x78b3000 (irq = 27, base_baud = 1500000) is a MSM
+[    4.029415] msm_serial 78b1000.serial: msm_serial: detected port #0
+[    4.029446] msm_serial 78b1000.serial: uartclk = 1843199
+[    4.029481] 78b1000.serial: ttyMSM0 at MMIO 0x78b1000 (irq = 28, base_baud = 115199) is a MSM
+[    4.029505] msm_serial: console setup on port #0
+[    4.849156] printk: console [ttyMSM0] enabled
+[    4.854032] msm_serial: driver initialized
+[    4.858426] random: crng init done
+[    4.864711] brd: module loaded
+[    4.868470] loop: module loaded
+[    4.870088] nand: device found, Manufacturer ID: 0xef, Chip ID: 0xac
+[    4.871532] nand: Winbond W29N04KZ
+[    4.878143] nand: 512 MiB, SLC, erase size: 128 KiB, page size: 2048, OOB size: 128
+[    4.881454] 23 fixed-partitions partitions found on MTD device qcom_nand.0
+[    4.888901] Creating 23 MTD partitions on "qcom_nand.0":
+[    4.895834] 0x000000000000-0x000000180000 : "0:SBL1"
+[    4.903177] 0x000000180000-0x000000280000 : "0:MIBIB"
+[    4.907620] 0x000000280000-0x000000300000 : "0:BOOTCONFIG"
+[    4.912134] 0x000000300000-0x000000380000 : "0:BOOTCONFIG1"
+[    4.917534] 0x000000380000-0x000000700000 : "0:QSEE"
+[    4.925626] 0x000000700000-0x000000a80000 : "0:QSEE_1"
+[    4.930845] 0x000000a80000-0x000000b00000 : "0:DEVCFG"
+[    4.933165] 0x000000b00000-0x000000b80000 : "0:DEVCFG_1"
+[    4.938307] 0x000000b80000-0x000000c00000 : "0:RPM"
+[    4.943747] 0x000000c00000-0x000000c80000 : "0:RPM_1"
+[    4.948400] 0x000000c80000-0x000000d00000 : "0:CDT"
+[    4.953565] 0x000000d00000-0x000000d80000 : "0:CDT_1"
+[    4.958266] 0x000000d80000-0x000000e00000 : "0:APPSBLENV"
+[    4.963448] 0x000000e00000-0x000000f80000 : "0:APPSBL"
+[    4.969741] 0x000000f80000-0x000001100000 : "0:APPSBL_1"
+[    4.974740] 0x000001100000-0x000001180000 : "0:ART"
+[    4.979343] 0x000001180000-0x000006780000 : "rootfs"
+[    5.058763] mtd: device 16 (rootfs) set to be root filesystem
+[    5.059055] mtdsplit: no squashfs found in "rootfs"
+[    5.063493] 0x000006780000-0x00000bd80000 : "rootfs_1"
+[    5.143926] 0x00000bd80000-0x00000be00000 : "0:ETHPHYFW"
+[    5.144932] 0x00000be00000-0x00000c000000 : "0:CSSS"
+[    5.150630] 0x00000c000000-0x00000d100000 : "noerase"
+[    5.168634] 0x00000d100000-0x00001ff00000 : "exa_data"
+[    5.432977] 0x00001ff00000-0x000020000000 : "nvram"
+[    5.435129] spi_qup 78b5000.spi: IN:block:16, fifo:64, OUT:block:16, fifo:64
+[    5.437288] spi-nor spi0.0: unrecognized JEDEC id bytes: 00 00 00 00 00 00
+[    5.444370] spi_qup 78b6000.spi: IN:block:16, fifo:64, OUT:block:16, fifo:64
+[    5.452012] mdio_bus fixed-0: GPIO lookup for consumer reset
+[    5.452024] mdio_bus fixed-0: using lookup tables for GPIO lookup
+[    5.452041] mdio_bus fixed-0: No GPIO consumer reset found
+[    5.452327] of_get_named_gpiod_flags: parsed 'phy-reset-gpio' property of node '/soc/mdio@90000[0]' - status (0)
+[    5.452339] qca-mdio 90000.mdio: Reset PHY by GPIO 75
+[    5.669100] qca-mdio 90000.mdio: programe EPHY reg 0xc90f018 with 0x320c41
+[    5.669412] qca-mdio 90000.mdio: programe UNIPHY reg 0xc90f014 with 0x1cc5
+[    5.820177] mdio_bus 90000.mdio: GPIO lookup for consumer reset
+[    5.820190] mdio_bus 90000.mdio: using device tree for GPIO lookup
+[    5.820212] of_get_named_gpiod_flags: can't parse 'reset-gpios' property of node '/soc/mdio@90000[0]'
+[    5.820231] of_get_named_gpiod_flags: can't parse 'reset-gpio' property of node '/soc/mdio@90000[0]'
+[    5.820245] mdio_bus 90000.mdio: using lookup tables for GPIO lookup
+[    5.820256] mdio_bus 90000.mdio: No GPIO consumer reset found
+[    5.820526] mdio_bus 90000.mdio:01: GPIO lookup for consumer reset
+[    5.820539] mdio_bus 90000.mdio:01: using device tree for GPIO lookup
+[    5.820559] of_get_named_gpiod_flags: can't parse 'reset-gpios' property of node '/soc/mdio@90000/ethernet-phy@0[0]'
+[    5.820579] of_get_named_gpiod_flags: can't parse 'reset-gpio' property of node '/soc/mdio@90000/ethernet-phy@0[0]'
+[    5.820592] mdio_bus 90000.mdio:01: using lookup tables for GPIO lookup
+[    5.820603] mdio_bus 90000.mdio:01: No GPIO consumer reset found
+[    5.820889] mdio_bus 90000.mdio:02: GPIO lookup for consumer reset
+[    5.820900] mdio_bus 90000.mdio:02: using device tree for GPIO lookup
+[    5.820922] of_get_named_gpiod_flags: can't parse 'reset-gpios' property of node '/soc/mdio@90000/ethernet-phy@1[0]'
+[    5.820942] of_get_named_gpiod_flags: can't parse 'reset-gpio' property of node '/soc/mdio@90000/ethernet-phy@1[0]'
+[    5.820955] mdio_bus 90000.mdio:02: using lookup tables for GPIO lookup
+[    5.820967] mdio_bus 90000.mdio:02: No GPIO consumer reset found
+[    5.821241] mdio_bus 90000.mdio:03: GPIO lookup for consumer reset
+[    5.821253] mdio_bus 90000.mdio:03: using device tree for GPIO lookup
+[    5.821274] of_get_named_gpiod_flags: can't parse 'reset-gpios' property of node '/soc/mdio@90000/ethernet-phy@2[0]'
+[    5.821293] of_get_named_gpiod_flags: can't parse 'reset-gpio' property of node '/soc/mdio@90000/ethernet-phy@2[0]'
+[    5.821306] mdio_bus 90000.mdio:03: using lookup tables for GPIO lookup
+[    5.821318] mdio_bus 90000.mdio:03: No GPIO consumer reset found
+[    5.821561] mdio_bus 90000.mdio:04: GPIO lookup for consumer reset
+[    5.821572] mdio_bus 90000.mdio:04: using device tree for GPIO lookup
+[    5.821594] of_get_named_gpiod_flags: can't parse 'reset-gpios' property of node '/soc/mdio@90000/ethernet-phy@3[0]'
+[    5.821614] of_get_named_gpiod_flags: can't parse 'reset-gpio' property of node '/soc/mdio@90000/ethernet-phy@3[0]'
+[    5.821626] mdio_bus 90000.mdio:04: using lookup tables for GPIO lookup
+[    5.821638] mdio_bus 90000.mdio:04: No GPIO consumer reset found
+[    5.821717] qca-mdio 90000.mdio: qca-mdio driver was registered
+[    5.821951] usbcore: registered new interface driver usbserial_generic
+[    5.826464] usbserial: USB Serial support registered for generic
+[    5.833086] usbcore: registered new interface driver ch341
+[    5.839229] usbserial: USB Serial support registered for ch341-uart
+[    5.844518] usbcore: registered new interface driver pl2303
+[    5.850689] usbserial: USB Serial support registered for pl2303
+[    5.856214] i2c /dev entries driver
+[    5.866046] device-mapper: ioctl: 4.41.0-ioctl (2019-09-16) initialised: dm-devel@redhat.com
+[    5.867079] qti_scm_restart_reason qti,scm_restart_reason: reset_reason : Power on Reset [0x20]
+[    5.874585] qcom_ice_get_device_tree_data: No vdd-hba-supply regulator, assuming not needed
+[    5.882763] ICE IRQ = 32
+[    5.891262] pwrseq_ipq soc:sd-pwrseq: GPIO lookup for consumer reset
+[    5.891274] pwrseq_ipq soc:sd-pwrseq: using device tree for GPIO lookup
+[    5.891307] of_get_named_gpiod_flags: parsed 'reset-gpios' property of node '/soc/sd-pwrseq[0]' - status (0)
+[    5.891505] sdhci: Secure Digital Host Controller Interface driver
+[    5.893801] sdhci: Copyright(c) Pierre Ossman
+[    5.899804] sdhci-pltfm: SDHCI platform and OF driver helper
+[    5.904359] sdhci_msm 7804000.sdhci: GPIO lookup for consumer wp
+[    5.904370] sdhci_msm 7804000.sdhci: using device tree for GPIO lookup
+[    5.904390] of_get_named_gpiod_flags: can't parse 'wp-gpios' property of node '/soc/sdhci@7804000[0]'
+[    5.904411] of_get_named_gpiod_flags: can't parse 'wp-gpio' property of node '/soc/sdhci@7804000[0]'
+[    5.904426] sdhci_msm 7804000.sdhci: using lookup tables for GPIO lookup
+[    5.904439] sdhci_msm 7804000.sdhci: No GPIO consumer wp found
+[    5.904496] qcom_ice_get_pdevice: found ice device a09102f7
+[    5.909962] qcom_ice_get_pdevice: matching platform device e51cbde0
+[    5.915556] qcom_ice 7808000.sdcc1ice: QC ICE 3.1.10 device found @0x6ca10dac
+[    5.952783] mmc0: SDHCI controller on 7804000.sdhci [7804000.sdhci] using ADMA 64-bit
+[    5.956115] remoteproc remoteproc0: cd00000.remoteproc is available
+[    5.960195] coresight-tmc 6047000.tmc: failed to get flush cti, defer probe
+[    5.965843] coresight-dynamic-funnel 6041000.funnel: Uses obsolete Coresight DT bindings
+[    5.975409] coresight coresight-etm0: CPU0: ETM v4.0 initialized
+[    5.981155] coresight-etm4x 619c000.etm: CPU0: (null) initialized
+[    5.987682] coresight coresight-etm1: CPU1: ETM v4.0 initialized
+[    5.993069] coresight-etm4x 619d000.etm: CPU1: (null) initialized
+[    5.999402] coresight coresight-etm2: CPU2: ETM v4.0 initialized
+[    6.005017] coresight-etm4x 619e000.etm: CPU2: (null) initialized
+[    6.011399] coresight coresight-etm3: CPU3: ETM v4.0 initialized
+[    6.017073] coresight-etm4x 619f000.etm: CPU3: (null) initialized
+[    6.023310] coresight-stm 6002000.stm: coresight-stm : stm_register_device failed, probing deferred
+[    6.029246] OF: graph: no port node found in /soc/cti@6010000
+[    6.038149] OF: graph: no port node found in /soc/cti@6011000
+[    6.044035] OF: graph: no port node found in /soc/cti@6012000
+[    6.049779] OF: graph: no port node found in /soc/cti@6013000
+[    6.055487] OF: graph: no port node found in /soc/cti@6014000
+[    6.061242] OF: graph: no port node found in /soc/cti@6015000
+[    6.066985] OF: graph: no port node found in /soc/cti@6016000
+[    6.072682] OF: graph: no port node found in /soc/cti@6017000
+[    6.078454] OF: graph: no port node found in /soc/cti@6018000
+[    6.084140] OF: graph: no port node found in /soc/cti@6019000
+[    6.089880] OF: graph: no port node found in /soc/cti@601a000
+[    6.095599] OF: graph: no port node found in /soc/cti@601b000
+[    6.101347] OF: graph: no port node found in /soc/cti@601c000
+[    6.107070] OF: graph: no port node found in /soc/cti@601d000
+[    6.112789] OF: graph: no port node found in /soc/cti@601e000
+[    6.118532] OF: graph: no port node found in /soc/cti@601f000
+[    6.124247] OF: graph: no port node found in /soc/cti@6198000
+[    6.129996] OF: graph: no port node found in /soc/cti@6199000
+[    6.135702] OF: graph: no port node found in /soc/cti@619a000
+[    6.141452] OF: graph: no port node found in /soc/cti@619b000
+[    6.147180] OF: graph: no port node found in /soc/cti@610c000
+[    6.153602] OF: graph: no port node found in /soc/hwevent@6101000
+[    6.158483] coresight-hwevent 6101000.hwevent: No csr data
+[    6.164782] OF: graph: no port node found in /soc/csr@6001000
+[    6.170012] coresight-csr 6001000.csr: CSR initialized: coresight-csr
+[    6.176627] NET: Registered protocol family 10
+[    6.182952] Segment Routing with IPv6
+[    6.186558] NET: Registered protocol family 17
+[    6.190314] Bridge firewalling registered
+[    6.194569] 8021q: 802.1Q VLAN Support v1.8
+[    6.198846] Registering SWP/SWPB emulation handler
+[    6.202763] registered taskstats version 1
+[    6.207516] Loading compiled-in X.509 certificates
+[    6.213151] Key type encrypted registered
+[    6.216365] AppArmor: AppArmor sha1 policy hashing enabled
+[    6.237379] qcom,cpr4-apss-regulator b018000.cpr4-ctrl: CPR valid fuse count: 4
+[    6.237585] cpr4_ipq807x_apss_read_fuse_data: apc_corner: speed bin = 0
+[    6.243498] cpr4_ipq807x_apss_read_fuse_data: apc_corner: CPR fusing revision = 2
+[    6.250142] cpr4_ipq807x_apss_read_fuse_data: apc_corner: CPR misc fuse value = 0
+[    6.257788] cpr4_ipq807x_apss_read_fuse_data: apc_corner: Voltage boost fuse config = 0 boost = disable
+[    6.265268] cpr3_mem_acc_init: apc: not using memory accelerator regulator
+[    6.274418] cpr4_ipq807x_apss_calculate_open_loop_voltages: apc_corner: fused      SVS: open-loop= 675000 uV
+[    6.281366] cpr4_ipq807x_apss_calculate_open_loop_voltages: apc_corner: fused      NOM: open-loop= 787500 uV
+[    6.291348] cpr4_ipq807x_apss_calculate_open_loop_voltages: apc_corner: fused    TURBO: open-loop= 850000 uV
+[    6.301157] cpr4_ipq807x_apss_calculate_open_loop_voltages: apc_corner: fused   STURBO: open-loop= 900000 uV
+[    6.310999] cpr4_ipq807x_apss_calculate_target_quotients: apc_corner: fused      SVS: quot[ 7]= 600, quot_offset[ 7]=   0
+[    6.320787] cpr4_ipq807x_apss_calculate_target_quotients: apc_corner: fused      NOM: quot[ 7]= 792, quot_offset[ 7]= 190
+[    6.331628] cpr4_ipq807x_apss_calculate_target_quotients: apc_corner: fused    TURBO: quot[ 7]= 891, quot_offset[ 7]=  95
+[    6.342564] cpr4_ipq807x_apss_calculate_target_quotients: apc_corner: fused   STURBO: quot[ 7]= 963, quot_offset[ 7]=  70
+[    6.353739] cpr3_regulator_init_ctrl: apc: Default CPR mode = closed-loop
+[    6.354947] core: _opp_supported_by_regulators: OPP minuV: 0 maxuV: 0, not supported by regulator
+[    6.371209] cpu cpu0: _opp_add: OPP not supported by regulators (0)
+[    6.380528] cpufreq: cpufreq_online: CPU0: Running at unlisted freq: 24000 KHz
+[    6.387327] cpufreq: cpufreq_online: CPU0: Unlisted initial frequency changed to: 864000 KHz
+[    6.394782] sps_register_bam_device: sps:BAM 0x06064000 is registered
+[    6.402497] coresight coresight-stm: STM32 initialized
+[    6.408441] ubi0: attaching mtd16
+[    6.770244] ubi0: scanning is finished
+[    6.775890] ubi0: attached mtd16 (name "rootfs", size 86 MiB)
+[    6.775916] ubi0: PEB size: 131072 bytes (128 KiB), LEB size: 126976 bytes
+[    6.780624] ubi0: min./max. I/O unit sizes: 2048/2048, sub-page size 2048
+[    6.787386] ubi0: VID header offset: 2048 (aligned 2048), data offset: 4096
+[    6.794236] ubi0: good PEBs: 688, bad PEBs: 0, corrupted PEBs: 0
+[    6.801012] ubi0: user volume: 4, internal volumes: 1, max. volumes count: 128
+[    6.807265] ubi0: max/mean erase counter: 22/3, WL threshold: 4096, image sequence number: 55897225
+[    6.814292] ubi0: available PEBs: 0, total reserved PEBs: 688, PEBs reserved for bad PEB handling: 8
+[    6.823248] ubi0: background thread "ubi_bgt0d" started, PID 109
+[    6.824266] hctosys: unable to open rtc device (rtc0)
+[    6.841105] VFS: Mounted root (squashfs filesystem) readonly on device 31:25.
+[    6.844387] Freeing unused kernel memory: 1024K
+[    6.877710] Run /sbin/init as init process
+[    7.110819] init: Console is alive
+[    7.111022] init: - watchdog -
+[    8.667144] kmodloader: loading kernel modules from /etc/modules-boot.d/*
+[    8.687365] Button Hotplug driver version 0.4.1
+[    8.688266] of_get_named_gpiod_flags: parsed 'gpios' property of node '/soc/gpio_keys/wps[0]' - status (0)
+[    8.688284] of_get_named_gpiod_flags: parsed 'gpios' property of node '/soc/gpio_keys/reset[0]' - status (0)
+[    8.688303] gpio-9 (wps): gpiod_set_debounce: missing set() or set_config() operations
+[    8.688314] gpio-19 (reset): gpiod_set_debounce: missing set() or set_config() operations
+[    8.690138] ehci_hcd: USB 2.0 'Enhanced' Host Controller (EHCI) Driver
+[    8.691155] ehci-fsl: Freescale EHCI Host controller driver
+[    8.697864] ehci-platform: EHCI generic platform driver
+[    8.705077] of_get_named_gpiod_flags: parsed 'gpios' property of node '/soc/leds/led@24[0]' - status (0)
+[    8.705092] no flags found for gpios
+[    8.705160] of_get_named_gpiod_flags: parsed 'gpios' property of node '/soc/leds/led@23[0]' - status (0)
+[    8.705169] no flags found for gpios
+[    8.705210] of_get_named_gpiod_flags: parsed 'gpios' property of node '/soc/leds/led@22[0]' - status (0)
+[    8.705218] no flags found for gpios
+[    8.705254] of_get_named_gpiod_flags: can't parse 'gpios' property of node '/soc/leds/usb0_pwron[0]'
+[    8.705266] of_get_named_gpiod_flags: parsed 'gpio' property of node '/soc/leds/usb0_pwron[0]' - status (0)
+[    8.705277] no flags found for gpio
+[    8.705513] kmodloader: done loading kernel modules from /etc/modules-boot.d/*
+[    8.715407] init: - preinit -
+[    9.267420] ! boot-calix preinit set printk level to '4 5'
+[   11.596280] mount_root: loading kmods from internal overlay
+[   11.617224] kmodloader: loading kernel modules from //etc/modules-boot.d/*
+[   11.618280] kmodloader: done loading kernel modules from //etc/modules-boot.d/*
+[   12.977317] UBIFS (ubi0:3): Mounting in unauthenticated mode
+[   12.986098] UBIFS (ubi0:3): background thread "ubifs_bgt0_3" started, PID 189
+[   13.015394] UBIFS (ubi0:3): recovery needed
+[   13.126814] UBIFS (ubi0:3): recovery completed
+[   13.126867] UBIFS (ubi0:3): UBIFS: mounted UBI device 0, volume 3, name "rootfs_data"
+[   13.126877] UBIFS (ubi0:3): LEB size: 126976 bytes (124 KiB), min./max. I/O unit sizes: 2048 bytes/2048 bytes
+[   13.126899] UBIFS (ubi0:3): FS size: 19046400 bytes (18 MiB, 150 LEBs), journal size 1015809 bytes (0 MiB, 8 LEBs)
+[   13.126905] UBIFS (ubi0:3): reserved for root: 899608 bytes (878 KiB)
+[   13.126913] UBIFS (ubi0:3): media format: w5/r0 (latest is w5/r0), UUID 811CD529-D6FE-4E75-A353-887D747470E7, small LPT model
+[   13.131064] block: attempting to load /tmp/ubifs_cfg/upper/etc/config/fstab
+[   13.134935] block: extroot: not configured
+[   13.141344] UBIFS (ubi0:3): un-mount UBI device 0
+[   13.141359] UBIFS (ubi0:3): background thread "ubifs_bgt0_3" stops
+[   13.143959] UBIFS (ubi0:3): Mounting in unauthenticated mode
+[   13.144060] UBIFS (ubi0:3): background thread "ubifs_bgt0_3" started, PID 190
+[   13.202433] UBIFS (ubi0:3): UBIFS: mounted UBI device 0, volume 3, name "rootfs_data"
+[   13.202441] UBIFS (ubi0:3): LEB size: 126976 bytes (124 KiB), min./max. I/O unit sizes: 2048 bytes/2048 bytes
+[   13.202449] UBIFS (ubi0:3): FS size: 19046400 bytes (18 MiB, 150 LEBs), journal size 1015809 bytes (0 MiB, 8 LEBs)
+[   13.202455] UBIFS (ubi0:3): reserved for root: 899608 bytes (878 KiB)
+[   13.202463] UBIFS (ubi0:3): media format: w5/r0 (latest is w5/r0), UUID 811CD529-D6FE-4E75-A353-887D747470E7, small LPT model
+[   13.205477] mount_root: loading kmods from internal overlay
+[   13.223476] kmodloader: loading kernel modules from /tmp/overlay/upper/etc/modules-boot.d/*
+[   13.224962] kmodloader: done loading kernel modules from /tmp/overlay/upper/etc/modules-boot.d/*
+[   13.440156] ubi0 error: ubi_open_volume: cannot open device 0, volume 3, error -16
+[   13.440206] ubi0 error: ubi_open_volume: cannot open device 0, volume 3, error -16
+[   13.566026] block: attempting to load /tmp/ubifs_cfg/upper/etc/config/fstab
+[   13.568676] block: extroot: not configured
+[   13.570051] mount_root: switching to ubifs overlay
+[   13.590052] overlayfs: "xino" feature enabled using 1 upper inode bits.
+[   13.608689] ! boot-calix preinit exa_data: Attempting /exa_data mount 
+[   13.621746] ! boot-calix preinit exa_data: Mounting 'exa_data' MTD volume (mtd21) for GS2029E... 
+[   13.621867] ! boot-calix preinit exa_data: Try_count: 1 
+[   13.648685] ubi1: attaching mtd21
+[   14.937811] ubi1: scanning is finished
+[   14.944121] ubi1: attached mtd21 (name "exa_data", size 302 MiB)
+[   14.944129] ubi1: PEB size: 131072 bytes (128 KiB), LEB size: 126976 bytes
+[   14.944134] ubi1: min./max. I/O unit sizes: 2048/2048, sub-page size 2048
+[   14.944140] ubi1: VID header offset: 2048 (aligned 2048), data offset: 4096
+[   14.944146] ubi1: good PEBs: 2416, bad PEBs: 0, corrupted PEBs: 0
+[   14.944152] ubi1: user volume: 1, internal volumes: 1, max. volumes count: 128
+[   14.944159] ubi1: max/mean erase counter: 17/8, WL threshold: 4096, image sequence number: 547957554
+[   14.944164] ubi1: available PEBs: 0, total reserved PEBs: 2416, PEBs reserved for bad PEB handling: 8
+[   14.944179] ubi1: background thread "ubi_bgt1d" started, PID 212
+[   14.961321] ! boot-calix preinit exa_data: /dev/mtd21 attached as ubi1 
+[   14.964786] ! boot-calix preinit exa_data: Existing 'exa_data' volume OK 
+[   15.025253] UBIFS (ubi1:0): Mounting in unauthenticated mode
+[   15.025347] UBIFS (ubi1:0): background thread "ubifs_bgt1_0" started, PID 223
+[   15.054320] UBIFS (ubi1:0): recovery needed
+[   15.343455] UBIFS (ubi1:0): recovery completed
+[   15.343523] UBIFS (ubi1:0): UBIFS: mounted UBI device 1, volume 0, name "exa_data_"
+[   15.343534] UBIFS (ubi1:0): LEB size: 126976 bytes (124 KiB), min./max. I/O unit sizes: 2048 bytes/2048 bytes
+[   15.343542] UBIFS (ubi1:0): FS size: 303599616 bytes (289 MiB, 2391 LEBs), journal size 15237120 bytes (14 MiB, 120 LEBs)
+[   15.343549] UBIFS (ubi1:0): reserved for root: 4952683 bytes (4836 KiB)
+[   15.343557] UBIFS (ubi1:0): media format: w5/r0 (latest is w5/r0), UUID B2712401-A839-4775-8FCD-E6874A605752, small LPT model
+[   15.348231] ! boot-calix preinit exa_data: Mount /exa_data SUCCESS! (mtd21 / ubi1) 
+[   15.350389] urandom-seed: Seeding with /etc/urandom.seed
+[   15.368243] ! boot-calix preinit dtshell ledinit
+[   15.956676] procd: - early -
+[   15.956713] procd: - watchdog -
+[   16.500419] procd: - watchdog -
+[   16.500713] procd: - ubus -
+[   16.652505] procd: - init -
+[   16.760987] cnss: INFO: IPC Logging is disabled!
+[   16.761291] cnss[2]: INFO: cnss_set_board_id: board_id_override 0x12 for device QCA6018
+[   16.764966] cnss[2]: INFO: Platform driver probed successfully. plat 0x75a64e5e tgt 0xfffd
+[   16.773113] cnss: INFO: cnss_plat_ipc_qmi_svc_init: CNSS Platform IPC QMI Service is started
+[   17.077246] cnss: INFO: cnss_plat_ipc_qmi_reg_client_req_handler: QMI Client Connected. QMI Socket Node: 1 Port: 16391 ID: 1
+[   17.077290] cnss: INFO: CNSS Daemon connected
+[   17.092557] cnss: INFO: cnss_plat_ipc_qmi_init_setup_req_handler: MAC: 0 HW_TRC: 0 CAL: 2
+[   17.163852] urngd: v1.0.2 started.
+[   17.169760] ubi: mtd16 is already attached to ubi0
+[   17.495158] kmodloader: loading kernel modules from /etc/modules.d/*
+[   17.506396] Calix PAL bsp: the nvram partition is on nand(mtd)
+[   17.523011] NET: Registered protocol family 38
+[   17.539716] zram: Added device: zram0
+[   17.543766] event-mod 0.0.1 inserted!
+[   17.551276] cfg80211: Loading compiled-in X.509 certificates for regulatory database
+[   17.787305] cfg80211: Loaded X.509 cert 'sforshee: 00b28ddf47aef9cea7'
+[   17.809156] Key type dns_resolver registered
+[   17.856913] RPC: Registered named UNIX socket transport module.
+[   17.857019] RPC: Registered udp transport module.
+[   17.857060] RPC: Registered tcp transport module.
+[   17.857087] RPC: Registered tcp NFSv4.1 backchannel transport module.
+[   17.874397] ntfs: driver 2.1.32 [Flags: R/O MODULE].
+[   17.895854] NET: Registered protocol family 15
+[   17.903547] Initializing XFRM netlink socket
+[   18.761095] platform regulatory.0: Direct firmware load for regulatory.db failed with error -2
+[   18.761107] platform regulatory.0: Falling back to sysfs fallback for: regulatory.db
+[   18.768553] of_get_named_gpiod_flags: can't parse 'intr-gpio' property of node '/soc/ess-instance/ess-switch@3a000000[0]'
+[   18.768567] of_get_named_gpiod_flags: can't parse 'link-intr-gpio' property of node '/soc/ess-instance/ess-switch@3a000000[0]'
+[   18.768573] ssdk_dt_parse_interrupt[802]:INFO:intr-gpio does not exist
+[   18.795261] cfg80211: failed to load regulatory.db
+[   18.827326] ssdk_ppe_uniphy_clock_init[464]:INFO:done = 1
+[   18.828592] qca808x_phy_api_ops_init[2799]:INFO:qca probe qca808x phy driver succeeded!
+[   18.829974] qca808x_ptp_register[1342]:INFO:qca808x phydev 90000.mdio:04 ptp clock registered
+[   19.926476] adpt_hppe_port_mux_mac_type_set[2903]:WARN:port 1 need not to configure mux and mac type
+[   19.926483] adpt_hppe_port_mux_mac_type_set[2903]:WARN:port 2 need not to configure mux and mac type
+[   19.926489] adpt_hppe_port_mux_mac_type_set[2903]:WARN:port 3 need not to configure mux and mac type
+[   20.256995] regi_init[4188]:INFO:Initializing HPPE Done!!
+[   20.257117] ssdk_dt_parse_mac_mode[298]:INFO:mac mode2 doesn't exit!
+[   20.257144] of_get_named_gpiod_flags: can't parse 'intr-gpio' property of node '/soc/ess-instance/ess-switch1@1[0]'
+[   20.257160] of_get_named_gpiod_flags: parsed 'link-intr-gpio' property of node '/soc/ess-instance/ess-switch1@1[0]' - status (0)
+[   20.257223] ssdk_dt_parse_interrupt[814]:INFO:interrupt gpio:0x4c, interrupt number: 0x74
+[   20.257235] ssdk_dt_parse[1246]:INFO:switch node is qca8386!
+[   20.257242] ssdk_dt_parse_led[1112]:INFO:current dts led_source_num is 0
+[   20.381738] mht_interface_mac_mode_set[756]:INFO:the uniphy0 is used for switch bypass
+[   20.429391] ssdk_mht_gcc_clock_init[1338]:INFO:MHT GCC CLK initialization with clock mode 32 on port bmp 0x39
+[   20.430215] mht_pinctrl_clk_gate_set[329]:INFO:[mht_pinctrl_clk_gate_set] gate_en:1
+[   20.430633] mht_pinctrl_rev_check[347]:INFO:[mht_pinctrl_rev_check] version_id:0x0 mfg_id:0x70 start_bit:0x1
+[   20.430641] mht_pinctrl_rev_check[350]:INFO: Pinctrl Version Check Pass
+[   20.433387] ssdk_mht_pinctrl_init[397]:INFO: ssdk_mht_pinctrl_init done
+[   20.437515] ssdk_switch_register[2149]:INFO:intr_number:116, intr_name:switch1, intr_flag:4
+[   20.445495] regi_init[4172]:INFO:Initializing MHT Done!!
+[   20.445548] regi_init[4248]:INFO:qca-ssdk module init succeeded!
+[   20.457062] tun: Universal TUN/TAP device driver, 1.6
+[   20.463473] EDMA ver 1 hw init
+[   20.463698] EDMA HW Reset completed succesfully
+[   20.463735] Num rings - TxDesc:1 (23-23) TxCmpl:1 (23-23)
+[   20.463741] RxDesc:1 (15-15) RxFill:1 (7-7)
+[   20.464045] dp1: ppe offload disabled: 1 for macid 4
+[   20.464051] dp1: Switch attached to macid 4 status: 1
+[   20.464072] (unnamed net_device) (uninitialized): netif_napi_add() called with weight 100
+[   20.466409] dp2: ppe offload disabled: 0 for macid 5
+[   20.466419] dp2: Switch attached to macid 5 status: 0
+[   20.468921] **********************************************************
+[   20.468928] * NSS Data Plane driver
+[   20.468936] **********************************************************
+[   20.476909] l2tp_core: L2TP core driver, V2.0
+[   20.477685] l2tp_netlink: L2TP netlink interface
+[   20.691585] nss_driver - fw of size 861840  bytes copied to load addr: 40000000, nss_id : 0
+[   20.692521] Supported Frequencies - 
+[   20.692532] 187.2 MHz 
+[   20.698787] 748.8 MHz 
+[   20.702565] 1.4976 GHz 
+[   20.704743] 
+[   20.709498] 7f6e9240: set sdma bbc9f500
+[   20.711245] node size 2 # items 4
+[   20.714721] memory: 40000000 1073741824 (avl 965541888) items 4 active_cores 1
+[   20.718220] addr/size storage words 2 2 # words 4 in DTS, ddr size 1000000
+[   20.725318] 7f6e9240: NSS core 0 DDR from 40000000 to 41000000
+[   20.735935] 7f6e9240: meminfo init succeed
+[   20.864048] 7f6e9240: All resources initialized and nss core0 has been brought out of reset
+[   20.886151] node size 2 # items 4
+[   20.894008] memory: 40000000 1073741824 (avl 965541888) items 4 active_cores 1
+[   20.897124] addr/size storage words 2 2 # words 4 in DTS, ddr size 1000000
+[   20.904304] 7f6e9240: nss core 0 booted successfully
+[   20.939175] sit: IPv6, IPv4 and MPLS over IPv4 tunneling driver
+[   20.946591] l2tp_eth: L2TP ethernet pseudowire support (L2TPv3)
+[   20.951022] l2tp_ip: L2TP IP encapsulation support (L2TPv3)
+[   20.954938] l2tp_ip6: L2TP IP encapsulation support for IPv6 (L2TPv3)
+[   20.965003] nat46: module (version 1182f30785e4274913f01a8c3d7e1b5437ae3819) loaded.
+[   20.980619] gre: GRE over IPv4 demultiplexor driver
+[   20.985516] ip_gre: GRE over IPv4 tunneling driver
+[   20.995615] ip6_gre: GRE over IPv6 tunneling driver
+[   21.014600] Ethernet Channel Bonding Driver: v3.7.1 (April 27, 2011)
+[   21.104698] Installing knfsd (copyright (C) 1996 okir@monad.swb.de).
+[   21.139537] NFS: Registering the id_resolver key type
+[   21.139701] Key type id_resolver registered
+[   21.139730] Key type id_legacy registered
+[   21.195750] PPP generic driver version 2.4.2
+[   21.199534] NET: Registered protocol family 24
+[   21.204600] PPTP driver version 0.8.5
+[   21.266286] Calix ngx_l2ctl setup cdev, rc = 0, major=234, minor =0.
+[   21.270478] ============>>> init ngx l2cp mode. Does not depend on vlandev.
+[   21.271063] Calix ngx l2cp setup cdev, rc = 0, major=511, minor =0.
+[   21.308292] cryptodev: driver 1.11 loaded.
+[   21.312848] openvswitch: Open vSwitch switching datapath
+[   21.387748] nss_lag_init[352]:LAG Manager Installed
+[   21.438731] diag: failed to find diag_dload imem node
+[   21.446137] TRACK: P[0]	PMask[4]
+[   21.446144] TRACK: P[1]	PMask[4]
+[   21.446149] TRACK: P[2]	PMask[4]
+[   21.448380] TRACK: P[3]	PMask[4]
+[   21.448386] TRACK: P[4]	PMask[4]
+[   21.448390] TRACK: P[5]	PMask[4]
+[   21.448395] TRACK: P[6]	PMask[4]
+[   21.455028] QCA multicast snooping installed successfully
+[   21.457008] <NSS-CRYPTO>:module loaded Build_ID - 05/09/25, 17:16:08 SoC=ipq60xx
+[   21.495167] SCSI subsystem initialized
+[   21.497182] usbcore: registered new interface driver usb-storage
+[   21.497977] Mirror/redirect action on
+[   21.500909] u32 classifier
+[   21.500916]     input device check on
+[   21.500923]     Actions configured
+[   21.504179] GACT probability on
+[   21.506019] Simple TC action Loaded
+[   21.866143] netem: version 1.3
+[   21.941495] broadkey: Initializing the broadkey Linux Kernel Module
+[   21.941505] broadkey: No mem-region specified, using default
+[   21.941649] broadkey: Created device broadkey0
+[   21.941732] broadkey: Linux Kernel Module Initialized
+[   21.946416] fuse: init (API version 7.31)
+[   21.953503] dwc3-qcom 8af8800.usb3: GPIO lookup for consumer device-power
+[   21.953515] dwc3-qcom 8af8800.usb3: using device tree for GPIO lookup
+[   21.953535] of_get_named_gpiod_flags: can't parse 'device-power-gpios' property of node '/soc/usb3@8A00000[0]'
+[   21.953552] of_get_named_gpiod_flags: can't parse 'device-power-gpio' property of node '/soc/usb3@8A00000[0]'
+[   21.953565] dwc3-qcom 8af8800.usb3: using lookup tables for GPIO lookup
+[   21.953574] dwc3-qcom 8af8800.usb3: No GPIO consumer device-power found
+[   21.959374] qcom-qusb2-phy 79000.qusb: 79000.qusb supply vdda-pll not found, using dummy regulator
+[   21.959433] qcom-qusb2-phy 79000.qusb: 79000.qusb supply vdda-phy-dpdm not found, using dummy regulator
+[   21.959575] qcom-qusb2-phy 79000.qusb: Registered Qcom-QUSB2 phy
+[   21.969591] 1075 (ebt_dhcprelay_init):dhcprelay registered.
+[   21.983577] l2tp_ppp: PPPoL2TP kernel driver, V2.0
+[   21.991796] xhci-hcd xhci-hcd.0.auto: xHCI Host Controller
+[   21.991826] xhci-hcd xhci-hcd.0.auto: new USB bus registered, assigned bus number 1
+[   21.992745] xhci-hcd xhci-hcd.0.auto: hcc params 0x0220fe65 hci version 0x110 quirks 0x0000000000010010
+[   21.992792] xhci-hcd xhci-hcd.0.auto: irq 117, io mem 0x08a00000
+[   21.993276] hub 1-0:1.0: USB hub found
+[   21.993300] hub 1-0:1.0: 1 port detected
+[   21.993460] xhci-hcd xhci-hcd.0.auto: xHCI Host Controller
+[   21.993475] xhci-hcd xhci-hcd.0.auto: new USB bus registered, assigned bus number 2
+[   21.993486] xhci-hcd xhci-hcd.0.auto: Host supports USB 3.0 SuperSpeed
+[   21.993542] usb usb2: We don't know the algorithms for LPM for this host, disabling LPM.
+[   21.993842] hub 2-0:1.0: USB hub found
+[   21.993863] hub 2-0:1.0: 1 port detected
+[   22.128805] nf_conntrack_rtsp v0.7 loading
+[   22.138725] nf_nat_rtsp v0.7 loading
+[   22.677083] usb 1-1: new high-speed USB device number 2 using xhci-hcd
+[   22.859825] usb-storage 1-1:1.0: USB Mass Storage device detected
+[   22.860175] scsi host0: usb-storage 1-1:1.0
+[   23.789240] xt_time: kernel timezone is -0000
+[   24.109836] scsi 0:0:0:0: Direct-Access     Linux    File-Stor Gadget 0601 PQ: 0 ANSI: 2
+[   24.117775] sd 0:0:0:0: Power-on or device reset occurred
+[   24.123682] sd 0:0:0:0: [sda] 2097152 512-byte logical blocks: (1.07 GB/1.00 GiB)
+[   24.239558] sd 0:0:0:0: [sda] Write Protect is off
+[   24.239792] sd 0:0:0:0: [sda] Mode Sense: 0f 00 00 00
+[   24.359104] sd 0:0:0:0: [sda] Write cache: enabled, read cache: enabled, doesn't support DPO or FUA
+[   24.612492]  sda: sda1
+[   24.868562] sd 0:0:0:0: [sda] Attached SCSI removable disk
+[   24.870579] kmodloader: done loading kernel modules from /etc/modules.d/*
+[   26.604220] loading qca-wifi
+[   29.297950] configuring additional NSS pbufs
+[   29.322793] additional pbufs of size 9003008 got added to NSS
+[   30.360638] wlan: [1960:I:MLO_MGR] mlo_wsi_link_info_setup_mlo_grps: Could not find active PSOCs
+[   30.360649] wlan: [1960:E:MLO_MGR] mlo_wsi_link_info_setup_mlo_grps: PSOC order 255, index 0
+[   30.360656] wlan: [1960:E:MLO_MGR] mlo_wsi_link_info_setup_mlo_grps: PSOC order 255, index 1
+[   30.360663] wlan: [1960:E:MLO_MGR] mlo_wsi_link_info_setup_mlo_grps: PSOC order 255, index 2
+[   30.360669] wlan: [1960:E:MLO_MGR] mlo_wsi_link_info_setup_mlo_grps: PSOC order 255, index 3
+[   30.360676] wlan: [1960:E:MLO_MGR] mlo_wsi_link_info_setup_mlo_grps: PSOC order 255, index 4
+[   30.360683] wlan: [1960:E:MLO_MGR] mlo_wsi_link_info_setup_mlo_grps: PSOC order 255, index 0
+[   30.360690] wlan: [1960:E:MLO_MGR] mlo_wsi_link_info_setup_mlo_grps: PSOC order 255, index 1
+[   30.360697] wlan: [1960:E:MLO_MGR] mlo_wsi_link_info_setup_mlo_grps: PSOC order 255, index 2
+[   30.360704] wlan: [1960:E:MLO_MGR] mlo_wsi_link_info_setup_mlo_grps: PSOC order 255, index 3
+[   30.360711] wlan: [1960:E:MLO_MGR] mlo_wsi_link_info_setup_mlo_grps: PSOC order 255, index 4
+[   30.360719] wlan: [1960:I:MLO_MGR] mlo_wsi_link_info_setup_mlo_grps: Could not find active PSOCs
+[   30.360726] wlan: [1960:E:MLO_MGR] mlo_wsi_link_info_setup_mlo_grps: PSOC order 255, index 0
+[   30.360733] wlan: [1960:E:MLO_MGR] mlo_wsi_link_info_setup_mlo_grps: PSOC order 255, index 1
+[   30.360740] wlan: [1960:E:MLO_MGR] mlo_wsi_link_info_setup_mlo_grps: PSOC order 255, index 2
+[   30.360747] wlan: [1960:E:MLO_MGR] mlo_wsi_link_info_setup_mlo_grps: PSOC order 255, index 3
+[   30.360755] wlan: [1960:E:MLO_MGR] mlo_wsi_link_info_setup_mlo_grps: PSOC order 255, index 4
+[   30.360762] wlan: [1960:E:MLO_MGR] mlo_wsi_link_info_setup_mlo_grps: PSOC order 255, index 0
+[   30.360769] wlan: [1960:E:MLO_MGR] mlo_wsi_link_info_setup_mlo_grps: PSOC order 255, index 1
+[   30.360775] wlan: [1960:E:MLO_MGR] mlo_wsi_link_info_setup_mlo_grps: PSOC order 255, index 2
+[   30.360782] wlan: [1960:E:MLO_MGR] mlo_wsi_link_info_setup_mlo_grps: PSOC order 255, index 3
+[   30.360788] wlan: [1960:E:MLO_MGR] mlo_wsi_link_info_setup_mlo_grps: PSOC order 255, index 4
+[   30.368929] wlan: [1960:I:ANY] qdf_ini_parse: INI values read: 99
+[   30.368938] wlan: [1960:I:ANY] qdf_ini_parse: INI file parse successful
+[   30.373478] wlan: [1960:I:ANY] qdf_ini_parse: INI values read: 61
+[   30.373489] wlan: [1960:I:ANY] qdf_ini_parse: INI file parse successful
+[   30.670017] cnss: INFO: cnss_plat_ipc_qmi_send_config_param_req_handler: Param: 3 Instance ID: 0x2 Value: 1
+[   30.670062] cnss: INFO: cnss_config_param_update_cb: Instance ID: 0x2 Param 3 Value: 1
+[   30.678948] cnss[2]: INFO: Setting cold_boot_support=1 for instance_id 0x2
+[   31.334627] smart_antenna: module license 'Proprietary' taints kernel.
+[   31.334636] Disabling lock debugging due to kernel taint
+[   31.353534] ./IPQ6018/regdb_outdoor.bin ./IPQ6018/regdb.bin ./qcn9000/regdb_outdoor.bin ./qcn9000/regdb.bin ./qcn9000/amss.bin
+[   31.548135] wlan: [3150:I:ANY] =======ol_if_register_wifi3_0==========
+[   31.548135] 
+[   31.548152] wlan: [3150:I:ANY] osif_nss_register_module: NSS wifi ops registered for target_type:1 with soc_ops:780d5aa2
+[   31.548236] cnss[2]: ERR: cnss_register_subsys: Failed to get rproc handle 					    0 for device QCA6018
+[   31.548277] remoteproc remoteproc0: powering up cd00000.remoteproc
+[   31.548461] remoteproc remoteproc0: Booting fw image IPQ6018/q6_fw.mdt, size 7340
+[   32.007128] FAT-fs (sda1): utf8 is not a recommended IO charset for FAT filesystems, filesystem will be case sensitive!
+[   32.008863] FAT-fs (sda1): Volume was not properly unmounted. Some data may be corrupt. Please run fsck.
+[   32.458127] Subsystem error monitoring/handling services are up
+[   32.458157] qcom-q6v5-wcss-pil cd00000.remoteproc: QDSP6SS Version : 0x100a0000
+[   32.458165] qcom-q6v5-wcss-pil cd00000.remoteproc: WCSS Version : 0x10000000
+[   32.498206] cnss[2]: INFO: QMI WLFW service connected, state: 0x10001
+[   32.504280] diag: In diag_send_feature_mask_update, control channel is not open, p: 2, ff16fb4b
+[   32.504312] diag: In diag_send_peripheral_buffering_mode, buffering flag not set for 2
+[   32.506365] cnss[2]: INFO: device_id : 0xfffd mem mode : [0]
+[   32.512186] diag: In diag_send_peripheral_buffering_mode, buffering flag not set for 2
+[   32.520140] cnss[2]: INFO: platform name: CALIX,GS2029E
+[   32.523330] cnss[2]: ERR: WARNING: More memory is reserved. Reserved size 0x5500000, Requested size 0x532c000.
+[   32.540135] cnss[2]: INFO: cnss_cal_db_mem_update: File Operation 1 size 4112384 file name wlfw_cal_01.bin
+[   32.576981] remoteproc remoteproc0: remote processor cd00000.remoteproc is now up
+[   32.577006] cnss[2]: INFO: Waiting for FW ready. Device: 0xfffd, FW ready timeout: 15 seconds
+[   32.956339] cnss[2]: INFO: Target capability: chip_id: 0x0, chip_family: 0x4, board_id: 0xff, soc_id: 0xffffffff, fw_version: 0x290fffff, fw_build_timestamp: 2024-12-31 07:16, otp_version: 0x0 eeprom_caldata_read_timeout 0s bdf_dnld_method 1 regdb_mandatory 0 rxgainlut_support 0
+[   32.960913] cnss[2]: INFO: Downloading BDF: IPQ6018/regdb.bin, size: 24348
+[   32.994113] cnss[2]: INFO: Downloading BDF: IPQ6018/bdwlan.b12, size: 65536
+[   33.023243] cnss[2]: INFO: Downloading BDF: IPQ6018/caldata.bin, size: 65536
+[   33.056944] cnss[2]: INFO: FW ready received for device 0xfffd
+[   33.058064] cnss[2]: INFO: Sending mode message, mode: COLDBOOT CALIBRATION(7), state: 0x1000f
+[   33.309435] cnss[2]: INFO: Coldboot Calbration wait started for Device: 0xfffd, timeout: 60 seconds
+[   33.315439] cnss[2]: INFO: Calibration took 250 ms
+[   33.317294] cnss[2]: INFO: Coldboot Calibration completed successfully for device 0xfffd
+[   33.322144] cnss[2]: INFO: cnss_cal_db_mem_update: File Operation 0 size 4100000 file name wlfw_cal_01.bin
+[   33.330399] cnss: INFO: cnss_plat_ipc_qmi_file_upload: File name: wlfw_cal_01.bin Size: 4100000
+[   33.546952] cnss[2]: INFO: Coldboot Calibration wait ended for device 0xfffd
+[   33.546987] cnss[2]: INFO: Sending mode message, mode: OFF(4), state: 0x10007
+[   33.556991] cnss[2]: INFO: QMI WLFW service disconnected, state: 0x10026
+[   33.580363] rproc null
+[   33.580421] remoteproc remoteproc0: stopped remote processor cd00000.remoteproc
+[   33.580433] cnss[2]: INFO: __cnss_subsystem_get: driver_state: 0x0
+[   33.580458] remoteproc remoteproc0: powering up cd00000.remoteproc
+[   33.580560] remoteproc remoteproc0: Booting fw image IPQ6018/q6_fw.mdt, size 7340
+[   33.580582] wlan: [733:I:ANY] ol_ath_wifi_ssr: SSR event 2 bus_type 1
+[   33.876669] Subsystem error monitoring/handling services are up
+[   33.876690] qcom-q6v5-wcss-pil cd00000.remoteproc: QDSP6SS Version : 0x100a0000
+[   33.876700] qcom-q6v5-wcss-pil cd00000.remoteproc: WCSS Version : 0x10000000
+[   33.916709] cnss[2]: INFO: QMI WLFW service connected, state: 0x1
+[   33.922824] diag: In diag_send_peripheral_buffering_mode, buffering flag not set for 2
+[   33.922872] diag: In diag_send_peripheral_buffering_mode, buffering flag not set for 2
+[   33.924845] cnss[2]: INFO: device_id : 0xfffd mem mode : [0]
+[   33.937541] cnss[2]: INFO: platform name: CALIX,GS2029E
+[   33.938715] cnss[2]: ERR: WARNING: More memory is reserved. Reserved size 0x5500000, Requested size 0x532c000.
+[   33.954562] cnss[2]: INFO: Target capability: chip_id: 0x0, chip_family: 0x4, board_id: 0xff, soc_id: 0xffffffff, fw_version: 0x290fffff, fw_build_timestamp: 2024-12-31 07:16, otp_version: 0x0 eeprom_caldata_read_timeout 0s bdf_dnld_method 1 regdb_mandatory 0 rxgainlut_support 0
+[   33.960812] cnss[2]: INFO: Downloading BDF: IPQ6018/regdb.bin, size: 24348
+[   33.986943] wlan: [733:I:ANY] ol_ath_wifi_ssr: SSR event 3 bus_type 1
+[   33.986960] wlan: [733:I:ANY] ol_ath_wifi_ssr: Waiting for probe lock
+[   33.986966] wlan: [733:I:ANY] ol_ath_wifi_ssr: Starting Driver Probe
+[   33.986975] cnss[2]: INFO: Waiting for FW ready. Device: 0xfffd, FW ready timeout: 15 seconds
+[   33.993562] cnss[2]: INFO: Downloading BDF: IPQ6018/bdwlan.b12, size: 65536
+[   34.027778] cnss[2]: INFO: Downloading BDF: IPQ6018/caldata.bin, size: 65536
+[   34.106934] cnss[2]: INFO: FW ready received for device 0xfffd
+[   34.107142] wlan: [733:I:ANY] pld_ahb_wlan_enable: cnss_mode: Mission mode 
+[   34.108329] cnss[2]: INFO: Sending mode message, mode: MISSION(0), state: 0x7
+[   34.121149] wlan: [733:I:ANY] qca_napi_create: napi instance 0 created on pipe 4
+[   34.121368] wlan: [733:D:dfs] WLAN_DEBUG_DFS1 : dfs_psoc_obj_create_notification: DFS obj attach to psoc successfully
+[   34.137262] wlan: [733:I:ANY] qdf_ini_parse: INI values read: 0
+[   34.137271] wlan: [733:I:ANY] qdf_ini_parse: INI file parse fail: invalid file format
+[   34.137282] wlan: [733:E:CONFIG] cfg_ini_parse_to_store: Failed to parse *.ini file @ QCA6018.ini; status:4
+[   34.147590] wlan: [733:I:ANY] qdf_ini_parse: INI values read: 70
+[   34.147596] wlan: [733:I:ANY] qdf_ini_parse: INI file parse successful
+[   34.148261] wlan: [733:I:ANY] qdf_ini_section_parse: INI values parse successful read: 4 from section DP_MON_2CHAIN
+[   34.148356] wlan: [733:I:ANY] osif_nss_wifi_soc_setup: nss-wifili:#1 register wifili function for soc 25
+[   34.148365] wlan: [733:I:ANY] osif_nss_wifi_soc_setup: nss register id -1 nss config 3 Target Type 19 
+[   34.156545] wlan: [733:I:ANY] ol_target_init_complete: CDP soc attach success
+[   34.156555] wlan: [733:I:ANY] ol_target_init_complete: Soc attach success NSS config 0 
+[   34.157318] wlan: [703:I:TIF] HE_CAP Info = 9a08010d
+[   34.157325] wlan: [703:I:TIF] Num HW modes = 2
+[   34.157331] wlan: [703:I:TIF] Num PHY = 2
+[   34.157337] wlan: [703:I:TIF] FW Build Version (Ext.) = 536870912
+[   34.157344] wlan: [703:I:TIF] HDL Version: MajorVersion.MinorVersion = 0.0
+[   34.157354] wlan: [703:I:TIF] Preferred HW Mode = 1 Num Radios = 2
+[   34.157386] wlan: [703:W:TIF] add_11ax_mode_flags: 11AX wireless modes are not populated by the target in reg capabilities, adding 11AX wireless modes
+[   34.157394] wlan: [703:I:TIF] init_deinit_add_11ax_modes: hw_mode_id = 1 phy_id = 0 wireless modes = 0
+[   34.157401] wlan: [703:W:TIF] add_11ax_mode_flags: 11AX wireless modes are not populated by the target in reg capabilities, adding 11AX wireless modes
+[   34.157408] wlan: [703:I:TIF] init_deinit_add_11ax_modes: hw_mode_id = 1 phy_id = 1 wireless modes = 0
+[   34.157416] wlan: [703:W:TIF] add_11ax_mode_flags: 11AX wireless modes are not populated by the target in reg capabilities, adding 11AX wireless modes
+[   34.157422] wlan: [703:I:TIF] init_deinit_add_11ax_modes: hw_mode_id = 5 phy_id = 0 wireless modes = 0
+[   34.157430] wlan: [703:W:TIF] add_11ax_mode_flags: 11AX wireless modes are not populated by the target in reg capabilities, adding 11AX wireless modes
+[   34.157437] wlan: [703:I:TIF] init_deinit_add_11ax_modes: hw_mode_id = 5 phy_id = 1 wireless modes = 0
+[   34.157446] wlan: [703:I:ANY] BDF version: 1 CAL version: 1 Status: 0
+[   34.157455] wlan: [703:E:TIF] tgt_if_set_reg_afc_configure: service afc support not enable
+[   34.158119] wlan: [703:I:TIF] init_deinit_alloc_pdevs: CDP PDEV ATTACH success
+[   34.158599] wlan: [703:I:TIF] init_deinit_alloc_pdevs: CDP PDEV ATTACH success
+[   34.158806] wlan: [703:I:ANY] qdf_ini_section_parse: INI values parse successful read: 5 from section 5G
+[   34.158817] wlan: [703:I:TIF] ol_ath_ema_init_ctx: Limit max_mgmt_frm_sz to 1.5K for target_type:25
+[   34.158827] wlan: [703:I:MBSSIE] ol_ath_ema_init_ctx: rnr_field_size_limit_override:0
+[   34.158834] wlan: [703:I:MBSSIE] ol_ath_ema_init_ctx: rnr_field_size_limit_override & RNR_SIZE_LIMIT_OVERRIDE_MASK:>0
+[   34.158840] wlan: [703:I:MBSSIE] ol_ath_ema_init_ctx: mbss_ie_enable :0x0 
+[   34.158847] wlan: [703:I:MBSSIE] ol_ath_ema_init_ctx: max_pp: 10
+[   34.158855] wlan: [703:I:MBSSIE] ol_ath_ema_sanitize_vendor_ie_config: vendor_ie_size: 0 ven_ie_size_nibble: 7
+[   34.158863] wlan: [703:I:MBSSIE] ol_ath_ema_sanitize_vendor_ie_config: vendor_ie_size: 0 ven_ie_size_nibble: 7
+[   34.158870] wlan: [703:I:MBSSIE] ol_ath_ema_sanitize_vendor_ie_config: vendor_ie_size: 0 ven_ie_size_nibble: 7
+[   34.158877] wlan: [703:I:MBSSIE] ol_ath_ema_sanitize_vendor_ie_config: vendor_ie_size: 0 ven_ie_size_nibble: 7
+[   34.158883] wlan: [703:I:MBSSIE] ol_ath_ema_sanitize_vendor_ie_config: vendor_ie_size: 0 ven_ie_size_nibble: 7
+[   34.158890] wlan: [703:I:MBSSIE] ol_ath_ema_sanitize_vendor_ie_config: vendor_ie_size: 0 ven_ie_size_nibble: 7
+[   34.158897] wlan: [703:I:MBSSIE] ol_ath_ema_sanitize_vendor_ie_config: vendor_ie_size: 0 ven_ie_size_nibble: 7
+[   34.158904] wlan: [703:I:MBSSIE] ol_ath_ema_sanitize_vendor_ie_config: vendor_ie_size: 0 ven_ie_size_nibble: 7
+[   34.158911] wlan: [703:I:MBSSIE] ol_ath_ema_sanitize_vendor_ie_config: vendor_ie_size: 0 ven_ie_size_nibble: 7
+[   34.158918] wlan: [703:I:MBSSIE] ol_ath_ema_sanitize_vendor_ie_config: vendor_ie_size: 0 ven_ie_size_nibble: 7
+[   34.158924] wlan: [703:I:MBSSIE] ol_ath_ema_sanitize_vendor_ie_config: vendor_ie_size: 0 ven_ie_size_nibble: 7
+[   34.158931] wlan: [703:I:MBSSIE] ol_ath_ema_sanitize_vendor_ie_config: vendor_ie_size: 0 ven_ie_size_nibble: 7
+[   34.158938] wlan: [703:I:MBSSIE] ol_ath_ema_sanitize_vendor_ie_config: vendor_ie_size: 0 ven_ie_size_nibble: 7
+[   34.158945] wlan: [703:I:MBSSIE] ol_ath_ema_sanitize_vendor_ie_config: vendor_ie_size: 0 ven_ie_size_nibble: 7
+[   34.158952] wlan: [703:I:MBSSIE] ol_ath_ema_sanitize_vendor_ie_config: vendor_ie_size: 0 ven_ie_size_nibble: 7
+[   34.158959] wlan: [703:I:MBSSIE] ol_ath_ema_sanitize_vendor_ie_config: vendor_ie_size: 0 ven_ie_size_nibble: 7
+[   34.158965] wlan: [703:I:MBSSIE] ol_ath_ema_sanitize_vendor_ie_config: vendor_ie_config_low: 0x77777777
+[   34.158971] wlan: [703:I:MBSSIE] ol_ath_ema_sanitize_vendor_ie_config: vendor_ie_config_high: 0x77777777
+[   34.158977] wlan: [703:I:MBSSIE] ol_ath_ema_sanitize_vendor_ie_config: vendor_ie_size_limit: 128
+[   34.158984] wlan: [703:I:MBSSIE] ol_ath_ema_sanitize_optional_ie_config: optional_ie_size_limit: 166
+[   34.158991] wlan: [703:I:MBSSIE] ol_ath_ema_init_ctx:  max_pp:10  max_ngroups:1 
+[   34.158998] wlan: [703:I:TIF] ol_ath_ema_get_max_pp_single_group: ema_ap_max_pp: 16
+[   34.159004] wlan: [703:I:MBSSIE] ol_ath_ema_determine_max_pp: max_ngroup: 1
+[   34.159010] wlan: [703:I:MBSSIE] ol_ath_ema_determine_max_pp: grp_sz:     16
+[   34.159015] wlan: [703:I:MBSSIE] ol_ath_ema_determine_max_pp: max_pp:     16
+[   34.159021] wlan: [703:I:MBSSIE] ol_ath_ema_init_ctx: rnr_6ghz_adv_override:0
+[   34.159159] wlan: [703:I:ANY] qdf_ini_section_parse: INI values parse successful read: 5 from section 2G
+[   34.159167] wlan: [703:I:TIF] ol_ath_ema_init_ctx: Limit max_mgmt_frm_sz to 1.5K for target_type:25
+[   34.159173] wlan: [703:I:MBSSIE] ol_ath_ema_init_ctx: rnr_field_size_limit_override:0
+[   34.159180] wlan: [703:I:MBSSIE] ol_ath_ema_init_ctx: rnr_field_size_limit_override & RNR_SIZE_LIMIT_OVERRIDE_MASK:>0
+[   34.159186] wlan: [703:I:MBSSIE] ol_ath_ema_init_ctx: mbss_ie_enable :0x0 
+[   34.159191] wlan: [703:I:MBSSIE] ol_ath_ema_init_ctx: max_pp: 10
+[   34.159198] wlan: [703:I:MBSSIE] ol_ath_ema_sanitize_vendor_ie_config: vendor_ie_size: 0 ven_ie_size_nibble: 7
+[   34.159204] wlan: [703:I:MBSSIE] ol_ath_ema_sanitize_vendor_ie_config: vendor_ie_size: 0 ven_ie_size_nibble: 7
+[   34.159211] wlan: [703:I:MBSSIE] ol_ath_ema_sanitize_vendor_ie_config: vendor_ie_size: 0 ven_ie_size_nibble: 7
+[   34.159217] wlan: [703:I:MBSSIE] ol_ath_ema_sanitize_vendor_ie_config: vendor_ie_size: 0 ven_ie_size_nibble: 7
+[   34.159223] wlan: [703:I:MBSSIE] ol_ath_ema_sanitize_vendor_ie_config: vendor_ie_size: 0 ven_ie_size_nibble: 7
+[   34.159229] wlan: [703:I:MBSSIE] ol_ath_ema_sanitize_vendor_ie_config: vendor_ie_size: 0 ven_ie_size_nibble: 7
+[   34.159236] wlan: [703:I:MBSSIE] ol_ath_ema_sanitize_vendor_ie_config: vendor_ie_size: 0 ven_ie_size_nibble: 7
+[   34.159242] wlan: [703:I:MBSSIE] ol_ath_ema_sanitize_vendor_ie_config: vendor_ie_size: 0 ven_ie_size_nibble: 7
+[   34.159249] wlan: [703:I:MBSSIE] ol_ath_ema_sanitize_vendor_ie_config: vendor_ie_size: 0 ven_ie_size_nibble: 7
+[   34.159255] wlan: [703:I:MBSSIE] ol_ath_ema_sanitize_vendor_ie_config: vendor_ie_size: 0 ven_ie_size_nibble: 7
+[   34.159261] wlan: [703:I:MBSSIE] ol_ath_ema_sanitize_vendor_ie_config: vendor_ie_size: 0 ven_ie_size_nibble: 7
+[   34.159268] wlan: [703:I:MBSSIE] ol_ath_ema_sanitize_vendor_ie_config: vendor_ie_size: 0 ven_ie_size_nibble: 7
+[   34.159274] wlan: [703:I:MBSSIE] ol_ath_ema_sanitize_vendor_ie_config: vendor_ie_size: 0 ven_ie_size_nibble: 7
+[   34.159280] wlan: [703:I:MBSSIE] ol_ath_ema_sanitize_vendor_ie_config: vendor_ie_size: 0 ven_ie_size_nibble: 7
+[   34.159286] wlan: [703:I:MBSSIE] ol_ath_ema_sanitize_vendor_ie_config: vendor_ie_size: 0 ven_ie_size_nibble: 7
+[   34.159293] wlan: [703:I:MBSSIE] ol_ath_ema_sanitize_vendor_ie_config: vendor_ie_size: 0 ven_ie_size_nibble: 7
+[   34.159299] wlan: [703:I:MBSSIE] ol_ath_ema_sanitize_vendor_ie_config: vendor_ie_config_low: 0x77777777
+[   34.159305] wlan: [703:I:MBSSIE] ol_ath_ema_sanitize_vendor_ie_config: vendor_ie_config_high: 0x77777777
+[   34.159312] wlan: [703:I:MBSSIE] ol_ath_ema_sanitize_vendor_ie_config: vendor_ie_size_limit: 128
+[   34.159319] wlan: [703:I:MBSSIE] ol_ath_ema_sanitize_optional_ie_config: optional_ie_size_limit: 166
+[   34.159325] wlan: [703:I:MBSSIE] ol_ath_ema_init_ctx:  max_pp:10  max_ngroups:1 
+[   34.159332] wlan: [703:I:TIF] ol_ath_ema_get_max_pp_single_group: ema_ap_max_pp: 16
+[   34.159338] wlan: [703:I:MBSSIE] ol_ath_ema_determine_max_pp: max_ngroup: 1
+[   34.159344] wlan: [703:I:MBSSIE] ol_ath_ema_determine_max_pp: grp_sz:     16
+[   34.159350] wlan: [703:I:MBSSIE] ol_ath_ema_determine_max_pp: max_pp:     16
+[   34.159356] wlan: [703:I:MBSSIE] ol_ath_ema_init_ctx: rnr_6ghz_adv_override:0
+[   34.159366] wlan: [703:I:TIF] init_deinit_get_total_num_ema_vaps: num_radios: 2
+[   34.159373] wlan: [703:I:TIF] init_deinit_get_total_num_ema_vaps: ema_max_vap_cnt: 0
+[   34.159382] wlan: [703:E:TIF] soc_check_group_for_bridge_vdevs: Unable to get mlo group info!
+[   34.159389] wlan: [703:E:TIF] soc_check_group_for_bridge_vdevs: Unable to get mlo group info!
+[   34.159395] wlan: [703:I:TIF] init_deinit_get_total_num_vdevs_for_soc: num_vdevs: 34
+[   34.159402] wlan: [703:I:TIF] init_deinit_get_total_num_ema_vaps: num_radios: 2
+[   34.159408] wlan: [703:I:TIF] init_deinit_get_total_num_ema_vaps: ema_max_vap_cnt: 0
+[   34.159414] wlan: [703:E:TIF] soc_check_group_for_bridge_vdevs: Unable to get mlo group info!
+[   34.159421] wlan: [703:E:TIF] soc_check_group_for_bridge_vdevs: Unable to get mlo group info!
+[   34.159427] wlan: [703:I:TIF] init_deinit_get_total_num_vdevs_for_soc: num_vdevs: 34
+[   34.159435] wlan: [703:I:TIF] init_deinit_get_total_num_ema_vaps: num_radios: 2
+[   34.159442] wlan: [703:I:TIF] init_deinit_get_total_num_ema_vaps: ema_max_vap_cnt: 0
+[   34.159448] wlan: [703:E:TIF] soc_check_group_for_bridge_vdevs: Unable to get mlo group info!
+[   34.159455] wlan: [703:E:TIF] soc_check_group_for_bridge_vdevs: Unable to get mlo group info!
+[   34.159461] wlan: [703:I:TIF] init_deinit_get_total_num_vdevs_for_soc: num_vdevs: 34
+[   34.159467] wlan: [703:I:TIF] init_deinit_get_total_num_ema_vaps: num_radios: 1
+[   34.159474] wlan: [703:I:TIF] init_deinit_get_total_num_ema_vaps: ema_max_vap_cnt: 0
+[   34.159480] wlan: [703:E:TIF] soc_check_group_for_bridge_vdevs: Unable to get mlo group info!
+[   34.159486] wlan: [703:I:TIF] init_deinit_get_total_num_vdevs_for_soc: num_vdevs: 17
+[   34.159796] wlan: [703:E:TIF] soc_check_group_for_bridge_vdevs: Unable to get mlo group info!
+[   34.159804] wlan: [703:I:TIF] init_deinit_update_pdev_tgt_info: CDP PDEV INIT success
+[   34.160210] wlan: [703:E:TIF] soc_check_group_for_bridge_vdevs: Unable to get mlo group info!
+[   34.160217] wlan: [703:I:TIF] init_deinit_update_pdev_tgt_info: CDP PDEV INIT success
+[   34.474524] wlan: [703:I:ANY] ready_extract_init_status_tlv: ready_extract_init_status_tlv:0
+[   34.512118] wlan: [733:I:ANY] ath_get_radio_index: Error: Could not match the device name : wifi%d
+[   34.512134] wlan: [733:E:NSS] [nss-wifili]: pdev:57ea6e29 radio_ifnum:28 scheme_id:0 radio_priority:1 
+[   34.516825] wlan: [733:E:TIF] target_if_lro_hash_config: pdev with id 0 is NULL
+[   34.516930] wlan: [733:I:ANY] ath_get_radio_index: Error: Could not match the device name : wifi%d
+[   34.516939] wlan: [733:E:NSS] [nss-wifili]: pdev:1f2859bf radio_ifnum:29 scheme_id:1 radio_priority:0 
+[   34.518668] wlan: [733:E:TIF] target_if_lro_hash_config: pdev with id 1 is NULL
+[   34.518977] wlan: [733:I:MSCS] qca_mscs_module_init: 
+[   34.518977] ****QCA MSCS Initialization Done**** SoC e8759dde
+[   34.519036] wlan: [733:I:ANY] __ol_ath_attach: soc(0xe8759dde): soc0 pdev: wifi0
+[   34.519885] wlan: [733:I:ANY] ol_ath_cohost_bssid_ind_init: COHOSTED BSSID IND disabled for pdev[0]
+[   34.519897] wlan: [733:I:TIF] ol_ath_pdev_regdmn_init:  phy id = 0 Modes supported
+[   34.519906] wlan: [733:I:TIF] ol_ath_pdev_regdmn_init:  11b = 0 11g = 0 11a = 1 11n = 1 11ac = 1 11ax = 1
+[   34.519916] wlan: [733:I:TIF] ol_ath_pdev_regdmn_init:  Reg cap - phy_id = 0 supp_bnd = 2, modes = 391f9001, lo_2ghz = 0, hi_2ghz = 0 lo_5ghz = 4900, hi_5ghz = 5920
+[   34.519984] wlan: [733:E:ANY] ol_ath_dev_attach: MBSSID or co-hosted mode is required for Macreq Ext
+[   34.519990] wlan: [733:I:ANY] ol_ath_dev_attach: Macreq Ext enabled=0
+[   34.520144] wlan: [733:I:MBSSIE] ieee80211_mbss_attach: :>
+[   34.520152] wlan: [733:I:MBSSIE] ieee80211_mbss_attach: :<ret:0
+[   34.521333] wlan: [733:I:ANY] wlan_scan_update_channel_list: num_chan: 25
+[   34.521587] wlan: [0:E:NSS] [nss-wifili]: NSS Wifili DBDC Repeater enable message passed
+[   34.523796] wlan: [733:I:ANY] ol_ath_pdev_host_trig_txbf_sounding_init: TxBF Standalone Sounding is not enabled
+[   34.523851] wlan: [733:I:ANY] ol_ath_pri20_cfg_blockchanlist_parse: cfg block channel list is empty
+[   34.523919] wlan: [733:I:ANY] ol_ath_enable_fraglist: Enabled Fraglist bit for the radio wifi0 features 41 
+[   34.524673] wlan: [733:I:ANY] __ol_ath_attach: soc(0xe8759dde): soc0 pdev: wifi1
+[   34.525455] wlan: [733:I:ANY] ol_ath_cohost_bssid_ind_init: COHOSTED BSSID IND disabled for pdev[1]
+[   34.525475] wlan: [733:I:TIF] ol_ath_pdev_regdmn_init:  phy id = 1 Modes supported
+[   34.525484] wlan: [733:I:TIF] ol_ath_pdev_regdmn_init:  11b = 1 11g = 1 11a = 0 11n = 1 11ac = 1 11ax = 1
+[   34.525494] wlan: [733:I:TIF] ol_ath_pdev_regdmn_init:  Reg cap - phy_id = 1 supp_bnd = 1, modes = 680680c, lo_2ghz = 2312, hi_2ghz = 2732 lo_5ghz = 0, hi_5ghz = 0
+[   34.525563] wlan: [733:E:ANY] ol_ath_dev_attach: MBSSID or co-hosted mode is required for Macreq Ext
+[   34.525569] wlan: [733:I:ANY] ol_ath_dev_attach: Macreq Ext enabled=0
+[   34.525746] wlan: [733:I:MBSSIE] ieee80211_mbss_attach: :>
+[   34.525754] wlan: [733:I:MBSSIE] ieee80211_mbss_attach: :<ret:0
+[   34.525948] wlan: [733:I:ANY] acfg_attach: Offload using existing sock fcc24c1e
+[   34.526307] wlan: [733:I:ANY] wlan_scan_update_channel_list: num_chan: 11
+[   34.526548] wlan: [0:E:NSS] [nss-wifili]: NSS Wifili DBDC Repeater enable message passed
+[   34.528794] wlan: [733:I:ANY] ol_ath_pdev_host_trig_txbf_sounding_init: TxBF Standalone Sounding is not enabled
+[   34.528850] wlan: [733:I:ANY] ol_ath_pri20_cfg_blockchanlist_parse: cfg block channel list is empty
+[   34.528915] wlan: [733:I:ANY] ol_ath_enable_fraglist: Enabled Fraglist bit for the radio wifi1 features 41 
+[   34.529626] wlan: [733:I:Dynamic Mode Change] ol_ath_check_and_reconfig_hw_mode: Running with HW mode = 1
+[   34.529889] remoteproc remoteproc0: remote processor cd00000.remoteproc is now up
+[   34.611929] ***** Fast boot VAP mode is disabled wifi0 *****
+[   34.614598] ***** Fast boot VAP mode is disabled wifi1 *****
+[   35.871308] qca-wifi loaded
+[   35.923852]  p2-msg : 2025/09/11 23:16:28 : rc.common : ==== dual_soc:0 ====
+[   35.939740]  p2-msg : 2025/09/11 23:16:28 : rc.common : ==== tmptotal:441M,tmp:375M,varlog:40M,coredump:10M,sfplog:0M,voicelog:0M,exosagent:16M ====
+[   35.977613]  p2-msg : 2025/09/11 23:16:28 : rc.common : ==== check_overlay space ====
+[   35.987040]  p2-msg : 2025/09/11 23:16:28 : rc.common : ==== overlay:19% <= 95% ====
+[   36.003650]  p2-msg : 2025/09/11 23:16:28 : rc.common : ==== exa_data:1% <= 95% ====
+[   36.114702] ! boot-calix: - Mounting UBI volumes for GS2029E... -
+[   36.117617] ubi2: attaching mtd20
+[   36.188916] ubi2: scanning is finished
+[   36.194146] ubi2: attached mtd20 (name "noerase", size 17 MiB)
+[   36.194153] ubi2: PEB size: 131072 bytes (128 KiB), LEB size: 126976 bytes
+[   36.194159] ubi2: min./max. I/O unit sizes: 2048/2048, sub-page size 2048
+[   36.194168] ubi2: VID header offset: 2048 (aligned 2048), data offset: 4096
+[   36.194174] ubi2: good PEBs: 136, bad PEBs: 0, corrupted PEBs: 0
+[   36.194180] ubi2: user volume: 1, internal volumes: 1, max. volumes count: 128
+[   36.194186] ubi2: max/mean erase counter: 2/0, WL threshold: 4096, image sequence number: 1919542684
+[   36.194192] ubi2: available PEBs: 0, total reserved PEBs: 136, PEBs reserved for bad PEB handling: 12
+[   36.194207] ubi2: background thread "ubi_bgt2d" started, PID 3646
+[   36.202213] UBIFS (ubi2:0): Mounting in unauthenticated mode
+[   36.202314] UBIFS (ubi2:0): background thread "ubifs_bgt2_0" started, PID 3649
+[   36.230464] UBIFS (ubi2:0): recovery needed
+[   36.295127] UBIFS (ubi2:0): recovery completed
+[   36.295180] UBIFS (ubi2:0): UBIFS: mounted UBI device 2, volume 0, name "no_erase_"
+[   36.295187] UBIFS (ubi2:0): LEB size: 126976 bytes (124 KiB), min./max. I/O unit sizes: 2048 bytes/2048 bytes
+[   36.295195] UBIFS (ubi2:0): FS size: 13967360 bytes (13 MiB, 110 LEBs), journal size 1015809 bytes (0 MiB, 6 LEBs)
+[   36.295200] UBIFS (ubi2:0): reserved for root: 659712 bytes (644 KiB)
+[   36.295208] UBIFS (ubi2:0): media format: w5/r0 (latest is w5/r0), UUID 5589C56D-B690-4E9D-A91E-AAA8372D8AF3, small LPT model
+[   36.299855] ! boot-calix: - mounted /no_erase successfully! -
+[   36.501137]  p2-msg : 2025/09/11 23:16:29 : rc.common : ==== using existing config ====
+[   36.601831]  p2-msg : 2025/09/11 23:16:29 : rc.common : ==== schema change detected ====
+[   37.173882]  p2-msg : 2025/09/11 23:16:30 : rc.common : ==== config conversion was not required ====
+[   37.390989] ! boot-calix: - uci show network.loopback is sane -
+[   37.490359] Thu Sep 11 18:16:30 CDT 2025
+[   37.494414] BUILD_VERSION=25.2.0.0.32
+[   37.847481]  p2-msg : 2025/09/11 18:16:30 : set-lan-wan-port-mac.sh : ==== not support lan_wan_feature,return ====
+[   37.897197]  p2-msg : 2025/09/11 18:16:30 : rc.common : ==== USB thumb drive detected and mounted ====
+[   38.228784] ubi3: attaching mtd17
+[   38.581417] ubi3: scanning is finished
+[   38.587088] ubi3: attached mtd17 (name "rootfs_1", size 86 MiB)
+[   38.587100] ubi3: PEB size: 131072 bytes (128 KiB), LEB size: 126976 bytes
+[   38.587107] ubi3: min./max. I/O unit sizes: 2048/2048, sub-page size 2048
+[   38.587113] ubi3: VID header offset: 2048 (aligned 2048), data offset: 4096
+[   38.587118] ubi3: good PEBs: 688, bad PEBs: 0, corrupted PEBs: 0
+[   38.587124] ubi3: user volume: 4, internal volumes: 1, max. volumes count: 128
+[   38.587131] ubi3: max/mean erase counter: 4/0, WL threshold: 4096, image sequence number: 827809785
+[   38.587142] ubi3: available PEBs: 72, total reserved PEBs: 616, PEBs reserved for bad PEB handling: 8
+[   38.587158] ubi3: background thread "ubi_bgt3d" started, PID 4318
+[   39.247127] ubi3: detaching mtd17
+[   39.247580] ubi3: mtd17 is detached
+[   39.277501] loading qca-wifi
+[   41.716827] zram0: detected capacity change from 0 to 462422016
+[   41.827051] Adding 451580k swap on /dev/zram0.  Priority:-2 extents:1 across:451580k SS
+[   44.650521] ECM init
+[   44.650571] ECM database jhash random seed: 0x4e34265b
+[   44.747182] ECM init complete
+[   44.788291] ECM OVS Test INIT
+[   44.792372] br_add_bridge, 497, br-lan added by netifd(4888)
+[   44.819180] br-lan: using kernel STP
+[   44.821754] br-lan: port 1(eth0) entered blocking state
+[   44.821767] br-lan: port 1(eth0) entered disabled state
+[   44.822276] device eth0 entered promiscuous mode
+[   44.822411] br-lan: eth0 br_stp_change_bridge_id, designated bridge changed
+[   44.824161] dev_change_flags, 8731, br-lan turned UP operated by netifd(4888)
+[   44.828651] br-lan: clxdmy br_become_designated_port, designated bridge is changing
+[   44.828728] br-lan: port 2(clxdmy) entered blocking state
+[   44.828746] br-lan: port 2(clxdmy) entered disabled state
+[   44.829028] device clxdmy entered promiscuous mode
+[   44.829091] br-lan: port 2(clxdmy) entered blocking state
+[   44.829103] br-lan: port 2(clxdmy) entered listening state
+[   44.897773] event-mod creating device!
+[   44.897910] event-mod major=506
+[   44.897918] event-mod started!
+[   46.876960] br-lan: port 2(clxdmy) entered learning state
+[   47.325945] ubi0 error: ubi_open_volume: cannot open device 0, volume 3, error -16
+[   47.326001] ubi0 error: ubi_open_volume: cannot open device 0, volume 3, error -16
+[   47.332886] ubi1 error: ubi_open_volume: cannot open device 1, volume 0, error -16
+[   47.340348] ubi1 error: ubi_open_volume: cannot open device 1, volume 0, error -16
+[   47.347858] ubi2 error: ubi_open_volume: cannot open device 2, volume 0, error -16
+[   47.355137] ubi2 error: ubi_open_volume: cannot open device 2, volume 0, error -16
+[   47.368292] wlan: [6268:E:CMN_MLME] ieee80211_send_dfs_cfg_events: chan(0) is invalid, dfs event 2 is not sent
+[   47.368989] wlan: [6268:I:ANY] wlan_scan_update_channel_list: num_chan: 9
+[   47.369098] wlan: [6268:E:ANY] dfs_init_chan_state_array: channel state array initialized
+[   47.369823] wlan: [6268:I:ANY] wlan_scan_update_channel_list: num_chan: 9
+[   47.369886] wlan: [6268:I:ANY] number of channels: 2G = 0 5G = 9, 6G = 0
+[   47.369913] wlan: [6268:I:ANY] wlan_cfg80211_set_country: wlan_cfg80211_set_country: Country: US ret: 0 
+[   47.608447] wlan: [6316:E:ANY] ol_ath_set_config_param: Target does not support burst command
+[   47.768371] wlan: [6367:I:ANY] ol_ath_set_config_param: set TXBF_SND_PERIOD: val 100 stat 0
+[   47.855523] wlan: [0:I:RPTR] RPTR disconnect_timeout:10
+[   47.883761] wlan: [0:I:RPTR] RPTR reconfiguration_timeout:60
+[   47.911498] wlan: [0:I:RPTR] RPTR Same ssid disable:1
+[   48.418918] wlan: [6697:I:ANY] wlan_cfg80211_add_virtual_intf: proprietary mode 6 for interface: ath0 : clone params: 0x00000001 
+[   48.418968] wlan: [6697:I:MBSSIE] osif_mbssid_sanity_check: mbssid_sanity_ok: YES
+[   48.418980] wlan: [6697:I:ANY] osifp_create_wlan_vap: vap_mac e4:6c:d1:c6:e3:5d
+[   48.418980] 
+[   48.418990] wlan: [6697:I:ANY] osifp_create_wlan_vap: VDEV Create e4:6c:d1:c6:e3:5d
+[   48.419037] wlan: [6697:I:ANY] wlan_vap_create: devhandle=0x57ea6e29, opmode=IEEE80211_M_HOSTAP, flags=0x1
+[   48.419037] 
+[   48.419414] wlan: [6697:I:ANY] osif_nss_ol_vap_create: NSS wifi offload VAP create IF 31 nss_id -1 
+[   48.419425] wlan: [6697:I:ANY] osif_nss_ol_vap_create: NSS radio_if 28
+[   48.419506] wlan: [0:I:ANY] osif_nss_vdev_cfg_callback: VDEV configuration success: 0
+[   48.419528] wlan: [6697:I:ANY] osif_nss_ol_vap_create: vap create 49fb326c : if_num 31 
+[   48.419638] wlan: [6697:E:ANY] wlan_create_attach_vdev_rawsim_ctxt: simulation module not registerd
+[   48.447031] wlan: [6697:I:ANY] WLAN-NSS: VAP NSS ops initialized 
+[   48.447149] wlan: [6697:I:RPTR] RPTR vdev flags:0 pdev flags:0 vdev_id:0 pdev_id:0
+[   48.786819] wlan: [6923:I:ANY] osif_nss_vdev_set_cfg: Mcast command 0
+[   48.786853] wlan: [6923:I:ANY] ol_ath_vap_set_param: Implicitly disabling dependant feature igmp ME
+[   48.821583] wlan: [6949:I:ANY] osif_nss_vdev_set_cfg: Mcast command 0
+[   48.821622] wlan: [6949:I:ANY] ol_ath_vap_set_param: Implicitly disabling dependant feature igmp ME
+[   48.956979] br-lan: port 2(clxdmy) entered forwarding state
+[   48.956995] br-lan: topology change detected, propagating
+[   48.957365] IPv6: ADDRCONF(NETDEV_CHANGE): br-lan: link becomes ready
+[   49.179898] wlan: [7118:I:ANY] wlan_cfg80211_add_virtual_intf: proprietary mode 6 for interface: ath08 : clone params: 0x00000001 
+[   49.179955] wlan: [7118:I:MBSSIE] osif_mbssid_sanity_check: mbssid_sanity_ok: YES
+[   49.179968] wlan: [7118:I:ANY] osifp_create_wlan_vap: osifp_create_wlan_vap: Hack Allocate BSSID for valid vdev id 8 name ath08 
+[   49.179968] 
+[   49.179977] wlan: [7118:I:ANY] osifp_create_wlan_vap: vap_mac 06:6c:d1:c6:e3:5d
+[   49.179977] 
+[   49.179987] wlan: [7118:I:ANY] osifp_create_wlan_vap: VDEV Create 06:6c:d1:c6:e3:5d
+[   49.180044] wlan: [7118:I:ANY] wlan_vap_create: devhandle=0x57ea6e29, opmode=IEEE80211_M_HOSTAP, flags=0x1
+[   49.180044] 
+[   49.180371] wlan: [7118:I:ANY] osif_nss_ol_vap_create: NSS wifi offload VAP create IF 32 nss_id -1 
+[   49.180381] wlan: [7118:I:ANY] osif_nss_ol_vap_create: NSS radio_if 28
+[   49.180505] wlan: [0:I:ANY] osif_nss_vdev_cfg_callback: VDEV configuration success: 0
+[   49.180526] wlan: [7118:I:ANY] osif_nss_ol_vap_create: vap create 77792310 : if_num 32 
+[   49.180638] wlan: [7118:E:ANY] wlan_create_attach_vdev_rawsim_ctxt: simulation module not registerd
+[   49.207128] wlan: [7118:I:ANY] WLAN-NSS: VAP NSS ops initialized 
+[   49.207253] wlan: [7118:I:RPTR] RPTR vdev flags:0 pdev flags:1 vdev_id:1 pdev_id:0
+[   49.569359] wlan: [7304:I:ANY] osif_nss_vdev_set_cfg: setting me mode 6 target type 25
+[   49.569376] wlan: [7304:I:ANY] osif_nss_vdev_set_cfg: Mcast command 6
+[   49.602945] wlan: [7318:I:ANY] osif_nss_vdev_set_cfg: setting me mode 6 target type 25
+[   49.602957] wlan: [7318:I:ANY] osif_nss_vdev_set_cfg: Mcast command 6
+[   49.800147] wlan: [7420:I:ANY] wlan_acs_block_channel_list: [EXT] Freq (5580MHz) is already in the list
+[   49.800162] wlan: [7420:I:ANY] wlan_acs_block_channel_list: [EXT] Freq (5600MHz) is already in the list
+[   49.800169] wlan: [7420:I:ANY] wlan_acs_block_channel_list: [EXT] Freq (5620MHz) is already in the list
+[   49.800177] wlan: [7420:I:ANY] wlan_acs_block_channel_list: [EXT] Freq (5640MHz) is already in the list
+[   49.800184] wlan: [7420:I:ANY] wlan_acs_block_channel_list: [EXT] Freq (5700MHz) is already in the list
+[   49.800194] wlan: [7420:I:ANY] wlan_acs_block_channel_list: [EXT] Freq (5720MHz) is already in the list
+[   49.800202] wlan: [7420:I:ANY] wlan_acs_block_channel_list: [EXT] Freq (5825MHz) is already in the list
+[   49.909730] wlan: [7448:I:ANY] wlan_cfg80211_add_virtual_intf: proprietary mode 6 for interface: ath010 : clone params: 0x00005001 
+[   49.909783] wlan: [7448:I:MBSSIE] osif_mbssid_sanity_check: mbssid_sanity_ok: YES
+[   49.909795] wlan: [7448:I:ANY] osifp_create_wlan_vap: osifp_create_wlan_vap: Hack Allocate BSSID for valid vdev id 10 name ath010 
+[   49.909795] 
+[   49.909804] wlan: [7448:I:ANY] osifp_create_wlan_vap: vap_mac 0e:6c:d1:c6:e3:5d
+[   49.909804] 
+[   49.909814] wlan: [7448:I:ANY] osifp_create_wlan_vap: VDEV Create 0e:6c:d1:c6:e3:5d
+[   49.909859] wlan: [7448:I:ANY] wlan_vap_create: devhandle=0x57ea6e29, opmode=IEEE80211_M_HOSTAP, flags=0x5001
+[   49.909859] 
+[   49.910119] wlan: [7448:E:ANY] wlan_create_attach_vdev_rawsim_ctxt: simulation module not registerd
+[   49.911161] wlan: [0:E:NSS] [nss-wifili]: peer create config msg failed with error = 18 peer id 5
+[   49.937520] wlan: [7448:I:RPTR] RPTR vdev flags:0 pdev flags:1 vdev_id:2 pdev_id:0
+[   50.046014] wlan: [7500:I:ANY] DES SSID SET=Mon-ApBCA8D2
+[   50.496315] Calix Flow Abstract Layer Init
+[   50.758690] wlan: [7837:I:ANY] wlan_acs_block_channel_list: [EXT] Freq (5580MHz) is already in the list
+[   50.758703] wlan: [7837:I:ANY] wlan_acs_block_channel_list: [EXT] Freq (5600MHz) is already in the list
+[   50.758710] wlan: [7837:I:ANY] wlan_acs_block_channel_list: [EXT] Freq (5620MHz) is already in the list
+[   50.758716] wlan: [7837:I:ANY] wlan_acs_block_channel_list: [EXT] Freq (5640MHz) is already in the list
+[   50.758723] wlan: [7837:I:ANY] wlan_acs_block_channel_list: [EXT] Freq (5700MHz) is already in the list
+[   50.758729] wlan: [7837:I:ANY] wlan_acs_block_channel_list: [EXT] Freq (5720MHz) is already in the list
+[   50.758736] wlan: [7837:I:ANY] wlan_acs_block_channel_list: [EXT] Freq (5825MHz) is already in the list
+[   52.209298] wlan: [8625:I:ANY] wlan_scan_update_channel_list: num_chan: 11
+[   52.209363] wlan: [8625:I:ANY] number of channels: 2G = 11 5G = 0, 6G = 0
+[   52.209396] wlan: [8625:I:ANY] wlan_cfg80211_set_country: wlan_cfg80211_set_country: Country: US ret: 0 
+[   52.417620] wlan: [8649:E:ANY] ol_ath_set_config_param: Target does not support burst command
+[   52.548509] wlan: [8665:I:ANY] ol_ath_set_config_param: set TXBF_SND_PERIOD: val 100 stat 0
+[   52.625791] wlan: [0:I:RPTR] RPTR disconnect_timeout:10
+[   52.657678] wlan: [0:I:RPTR] RPTR reconfiguration_timeout:60
+[   52.685865] wlan: [0:I:RPTR] RPTR Same ssid disable:1
+[   52.919677] [LIONIC] [INFO] [SYS] Initialize security system
+[   52.919808] [LIONIC] [INFO] [DEV] Reversed device table is loaded with maximum 10000 entries.
+[   52.919956] [LIONIC] [INFO] [URINORM] Pre-allocated code page and lookup table: 1032 bytes
+[   52.919966] [LIONIC] [INFO] [HTTP] Memory for a HTTP info: 20
+[   52.919971] [LIONIC] [INFO] [HTTP] Memory for a HTTP trans: 364
+[   52.920281] [LIONIC] [INFO] [DNS] Memory used by name hash table: 160044 bytes
+[   52.920288] [LIONIC] [INFO] [DNS] Memory used by domain hash table: 480044 bytes
+[   52.920474] [LIONIC] [INFO] [DECOMP] Created decomp00~decomp00, zip sess=64, rar sess=4, rar5 sess=4.
+[   52.920574] [LIONIC] [INFO] [APG] apg_history_init ok, max: 500
+[   52.920639] [LIONIC] [INFO] [APG] Maximum memory used by torrent tracking: 4080044 bytes
+[   52.920645] [LIONIC] [INFO] [APG] Memory used by a torrent track 40
+[   52.920814] [LIONIC] [INFO] [DS] DNS Sinkhole module is loaded.
+[   52.920951] [LIONIC] [INFO] [FLOW] Initialize flow table...
+[   52.920958] [LIONIC] [INFO] [FLOW] flow table number of hash rows: 10000 max number of entries: 20000
+[   52.921802] [LIONIC] [INFO] [FLOW] Memory used by flow table: 1040044 bytes
+[   52.921812] [LIONIC] [INFO] [FLOW] Memory for a tcp flow: 776 bytes
+[   52.921822] [LIONIC] [INFO] [FLOW] Memory for a udp flow: 496 bytes
+[   52.921828] [LIONIC] [INFO] [FLOW] Max memory for flow table: 16560044 bytes
+[   52.921835] [LIONIC] [INFO] [FLOW] Initialize flowmeta table...
+[   52.921843] [LIONIC] [INFO] [FLOW] flowmeta table number of hash rows: 10000 max number of entries: 40000
+[   52.923609] [LIONIC] [INFO] [FLOW] Memory used by flowmeta table: 2000044 bytes
+[   52.923623] [LIONIC] [INFO] [FLOW] Memory for a flowmeta: 160 bytes
+[   52.923632] [LIONIC] [INFO] [FLOW] Max memory for flowmeta table: 8400044 bytes
+[   52.923674] [LIONIC] [INFO] [PKT] Max packet count = 20000.
+[   52.923681] [LIONIC] [INFO] [PKT] Per packet used mem: 620 bytes.
+[   52.923689] [LIONIC] [INFO] [PKT] Create kmem_cache for pkt_entry
+[   52.923926] [LIONIC] [INFO] [SYS] SMP(2)
+[   52.944765] [LIONIC] Initialize packet abstraction layer
+[   52.951116] [LIONIC] Initialize event module
+[   53.187659] wlan: [8854:I:ANY] wlan_cfg80211_add_virtual_intf: proprietary mode 6 for interface: ath1 : clone params: 0x00000001 
+[   53.187703] wlan: [8854:I:MBSSIE] osif_mbssid_sanity_check: mbssid_sanity_ok: YES
+[   53.187713] wlan: [8854:I:ANY] osifp_create_wlan_vap: vap_mac e4:6c:d1:c6:e3:5c
+[   53.187713] 
+[   53.187783] wlan: [8854:I:ANY] osifp_create_wlan_vap: VDEV Create e4:6c:d1:c6:e3:5c
+[   53.187828] wlan: [8854:I:ANY] wlan_vap_create: devhandle=0x1f2859bf, opmode=IEEE80211_M_HOSTAP, flags=0x1
+[   53.187828] 
+[   53.188133] wlan: [8854:I:ANY] osif_nss_ol_vap_create: NSS wifi offload VAP create IF 35 nss_id -1 
+[   53.188142] wlan: [8854:I:ANY] osif_nss_ol_vap_create: NSS radio_if 29
+[   53.188192] wlan: [0:I:ANY] osif_nss_vdev_cfg_callback: VDEV configuration success: 0
+[   53.188216] wlan: [8854:I:ANY] osif_nss_ol_vap_create: vap create e1a46966 : if_num 35 
+[   53.189045] wlan: [8854:E:ANY] wlan_create_attach_vdev_rawsim_ctxt: simulation module not registerd
+[   53.217096] wlan: [8854:I:ANY] WLAN-NSS: VAP NSS ops initialized 
+[   53.217194] wlan: [8854:I:RPTR] RPTR vdev flags:0 pdev flags:0 vdev_id:3 pdev_id:1
+[   53.540634] wlan: [9024:I:ANY] osif_nss_vdev_set_cfg: Mcast command 0
+[   53.540672] wlan: [9024:I:ANY] ol_ath_vap_set_param: Implicitly disabling dependant feature igmp ME
+[   53.572486] wlan: [9039:I:ANY] osif_nss_vdev_set_cfg: Mcast command 0
+[   53.572517] wlan: [9039:I:ANY] ol_ath_vap_set_param: Implicitly disabling dependant feature igmp ME
+[   53.873145] wlan: [9139:I:ANY] wlan_cfg80211_add_virtual_intf: proprietary mode 6 for interface: ath18 : clone params: 0x00000001 
+[   53.873194] wlan: [9139:I:MBSSIE] osif_mbssid_sanity_check: mbssid_sanity_ok: YES
+[   53.873209] wlan: [9139:I:ANY] osifp_create_wlan_vap: osifp_create_wlan_vap: Hack Allocate BSSID for valid vdev id 8 name ath18 
+[   53.873209] 
+[   53.873224] wlan: [9139:I:ANY] osifp_create_wlan_vap: vap_mac 06:6c:d1:c6:e3:5c
+[   53.873224] 
+[   53.873233] wlan: [9139:I:ANY] osifp_create_wlan_vap: VDEV Create 06:6c:d1:c6:e3:5c
+[   53.873284] wlan: [9139:I:ANY] wlan_vap_create: devhandle=0x1f2859bf, opmode=IEEE80211_M_HOSTAP, flags=0x1
+[   53.873284] 
+[   53.873741] wlan: [9139:I:ANY] osif_nss_ol_vap_create: NSS wifi offload VAP create IF 36 nss_id -1 
+[   53.873757] wlan: [9139:I:ANY] osif_nss_ol_vap_create: NSS radio_if 29
+[   53.873838] wlan: [0:I:ANY] osif_nss_vdev_cfg_callback: VDEV configuration success: 0
+[   53.873856] wlan: [9139:I:ANY] osif_nss_ol_vap_create: vap create 8c77716e : if_num 36 
+[   53.873993] wlan: [9139:E:ANY] wlan_create_attach_vdev_rawsim_ctxt: simulation module not registerd
+[   53.906984] wlan: [9139:I:ANY] WLAN-NSS: VAP NSS ops initialized 
+[   53.907117] wlan: [9139:I:RPTR] RPTR vdev flags:0 pdev flags:1 vdev_id:4 pdev_id:1
+[   54.255322] wlan: [9328:I:ANY] osif_nss_vdev_set_cfg: setting me mode 6 target type 25
+[   54.255338] wlan: [9328:I:ANY] osif_nss_vdev_set_cfg: Mcast command 6
+[   54.292603] wlan: [9366:I:ANY] osif_nss_vdev_set_cfg: setting me mode 6 target type 25
+[   54.292616] wlan: [9366:I:ANY] osif_nss_vdev_set_cfg: Mcast command 6
+[   54.748894] [LIONIC] [INFO] [FLOW] Set fin tcp flow period to 120!
+[   54.753163] [LIONIC] [INFO] [MPP] Start to write MPP signature, current memory: 4218145
+[   54.753847] [LIONIC] [INFO] [MPP] Signature writing done, current memory: 4261673
+[   54.756514] [LIONIC] [INFO] [TLD] Start to write tld.tab, current memory: 4261673
+[   54.767342] [LIONIC] [INFO] [TLD] TLD.tab writing done, duration: (2/100) sec, current memory: 4638725
+[   54.770305] [LIONIC] [INFO] [DS] Start to write encrypted DNS JSON, current memory: 4638725
+[   54.771634] wlan: [9515:I:ANY] wlan_cfg80211_add_virtual_intf: proprietary mode 6 for interface: ath110 : clone params: 0x00005001 
+[   54.771687] wlan: [9515:I:MBSSIE] osif_mbssid_sanity_check: mbssid_sanity_ok: YES
+[   54.771700] wlan: [9515:I:ANY] osifp_create_wlan_vap: osifp_create_wlan_vap: Hack Allocate BSSID for valid vdev id 10 name ath110 
+[   54.771700] 
+[   54.771709] wlan: [9515:I:ANY] osifp_create_wlan_vap: vap_mac 0e:6c:d1:c6:e3:5c
+[   54.771709] 
+[   54.771720] wlan: [9515:I:ANY] osifp_create_wlan_vap: VDEV Create 0e:6c:d1:c6:e3:5c
+[   54.771767] wlan: [9515:I:ANY] wlan_vap_create: devhandle=0x1f2859bf, opmode=IEEE80211_M_HOSTAP, flags=0x5001
+[   54.771767] 
+[   54.772089] wlan: [9515:E:ANY] wlan_create_attach_vdev_rawsim_ctxt: simulation module not registerd
+[   54.772155] [LIONIC] [INFO] [DS] ds_ecp DNS JSON writing done, duration: (0/100) sec, current memory: 4657465
+[   54.773127] wlan: [0:E:NSS] [nss-wifili]: peer create config msg failed with error = 18 peer id 11
+[   54.780650] Lionic DPI: set fast-path mode to MODE_ACCEL
+[   54.792643] [LIONIC] [INFO] [AV] Start to write Anti-Virus signature, current memory: 4657465
+[   54.792690] [LIONIC] [INFO] [AV] Sig version: 3.1.1
+[   54.792696] [LIONIC] [INFO] [AV] Inspection Code Size: 45560 Bytes
+[   54.792702] [LIONIC] [INFO] [AV] Sig date time: 2019/7/23 11:41:14
+[   54.792828] [LIONIC] [INFO] [AV] Signature writing done, current memory: 4704329
+[   54.797294] debugfs: File 'virt_if' in directory 'stats' already present!
+[   54.797564] wlan: [9515:I:RPTR] RPTR vdev flags:0 pdev flags:1 vdev_id:5 pdev_id:1
+[   54.808674] [LIONIC] [INFO] [IPS] Start to write IPS signature, current memory: 4704329
+[   54.808975] [LIONIC] [INFO] [IPS] Signature writing done, current memory: 4726490
+[   54.906479] wlan: [9590:I:ANY] DES SSID SET=Mon-ApBCA8D2
+[   55.090015] [LIONIC] [INFO] [WG] Start to write Web Guard signature, current memory: 4726490
+[   55.090033] [LIONIC] [INFO] [WG] Sig version = 2.0.1
+[   55.090040] [LIONIC] [INFO] [WG] Number of signatures in system = 1
+[   55.090143] [LIONIC] [INFO] [WG] Signature writing done, duration: (0/100) sec, current memory: 4726735 
+[   55.111551] [LIONIC] [INFO] [APG] Start to write AVC signature, current memory: 4726735
+[   55.187883] [LIONIC] [INFO] [APG] Total App rules = 2899
+[   55.188368] [LIONIC] [INFO] [APG] Signature writing done, current memory: 10877162
+[   55.191755] [LIONIC] [INFO] [APG] Start to write AVC spec JSON, current memory: 10877162
+[   55.207773] [LIONIC] [INFO] [APG] AVC spec JSON writing done, duration: (2/100) sec, current memory: 10877162
+[   55.232436] [LIONIC] [INFO] [DM] Start to write DM signature, current memory: 10877162
+[   55.363749] [LIONIC] [INFO] [DM] Total DM rules: 14403
+[   55.559848] [LIONIC] [INFO] [DM] Signature writing done, current memory: 27456881
+[   55.565449] [LIONIC] [INFO] [DM] Start to read dm_spec.json, current memory: 27456881
+[   55.750261] wlan: [9980:I:ANY] wlan_cfg80211_add_virtual_intf: proprietary mode 1 for interface: ath19 : clone params: 0x00000003 
+[   55.750319] wlan: [9980:I:MBSSIE] osif_mbssid_sanity_check: mbssid_sanity_ok: YES
+[   55.750333] wlan: [9980:I:ANY] osifp_create_wlan_vap: osifp_create_wlan_vap: Hack Allocate BSSID for valid vdev id 9 name ath19 
+[   55.750333] 
+[   55.750342] wlan: [9980:I:ANY] osifp_create_wlan_vap: vap_mac 0a:6c:d1:c6:e3:5c
+[   55.750342] 
+[   55.750353] wlan: [9980:I:ANY] osifp_create_wlan_vap: VDEV Create 0a:6c:d1:c6:e3:5c
+[   55.750412] wlan: [9980:I:ANY] wlan_vap_create: devhandle=0x1f2859bf, opmode=IEEE80211_M_STA, flags=0x3
+[   55.750412] 
+[   55.751021] wlan: [9980:I:ANY] osif_nss_ol_vap_create: NSS wifi offload VAP create IF 39 nss_id -1 
+[   55.751036] wlan: [9980:I:ANY] osif_nss_ol_vap_create: NSS radio_if 29
+[   55.751088] wlan: [0:I:ANY] osif_nss_vdev_cfg_callback: VDEV configuration success: 0
+[   55.751141] wlan: [9980:I:ANY] osif_nss_ol_vap_create: vap create 0ea94290 : if_num 39 
+[   55.751265] wlan: [9980:E:ANY] wlan_create_attach_vdev_rawsim_ctxt: simulation module not registerd
+[   55.751423] wlan: [9980:I:ANY] WLAN-NSS: VAP NSS ops initialized 
+[   55.751620] wlan: [9980:I:RPTR] RPTR vdev flags:0 pdev flags:1 vdev_id:6 pdev_id:1
+[   56.067649] [LIONIC] [INFO] [DM] dm_spec.json writing done (14328), duration: (51/100) sec, current memory: 27461981
+[   56.075580] [LIONIC] [INFO] [DM] Start to read dm_oui file, current memory: 27461981
+[   56.203679] wlan: [10133:I:ANY] osif_nss_vdev_set_cfg: Mcast command 0
+[   56.203709] wlan: [10133:I:ANY] ol_ath_vap_set_param: Implicitly disabling dependant feature igmp ME
+[   56.237254] wlan: [10163:I:ANY] osif_nss_vdev_set_cfg: Mcast command 0
+[   56.237287] wlan: [10163:I:ANY] ol_ath_vap_set_param: Implicitly disabling dependant feature igmp ME
+[   56.320170] wlan: [10206:I:ANY] DES SSID SET=forget-this-network
+[   56.441508] [LIONIC] [INFO] [DM] dm_oui.json writing done (626), duration: (37/100) sec, current memory: 28762681
+[   56.444454] Lionic DPI: set fast-path mode to MODE_USER
+[   57.564269] FAL: DPI disabled smart qos 
+[   57.564322] FAL: sent qos kobject event(SQ_DISABLE) to hotplug 
+[   57.715034] Lionic DPI: set fast-path mode to MODE_USER
+[   57.936890] 8021q: adding VLAN 0 to HW filter on device ath0
+[   57.938134] br-lan: ath0 br_become_designated_port, designated bridge is changing
+[   57.938229] br-lan: port 3(ath0) entered blocking state
+[   57.938247] br-lan: port 3(ath0) entered disabled state
+[   57.938538] device ath0 entered promiscuous mode
+[   57.938707] br-lan: port 3(ath0) entered blocking state
+[   57.938716] br-lan: port 3(ath0) entered listening state
+[   57.940551] wlan: [5136:I:ANY] wlan_cfg80211_do_acs: vap-0(ath0):ACS Params
+[   57.940565] wlan: [5136:I:ANY] wlan_cfg80211_do_acs: ht_enabled:1|ht40_enabled:0|vht_enabled:1|hw_mode:30|chwidth:20|
+[   57.940590] wlan: [5136:I:ANY] wlan_mbss_start_acs: ACS Arg: 674f0133
+[   58.004867] Enable flow control(LAN)
+[   58.014810] Enable flow control(WAN)
+[   58.738034] br-lan: ath08 br_become_designated_port, designated bridge is changing
+[   58.738093] br-lan: port 4(ath08) entered blocking state
+[   58.738101] br-lan: port 4(ath08) entered disabled state
+[   58.739089] device ath08 entered promiscuous mode
+[   58.739651] br-lan: port 4(ath08) entered blocking state
+[   58.739662] br-lan: port 4(ath08) entered listening state
+[   58.741448] wlan: [5136:I:ANY] wlan_cfg80211_do_acs: vap-1(ath08):ACS Params
+[   58.741459] wlan: [5136:I:ANY] wlan_cfg80211_do_acs: ht_enabled:1|ht40_enabled:0|vht_enabled:1|hw_mode:30|chwidth:20|
+[   58.989951] wlan: [11342:I:ANY] ath_band_steering_netlink_receive: ath_band_steering_netlink_receive: Invalid interface index:0
+[   59.549031] wlan: [5136:E:MBSSIE] ieee80211_ucfg_set_txvap: VAP2 is either smart monitor 1 or special vap 1, not configuring
+[   59.549290] 8021q: adding VLAN 0 to HW filter on device ath010
+[   59.549646] [LIONIC] [INFO] [HOTPLUG] NETDEV_CHANGE dev=ath010 iif=22 up=1 carrier=1
+[   59.549669] [LIONIC] [INFO] [HOTPLUG] DPI is paused, flush packets and flows
+[   59.549693] Lionic DPI: set fast-path mode to MODE_ACCEL
+[   59.550053] [LIONIC] [INFO] [HOTPLUG] NETDEV_GOING_DOWN dev=ath010 iif=22 up=1 carrier=1
+[   59.553438] [LIONIC] [INFO] [HOTPLUG] NETDEV_DOWN dev=ath010 iif=22 up=0 carrier=1
+[   59.567585] wlan: [11539:E:MBSSIE] ieee80211_ucfg_set_txvap: VAP2 is either smart monitor 1 or special vap 1, not configuring
+[   59.567867] 8021q: adding VLAN 0 to HW filter on device ath010
+[   59.996976] br-lan: port 3(ath0) entered learning state
+[   60.184536] 8021q: adding VLAN 0 to HW filter on device ath1
+[   60.185159] br-lan: ath1 br_become_designated_port, designated bridge is changing
+[   60.185221] br-lan: port 5(ath1) entered blocking state
+[   60.185231] br-lan: port 5(ath1) entered disabled state
+[   60.185899] device ath1 entered promiscuous mode
+[   60.186994] br-lan: port 5(ath1) entered blocking state
+[   60.187009] br-lan: port 5(ath1) entered listening state
+[   60.189007] wlan: [5136:I:ANY] wlan_cfg80211_do_acs: vap-3(ath1):ACS Params
+[   60.189019] wlan: [5136:I:ANY] wlan_cfg80211_do_acs: ht_enabled:1|ht40_enabled:0|vht_enabled:1|hw_mode:23|chwidth:20|
+[   60.189051] wlan: [5136:I:ANY] wlan_mbss_start_acs: ACS Arg: 674f0133
+[   60.462791] wlan: [11788:I:ANY] wlan_set_param:  HE UL MU MIMO already set with this value =0 
+[   60.737064] wlan: [0:I:ANY] ieee80211_acs_post_event: [EXT] Channel number: d4c8cdae
+[   60.737083] wlan: [0:I:ANY] wlan_mbss_done_acs: Channel: d4c8cdae
+[   60.737216] wlan: [0:I:ANY] vap-0(ath0): ACS result PCH 157 freq 5785, SCH 149 freq 5745, hw_mode 2 chwidth 80, vht_seg0 155 freq 5775, vht_seg1 0 freq 0 puncture pattern ffff
+[   60.737298] wlan: [0:I:ANY] vap-1(ath08): ACS result PCH 157 freq 5785, SCH 149 freq 5745, hw_mode 2 chwidth 80, vht_seg0 155 freq 5775, vht_seg1 0 freq 0 puncture pattern ffff
+[   60.796408] wlan: [5136:I:ANY] wlan_cfg80211_start_ap: Start ath0 psoc:0 vdev:0
+[   60.796438] wlan: [5136:I:ANY] DES SSID SET=CXNK01BCA8D2
+[   60.796445] wlan: [5136:I:ANY] desired hw mode: 30
+[   60.796602] wlan: [5136:I:ANY] wlan_cfg80211_chan_to_phymode: band:1 width: 3 channel_cfreq: 5785 center_freq1: 5775 chandef.center_freq2: 0 flags: 0
+[   60.796625] wlan: [5136:I:ANY] HT Support:d3284a29 VHT Support:875bb11b HE Support:10221fa7
+[   60.796632] wlan: [5136:I:ANY] Max supported wireless mode: 3
+[   60.796638] wlan: [5136:I:ANY] Phymode: 30 
+[   60.796638] 
+[   60.796672] wlan: [5136:I:ANY] ieee80211_ucfg_set_freq_internal: 
+[   60.796672]  Channel is configured already!!
+[   60.796787] wlan: [5136:I:MBSSIE] wlan_cfg80211_start_ap: Set tx-vap ath0: vdev_id:0
+[   60.796970] br-lan: port 4(ath08) entered learning state
+[   60.799552] wlan: [5136:E:MLO_MGR] mlo_ap_get_bridge_vdev_list: Invalid input
+[   60.801553] [LIONIC] [INFO] [HOTPLUG] NETDEV_CHANGE dev=ath0 iif=20 up=1 carrier=1
+[   60.842689] wlan: [0:E:CMN_MLME] ieee80211_send_dfs_cfg_events: chan(0) is invalid, dfs event 2 is not sent
+[   60.842711] wlan: [0:D:dfs] Skip CAC on NON-DFS chan
+[   60.844626] wlan: [0:E:CMN_MLME] ieee80211_send_dfs_cfg_events: chan(0) is invalid, dfs event 2 is not sent
+[   60.844639] wlan: [0:D:dfs] Skip CAC on NON-DFS chan
+[   60.844973] wlan: [0:I:CMN_MLME] mlme_ext_vap_up: VAP (ath0) e4:6c:d1:c6:e3:5d is up
+[   60.844980] wlan: [0:I:ANY] mlme_ext_vap_up: ML DEV CTX is NULL
+[   60.866420] wlan: [5136:I:ANY] wlan_cfg80211_start_ap: Start ath08 psoc:0 vdev:1
+[   60.866438] wlan: [5136:I:ANY] DES SSID SET=Calix-5G-backhaulBCA8D2
+[   60.866458] wlan: [5136:I:ANY] desired hw mode: 30
+[   60.866698] wlan: [5136:I:ANY] wlan_cfg80211_chan_to_phymode: band:1 width: 3 channel_cfreq: 5785 center_freq1: 5775 chandef.center_freq2: 0 flags: 0
+[   60.866712] wlan: [5136:I:ANY] HT Support:a70247c5 VHT Support:dd090553 HE Support:8cc1646c
+[   60.866730] wlan: [5136:I:ANY] Max supported wireless mode: 3
+[   60.866736] wlan: [5136:I:ANY] Phymode: 30 
+[   60.866736] 
+[   60.868101] wlan: [5136:I:ANY] ieee80211_ucfg_set_freq_internal: 
+[   60.868101]  Channel is configured already!!
+[   60.868297] wlan: [5136:I:MBSSIE] wlan_cfg80211_start_ap: Set tx-vap ath08: vdev_id:1
+[   60.868856] wlan: [5136:E:MLO_MGR] mlo_ap_get_bridge_vdev_list: Invalid input
+[   60.870782] [LIONIC] [INFO] [HOTPLUG] NETDEV_CHANGE dev=ath08 iif=21 up=1 carrier=1
+[   60.874708] wlan: [0:E:CMN_MLME] ieee80211_send_dfs_cfg_events: chan(0) is invalid, dfs event 2 is not sent
+[   60.874719] wlan: [0:D:dfs] Skip CAC on NON-DFS chan
+[   60.875052] wlan: [0:I:CMN_MLME] mlme_ext_vap_up: VAP (ath08) 06:6c:d1:c6:e3:5d is up
+[   60.875063] wlan: [0:I:ANY] mlme_ext_vap_up: ML DEV CTX is NULL
+[   61.292440] wlan: [5136:I:ANY] wlan_cfg80211_do_acs: vap-4(ath18):ACS Params
+[   61.292453] wlan: [5136:I:ANY] wlan_cfg80211_do_acs: ht_enabled:1|ht40_enabled:0|vht_enabled:1|hw_mode:23|chwidth:20|
+[   61.383947] wlan: [12123:I:ANY] wlan_set_param:  HE UL MU MIMO already set with this value =0 
+[   61.671981] S95done (12169): drop_caches: 3
+[   62.076970] br-lan: port 3(ath0) entered forwarding state
+[   62.076985] br-lan: topology change detected, propagating
+[   62.236965] br-lan: port 5(ath1) entered learning state
+[   62.451804] wlan: [5136:E:MBSSIE] ieee80211_ucfg_set_txvap: VAP5 is either smart monitor 1 or special vap 1, not configuring
+[   62.452057] 8021q: adding VLAN 0 to HW filter on device ath110
+[   62.452350] [LIONIC] [INFO] [HOTPLUG] NETDEV_CHANGE dev=ath110 iif=25 up=1 carrier=1
+[   62.452508] [LIONIC] [INFO] [HOTPLUG] NETDEV_GOING_DOWN dev=ath110 iif=25 up=1 carrier=1
+[   62.459030] [LIONIC] [INFO] [HOTPLUG] NETDEV_DOWN dev=ath110 iif=25 up=0 carrier=1
+[   62.509370] wlan: [12319:E:MBSSIE] ieee80211_ucfg_set_txvap: VAP5 is either smart monitor 1 or special vap 1, not configuring
+[   62.509700] 8021q: adding VLAN 0 to HW filter on device ath110
+[   62.603530] wlan: [12327:I:ANY] wlan_set_param:  HE UL MU MIMO already set with this value =0 
+[   62.877055] br-lan: port 4(ath08) entered forwarding state
+[   62.877064] br-lan: topology change detected, propagating
+[   63.494600] [LIONIC] [INFO] [HOTPLUG] NETDEV_CHANGE dev=ath19 iif=26 up=1 carrier=1
+[   63.494748] [LIONIC] [INFO] [HOTPLUG] NETDEV_CHANGE dev=ath19 iif=26 up=1 carrier=1
+[   63.810509] wlan: [12476:I:ANY] wlan_set_param: HE MU BFEE already set with this value =0 
+[   63.846114] wlan: [12483:I:ANY] wlan_set_param:  HE UL MU MIMO already set with this value =0 
+[   64.316970] br-lan: port 5(ath1) entered forwarding state
+[   64.316983] br-lan: topology change detected, propagating
+[   64.443463] wlan: [0:I:ANY] ieee80211_acs_post_event: [EXT] Channel number: d4c8cdae
+[   64.443477] wlan: [0:I:ANY] wlan_mbss_done_acs: Channel: d4c8cdae
+[   64.443581] wlan: [0:I:ANY] vap-3(ath1): ACS result PCH 11 freq 2462, SCH 0 freq 0, hw_mode 1 chwidth 20, vht_seg0 11 freq 2462, vht_seg1 0 freq 0 puncture pattern ffff
+[   64.443670] wlan: [0:I:ANY] vap-4(ath18): ACS result PCH 11 freq 2462, SCH 0 freq 0, hw_mode 1 chwidth 20, vht_seg0 11 freq 2462, vht_seg1 0 freq 0 puncture pattern ffff
+[   64.491385] wlan: [5136:I:ANY] wlan_cfg80211_start_ap: Start ath1 psoc:0 vdev:3
+[   64.491410] wlan: [5136:I:ANY] DES SSID SET=CXNK01BCA8D2
+[   64.491417] wlan: [5136:I:ANY] desired hw mode: 23
+[   64.491562] wlan: [5136:I:ANY] wlan_cfg80211_chan_to_phymode: band:0 width: 1 channel_cfreq: 2462 center_freq1: 2462 chandef.center_freq2: 0 flags: 400
+[   64.491582] wlan: [5136:I:ANY] HT Support:c3f8cdb7 VHT Support:498a884b HE Support:451439aa
+[   64.491595] wlan: [5136:I:ANY] Max supported wireless mode: 3
+[   64.491607] wlan: [5136:I:ANY] Phymode: 23 
+[   64.491607] 
+[   64.491631] wlan: [5136:I:ANY] ieee80211_ucfg_set_freq_internal: 
+[   64.491631]  Channel is configured already!!
+[   64.491738] wlan: [5136:I:MBSSIE] wlan_cfg80211_start_ap: Set tx-vap ath1: vdev_id:3
+[   64.492093] wlan: [5136:E:MLO_MGR] mlo_ap_get_bridge_vdev_list: Invalid input
+[   64.494126] [LIONIC] [INFO] [HOTPLUG] NETDEV_CHANGE dev=ath1 iif=23 up=1 carrier=1
+[   64.534762] wlan: [5136:I:ANY] wlan_cfg80211_start_ap: Start ath18 psoc:0 vdev:4
+[   64.534779] wlan: [5136:I:ANY] DES SSID SET=Calix-2G-backhaulBCA8D2
+[   64.534789] wlan: [5136:I:ANY] desired hw mode: 23
+[   64.534992] wlan: [5136:I:ANY] wlan_cfg80211_chan_to_phymode: band:0 width: 1 channel_cfreq: 2462 center_freq1: 2462 chandef.center_freq2: 0 flags: 400
+[   64.535030] wlan: [5136:I:ANY] HT Support:8081ff86 VHT Support:fd7f0946 HE Support:d598bb2e
+[   64.535037] wlan: [5136:I:ANY] Max supported wireless mode: 3
+[   64.535043] wlan: [5136:I:ANY] Phymode: 23 
+[   64.535043] 
+[   64.535066] wlan: [5136:I:ANY] ieee80211_ucfg_set_freq_internal: 
+[   64.535066]  Channel is configured already!!
+[   64.535168] wlan: [5136:I:MBSSIE] wlan_cfg80211_start_ap: Set tx-vap ath18: vdev_id:4
+[   64.535693] wlan: [5136:E:MLO_MGR] mlo_ap_get_bridge_vdev_list: Invalid input
+[   64.536628] [LIONIC] [INFO] [HOTPLUG] NETDEV_CHANGE dev=ath18 iif=24 up=1 carrier=1
+[   64.634107] wlan: [0:I:CMN_MLME] mlme_ext_vap_up: VAP (ath1) e4:6c:d1:c6:e3:5c is up
+[   64.634119] wlan: [0:I:ANY] mlme_ext_vap_up: ML DEV CTX is NULL
+[   64.634515] wlan: [0:I:CMN_MLME] mlme_ext_vap_up: VAP (ath18) 06:6c:d1:c6:e3:5c is up
+[   64.634525] wlan: [0:I:ANY] mlme_ext_vap_up: ML DEV CTX is NULL
+[   65.539131] [LIONIC] [INFO] [HOTPLUG] NETDEV_CHANGE dev=br-lan iif=19 up=1 carrier=1
+[   65.865942] __mc_netlink_receive: Disable bridge snooping!
+[   65.870659] __mc_netlink_receive: Enable bridge snooping!
+[   65.972980] mc_attach: bridge br-lan is already attached
+[   65.972990] __mc_netlink_receive: Enable bridge snooping!
+[   71.676939] [LIONIC] [INFO] [HOTPLUG] DPI is resumed
+[   71.676952] Lionic DPI: set fast-path mode to MODE_USER
+[   72.778082]  p2-msg : 2025/09/11 18:17:05 : rgcommon-copy-uci : ==== uci(network) change ====
+[   73.294760]  p2-msg : 2025/09/11 18:17:06 : rgcommon-copy-uci : ==== uci(firewall) change ====
+[   76.561021] Thu Sep 11 18:17:09 CDT 2025
+[   76.566705] BUILD_VERSION=25.2.0.0.32

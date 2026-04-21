@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>RMA Dashboard</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.datatables.net/1.13.6/css/jquery.dataTables.min.css" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    .status-pass { color: green; font-weight: bold; }
+    .status-fail { color: red; font-weight: bold; }
+    .btn-group-custom { display: flex; gap: 0.5rem; }
+    th, td { vertical-align: middle; }
+    .section-divider { height: 3px; background-color: #dee2e6; margin: 2rem 0; }
+    #workflow-container { display: none; background-color: #ffffff; border: 2px dashed #ccc; padding: 30px; margin-bottom: 30px; box-shadow: 0 4px 10px rgba(0,0,0,0.1); border-radius: 10px; }
+    #workflow-container.visible { display: block; }
+    .usb-port { width: 48px; height: 48px; }
+    .gif-flank { width: 32px; height: 32px; object-fit: contain; }
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace; }
+    #log { height: 180px; overflow-y: auto; background: #f8f9fa; padding: 10px; border: 1px solid #ddd; margin-bottom: 20px; white-space: pre-line; font-family: monospace; }
+    #batch-id { font-weight: bold; }
+    /* Login modal */
+    #login-panel {
+      display: none;
+      position: fixed;
+      inset: 0;
+      background: rgba(0,0,0,0.4);
+      z-index: 1050;
+      justify-content: center;
+      align-items: center;
+    }
+    #login-panel .card { min-width: 360px; }
+  </style>
+</head>
+<body class="bg-light">
+
+  <div class="container py-3">
+    <!-- Navbar + buttons -->
+    <nav class="navbar navbar-dark bg-primary mb-3">
+      <span class="navbar-brand">RMA Manager</span>
+      <span class="badge bg-light text-primary ms-2" id="batch-id">batch: —</span>
+      <button id="btn-start" class="btn btn-success btn-sm ms-2">Start</button>
+      <button id="stop-btn" class="btn btn-danger btn-sm ms-1">Stop</button>
+      <button id="btn-refresh" class="btn btn-info btn-sm ms-1">Refresh</button>
+    </nav>
+
+    <!-- Log box -->
+    <pre id="log">Logs will appear here...</pre>
+
+    <!-- Placeholder for dash.html content (loaded from 8043 after Stop) -->
+    <div id="dash-placeholder"></div>
+  </div>
+
+  <!-- Login panel (modal style) -->
+  <div id="login-panel" class="d-flex">
+    {% include 'auth_login.html' %}
+  </div>
+
+  <!-- Alert box -->
+  <div id="alert-box" class="position-fixed top-0 start-50 translate-middle-x mt-3 z-50" style="width: 400px; max-width: 90%;"></div>
+
+  <script src="https://code.jquery.com/jquery-3.7.0.min.js"></script>
+  <script src="https://cdn.datatables.net/1.13.6/js/jquery.dataTables.min.js"></script>
+  <script src="/static/app.js" defer></script>
+
+  <script>
+    // Show login panel if user not logged in (backend sets flag)
+    const showLogin = {{ show_login | default('false') }};
+    if(showLogin){
+      document.getElementById('login-panel').style.display = 'flex';
+    }
+  </script>
+</body>
+</html>

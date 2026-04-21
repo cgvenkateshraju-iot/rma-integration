@@ -1,0 +1,48 @@
+<div class="card shadow mb-4">
+    <!-- WAN Type Summary Section -->
+    <div class="card-header py-3 bg-primary text-white">
+        <h6 class="m-0 fw-bold">WAN Type Summary</h6>
+    </div>
+    <div class="card-body p-0">
+        <table class="table table-bordered mb-0">
+            <tbody>
+                <tr>
+                    <th>Mode</th>
+                    <td>{{ device_summary.mode }}</td>
+                </tr>
+                <tr>
+                    <th>Role</th>
+                    <td>{{ device_summary.role }}</td>
+                </tr>
+                <tr>
+                    <th>Backhaul</th>
+                    <td>{{ device_summary.backhaul }}</td>
+                </tr>
+                <tr>
+                    <th>WAN Type</th>
+                    <td>{{ device_summary.wan_type }}</td>
+                </tr>
+                <tr>
+                    <th>WAN Mode</th>
+                    <td>{{ device_summary.wan_mode }}</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+    <!-- Credentials Status Section -->
+    <div class="card-header py-3 bg-primary text-white">
+        <h6 class="m-0 fw-bold">Credentials</h6>
+    </div>
+    <div class="card-body p-0">
+        <table class="table table-bordered mb-0">
+            <tbody>
+                <tr>
+                    <th>Username/Password</th>
+                    <td class="text-success fw-bold">PASS</td>
+                    <td class="text-success" style="font-size: 1.5rem;">&#10004;</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+</div>

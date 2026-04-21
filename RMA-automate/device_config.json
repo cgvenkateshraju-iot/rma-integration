@@ -1,0 +1,37 @@
+{
+  "Calix-GS5229E": {
+    "fields": {
+      "SSID": {
+        "keywords": ["ssid"],
+        "pattern": "([A-Za-z0-9\\-]{6,16})",
+        "min_length": 5
+      },
+      "MAC": {
+        "keywords": ["mac"],
+        "pattern": "([A-Fa-f0-9:\\-\\.]{8,17})"
+      },
+      "WPA_Key": {
+        "keywords": ["wpa", "key"],
+        "pattern": "([A-Za-z0-9]{12,20})"
+      },
+      "Password": {
+        "keywords": ["pass", "pwd"],
+        "pattern": "([A-Za-z0-9]{8})",
+        "fallback_fix": {
+          "replace": {
+            "6": "b"
+          },
+          "min_alpha": 2,
+          "min_digit": 2
+        }
+      },
+      "User": {
+        "default": "admin"
+      },
+      "IP_Address": {
+        "pattern": "(\\d{1,3}(?:\\.\\d{1,3}){3})",
+        "default": "192.168.1.1"
+      }
+    }
+  }
+}

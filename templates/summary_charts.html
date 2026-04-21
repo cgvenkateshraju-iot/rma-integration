@@ -1,0 +1,57 @@
+<h4 class="text-info mb-3">Memory Usage Overview</h4>
+<canvas id="memoryChart" style="max-width: 1000px; max-height: 300px;"></canvas>
+
+<!-- Chart.js -->
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script>
+    const systemData = {{ system_summary | tojson | safe }};
+
+    if (systemData?.memory) {
+        const mem = systemData.memory;
+
+        const usedMB = mem.memory_used_kB / 1024;
+        const freeMB = mem.memory_free_kB / 1024;
+        const totalGB = mem.memory_total_kB / (1024 * 1024);
+
+        new Chart(document.getElementById('memoryChart'), {
+            type: 'doughnut',
+            data: {
+                labels: ['Used Memory (MB)', 'Free Memory (MB)'],
+                datasets: [{
+                    data: [usedMB, freeMB],
+                    backgroundColor: [
+                        'rgba(255, 99, 132, 0.7)',
+                        'rgba(54, 162, 235, 0.7)'
+                    ],
+                    borderColor: [
+                        'rgba(255, 99, 132, 1)',
+                        'rgba(54, 162, 235, 1)'
+                    ],
+                    borderWidth: 1
+                }]
+            },
+            options: {
+                responsive: true,
+                plugins: {
+                    title: {
+                        display: true,
+                        text: `Total Memory: ${totalGB.toFixed(2)} GB`,
+                        font: {
+                            size: 18
+                        }
+                    },
+                    legend: {
+                        position: 'bottom',
+                        labels: {
+                            font: {
+                                size: 14
+                            }
+                        }
+                    }
+                }
+            }
+        });
+    } else {
+        console.warn("⚠️ Memory data is missing or invalid in system_summary.");
+    }
+</script>
