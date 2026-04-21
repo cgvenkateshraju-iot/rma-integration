@@ -107,4 +107,4 @@ sudo systemctl status rma_manager.service
 
 
 
-nmcli device status
+nmcli device status 
